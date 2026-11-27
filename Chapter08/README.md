@@ -1,9 +1,9 @@
 # Chapter 8: Behavior-Aware Tamper Monitoring Node
 
-This project supports Sections 8.3 and 8.4 of *Embedded TinyML in Action*.
-It implements the telemetry and direct-check layers of a cabinet-mounted ESP32 behavior-monitoring node.
+This project supports Sections 8.3 through 8.5 of *Embedded TinyML in Action*.
+It implements a complete hybrid behavior-monitoring pipeline for a cabinet-mounted ESP32 node, combining runtime telemetry, immediate tamper checks, TinyML anomaly inference, operating context, severity decisions, and event evidence.
 
-## What this milestone does
+## What this project does
 
 The firmware collects and summarizes:
 
@@ -18,7 +18,7 @@ The firmware collects and summarizes:
 
 Every five seconds it creates and prints one `BehaviorSnapshot`. The observation state is then cleared so the next window is independent.
 
-The project now includes a direct-check engine for conditions that should not wait for TinyML inference. It detects an enclosure opening outside authorized maintenance and persistent peripheral unavailability. TinyML behavior inference is added in the next milestone.
+The project includes a direct-check engine for conditions that should not wait for TinyML inference. It detects an enclosure opening outside authorized maintenance and persistent peripheral unavailability. A lightweight TinyML autoencoder evaluates weaker combinations of behavior, while the context and severity layer determines whether an event should be recorded, reported, restricted, or escalated.
 
 ## Target
 
@@ -78,7 +78,7 @@ Expected result:
 PASS: behavior accumulator normal and disturbance windows
 ```
 
-## Physical hardware note
+## Optional physical deployment note
 
 The physical battery input requires an appropriate voltage divider and calibration for the selected battery. The values in `config.h` are explicit defaults, not universal hardware constants. Do not connect a battery voltage above the ESP32 ADC input limit directly to GPIO34.
 
@@ -154,7 +154,7 @@ Generate the embedded model header:
 python model/export_model_header.py
 ```
 
-The final physical ESP32 validation is performed after the complete Chapter 8 detection and response pipeline has been integrated.
+The complete Chapter 8 implementation is validated using host-side unit tests, an ESP32-target PlatformIO build, and reproducible automated Wokwi scenarios. Physical deployment is optional and requires device-specific commissioning and baseline calibration.
 
 ## Final Chapter 8 validation
 
@@ -175,4 +175,4 @@ The direct-check scenario also verifies immediate enclosure and persistent perip
 
 The High severity path is unit-tested for the case where a direct tamper condition exists without TinyML corroboration. In the current Wokwi enclosure-opening case, TinyML also detects the behavior, so the live result correctly escalates to Critical rather than High.
 
-Simulation validates the software behavior and reproducibility of the Chapter 8 example. Final publication-quality validation is still performed on physical ESP32 hardware.
+For this book implementation, the final validation consists of host-side unit tests, a successful ESP32-target build, and automated Wokwi scenarios covering normal operation, direct tamper conditions, weak TinyML anomalies, maintenance context, and combined disturbances. These results validate the software behavior and reproducibility of the example. Readers who deploy the design on physical hardware should establish device-specific timing, sensor, and battery baselines during commissioning.
