@@ -10,3 +10,7 @@ direct_checks_test
 model/*.csv
 model/*.keras
 model/__pycache__/
+accumulator_test
+features_test
+event_decision_test
+event_record_test

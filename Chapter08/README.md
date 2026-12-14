@@ -61,21 +61,26 @@ Observation window: 5 seconds
 
 Every five seconds the serial monitor prints a snapshot.
 
-## Host-side logic test
+## Host-side regression tests
 
-The accumulator logic is independent of Arduino and can be tested with a normal C++ compiler:
+The detection logic is independent of Arduino, so five regression tests run with a normal C++17 compiler. Run each command from the `Chapter08` folder:
 
 ```bash
-g++ -std=c++17 tests/behavior_accumulator_test.cpp \
-    firmware/behavior_accumulator.cpp \
-    -I firmware -o behavior_test
-./behavior_test
+g++ -std=c++17 tests/behavior_accumulator_test.cpp firmware/behavior_accumulator.cpp -I firmware -o accumulator_test && ./accumulator_test
+g++ -std=c++17 tests/behavior_features_test.cpp firmware/behavior_features.cpp -I firmware -o features_test && ./features_test
+g++ -std=c++17 tests/direct_checks_test.cpp firmware/direct_checks.cpp -I firmware -o direct_checks_test && ./direct_checks_test
+g++ -std=c++17 tests/event_decision_test.cpp firmware/event_decision.cpp -I firmware -o event_decision_test && ./event_decision_test
+g++ -std=c++17 tests/event_record_test.cpp firmware/event_record.cpp -I firmware -o event_record_test && ./event_record_test
 ```
 
 Expected result:
 
 ```text
 PASS: behavior accumulator normal and disturbance windows
+PASS: behavior feature construction and baseline ratios
+PASS: direct tamper checks and maintenance context
+PASS: context-aware event severity decisions
+PASS: tamper event evidence record construction
 ```
 
 ## Optional physical deployment note
