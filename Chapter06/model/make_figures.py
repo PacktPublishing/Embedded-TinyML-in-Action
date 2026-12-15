@@ -12,8 +12,9 @@ from common import FIGURES, RESULTS, ROOT, arrays, load_soak, load_splits, tflit
 
 PLAIN = FuncFormatter(lambda v, _: f"{v:,.0f}" if v >= 1 else f"{v:g}")
 
-BLUE, ORANGE = "#257de0", "#f47230"
-INK, MUTED, GRID = "#191919", "#666666", "#e4e4e4"
+# Black and white only: series are told apart by line style, marker
+# shape, and hatching, so the figures print clearly in greyscale.
+INK, MUTED, GRID, LIGHT = "#000000", "#555555", "#dddddd", "#bdbdbd"
 
 plt.rcParams.update({
     "font.family": "DejaVu Sans", "font.size": 10, "axes.edgecolor": MUTED,
@@ -28,10 +29,14 @@ exp1 = json.loads((RESULTS / "training_experiment.json").read_text())
 curve = exp1["learning_curve"]
 epochs = np.arange(1, len(curve["loss"]) + 1)
 fig, ax = plt.subplots(figsize=(6.0, 3.4))
-ax.plot(epochs, curve["loss"], color=BLUE, lw=2, label="Training loss")
-ax.plot(epochs, curve["val_loss"], color=ORANGE, lw=2, label="Validation loss")
+# The curves nearly coincide, so training is a wide grey line and
+# validation a thin black dashed line drawn over it.
+ax.plot(epochs, curve["loss"], color="#9e9e9e", lw=3.2, ls="-",
+        label="Training loss")
+ax.plot(epochs, curve["val_loss"], color=INK, lw=1.2, ls=(0, (4, 2)),
+        label="Validation loss")
 best = curve["best_epoch"]
-ax.axvline(best, color=MUTED, lw=1, ls="--")
+ax.axvline(best, color=MUTED, lw=1, ls=":")
 ax.annotate(f"Best epoch {best}\n(weights restored)", xy=(best, curve["val_loss"][best - 1]),
             xytext=(best - 95, max(curve["val_loss"]) * 0.35), color=INK, fontsize=9,
             arrowprops={"arrowstyle": "-", "color": MUTED, "lw": 0.8})
@@ -49,17 +54,17 @@ plt.close(fig)
 sweep = json.loads((RESULTS / "size_sweep.json").read_text())
 selected = (sweep["selected"]["hidden"], sweep["selected"]["bottleneck"])
 fig, ax = plt.subplots(figsize=(6.0, 3.6))
-for label, colour, rows in (
-        ("Hidden width sweep (bottleneck 6)", BLUE,
+for label, style, marker, face, rows in (
+        ("Hidden width sweep (bottleneck 6)", "-", "o", INK,
          [r for r in sweep["configs"] if r["bottleneck"] == 6]),
-        ("Bottleneck sweep (hidden width 32)", ORANGE,
+        ("Bottleneck sweep (hidden width 32)", (0, (5, 3)), "s", "white",
          [r for r in sweep["configs"] if r["hidden"] == 32])):
     rows = sorted(rows, key=lambda r: r["parameters"])
     x = [r["parameters"] for r in rows]
     y = [r["test_f1"] for r in rows]
     e = [r["test_f1_std"] for r in rows]
-    ax.errorbar(x, y, yerr=e, color=colour, lw=2, marker="o", ms=6, capsize=3,
-                mec="white", mew=1.5, label=label)
+    ax.errorbar(x, y, yerr=e, color=INK, lw=1.6, ls=style, marker=marker,
+                ms=6, mfc=face, mec=INK, mew=1.3, capsize=3, label=label)
     for r in rows:
         key = (r["hidden"], r["bottleneck"])
         # Offsets keep labels clear of neighbouring points and the selection ring.
@@ -70,8 +75,8 @@ for label, colour, rows in (
                     textcoords="offset points", xytext=(dx, dy), ha=ha,
                     fontsize=8, color=INK)
 chosen = next(r for r in sweep["configs"] if (r["hidden"], r["bottleneck"]) == selected)
-ax.scatter([chosen["parameters"]], [chosen["test_f1"]], s=180, facecolors="none",
-           edgecolors=INK, linewidths=1.5, zorder=5)
+ax.scatter([chosen["parameters"]], [chosen["test_f1"]], s=260, facecolors="none",
+           edgecolors=INK, linewidths=1.2, zorder=5)
 ax.set_xscale("log")
 ax.xaxis.set_major_locator(FixedLocator([200, 500, 1000, 2000, 3000]))
 ax.xaxis.set_minor_locator(NullLocator())
@@ -94,8 +99,10 @@ faulty = tflite_scores(blob, arrays(test[test.fault != "none"]))
 bins = np.logspace(np.log10(min(healthy.min(), faulty.min())),
                    np.log10(max(healthy.max(), faulty.max())), 60)
 fig, ax = plt.subplots(figsize=(6.0, 3.4))
-ax.hist(healthy, bins=bins, color=BLUE, alpha=0.75, density=True, label="Healthy (day-long soak runs)")
-ax.hist(faulty, bins=bins, color=ORANGE, alpha=0.75, density=True, label="Faulty (test machines)")
+ax.hist(healthy, bins=bins, color=LIGHT, edgecolor=LIGHT, density=True,
+        label="Healthy (day-long soak runs)")
+ax.hist(faulty, bins=bins, histtype="step", color=INK, lw=1.3, hatch="////",
+        density=True, label="Faulty (test machines)")
 ax.axvline(threshold, color=INK, lw=1.2, ls="--")
 ax.text(threshold * 1.08, ax.get_ylim()[1] * 0.55, f"INT8 threshold\n{threshold:.3f}",
         color=INK, fontsize=9, va="top")
