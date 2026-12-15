@@ -6,8 +6,11 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
+from matplotlib.ticker import FixedLocator, FuncFormatter, NullLocator
 
 from common import FIGURES, RESULTS, ROOT, arrays, load_soak, load_splits, tflite_scores
+
+PLAIN = FuncFormatter(lambda v, _: f"{v:,.0f}" if v >= 1 else f"{v:g}")
 
 BLUE, ORANGE = "#257de0", "#f47230"
 INK, MUTED, GRID = "#191919", "#666666", "#e4e4e4"
@@ -33,9 +36,12 @@ ax.annotate(f"Best epoch {best}\n(weights restored)", xy=(best, curve["val_loss"
             xytext=(best - 95, max(curve["val_loss"]) * 0.35), color=INK, fontsize=9,
             arrowprops={"arrowstyle": "-", "color": MUTED, "lw": 0.8})
 ax.set_yscale("log")
+ax.yaxis.set_major_locator(FixedLocator([0.02, 0.03, 0.05, 0.1, 0.2, 0.5]))
+ax.yaxis.set_minor_locator(NullLocator())
+ax.yaxis.set_major_formatter(PLAIN)
 ax.set_xlabel("Epoch")
 ax.set_ylabel("Reconstruction loss (MSE, log scale)")
-ax.legend(loc="upper right")
+ax.legend(loc="upper center")
 fig.savefig(FIGURES / "learning_curve.png")
 plt.close(fig)
 
@@ -55,13 +61,21 @@ for label, colour, rows in (
     ax.errorbar(x, y, yerr=e, color=colour, lw=2, marker="o", ms=6, capsize=3,
                 mec="white", mew=1.5, label=label)
     for r in rows:
+        key = (r["hidden"], r["bottleneck"])
+        # Offsets keep labels clear of neighbouring points and the selection ring.
+        dx, dy, ha = {(32, 2): (-14, 4, "right"), (32, 4): (10, -2, "left"),
+                      (32, 6): (10, -12, "left"), (32, 16): (10, -4, "left"),
+                      (32, 8): (-8, 6, "right")}.get(key, (0, 8, "center"))
         ax.annotate(f"{r['hidden']}-{r['bottleneck']}", (r["parameters"], r["test_f1"]),
-                    textcoords="offset points", xytext=(0, 8), ha="center",
+                    textcoords="offset points", xytext=(dx, dy), ha=ha,
                     fontsize=8, color=INK)
 chosen = next(r for r in sweep["configs"] if (r["hidden"], r["bottleneck"]) == selected)
 ax.scatter([chosen["parameters"]], [chosen["test_f1"]], s=180, facecolors="none",
            edgecolors=INK, linewidths=1.5, zorder=5)
 ax.set_xscale("log")
+ax.xaxis.set_major_locator(FixedLocator([200, 500, 1000, 2000, 3000]))
+ax.xaxis.set_minor_locator(NullLocator())
+ax.xaxis.set_major_formatter(PLAIN)
 ax.set_xlabel("Trainable parameters (log scale)")
 ax.set_ylabel("Test F1 score (mean of 3 seeds)")
 ax.legend(loc="lower right", fontsize=8.5)
@@ -83,12 +97,15 @@ fig, ax = plt.subplots(figsize=(6.0, 3.4))
 ax.hist(healthy, bins=bins, color=BLUE, alpha=0.75, density=True, label="Healthy (day-long soak runs)")
 ax.hist(faulty, bins=bins, color=ORANGE, alpha=0.75, density=True, label="Faulty (test machines)")
 ax.axvline(threshold, color=INK, lw=1.2, ls="--")
-ax.text(threshold * 1.08, ax.get_ylim()[1] * 0.9, f"INT8 threshold\n{threshold:.3f}",
+ax.text(threshold * 1.08, ax.get_ylim()[1] * 0.55, f"INT8 threshold\n{threshold:.3f}",
         color=INK, fontsize=9, va="top")
 ax.set_xscale("log")
+ax.xaxis.set_major_locator(FixedLocator([0.03, 0.1, 0.3, 1, 3, 10, 30]))
+ax.xaxis.set_minor_locator(NullLocator())
+ax.xaxis.set_major_formatter(PLAIN)
 ax.set_xlabel("Anomaly score: INT8 reconstruction error (log scale)")
 ax.set_ylabel("Density")
-ax.legend(loc="upper right", fontsize=8.5)
+ax.legend(loc="upper right", fontsize=8.5, frameon=True, facecolor="white", edgecolor="white", framealpha=1)
 fig.savefig(FIGURES / "int8_score_distribution.png")
 plt.close(fig)
 print("Figures written to", FIGURES)
