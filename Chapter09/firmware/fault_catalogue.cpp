@@ -69,7 +69,8 @@ void runFaultCatalogue(uint8_t *arena, size_t arenaBytes) {
   // 2. An arena far too small for the model. (One only slightly
   // too small can crash this runtime instead; see config.h.)
   s = r.begin(gm, fcOnly, arena, Config::TOO_SMALL_ARENA_BYTES);
-  report("Arena of 512 bytes", s, nullptr, "allocation in begin()");
+  report("Arena of 512 bytes", s, nullptr,
+         "allocation in begin()");
 
   // 3. New model bytes with the old manifest (stale header).
   ModelManifest stale = gm;

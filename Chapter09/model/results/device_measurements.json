@@ -49,8 +49,15 @@
     }
   },
   "host_comparison": {
-    "greenhouse_arena_used_bytes_desktop_64bit": 1648,
-    "greenhouse_minimum_arena_bytes_desktop_64bit": 2112
+    "note": "64-bit desktop build of the same firmware (tools/build_tflm_host.sh)",
+    "greenhouse": {
+      "arena_used_bytes": 1648,
+      "minimum_arena_bytes": 2112
+    },
+    "behaviour": {
+      "arena_used_bytes": 1632,
+      "minimum_arena_bytes": 2112
+    }
   },
   "fault_catalogue": [
     {
@@ -154,5 +161,10 @@
       "flash": 362901
     }
   },
-  "log": "esp32_wokwi_log.txt"
+  "log": "esp32_wokwi_log.txt",
+  "runtime_messages_for_512_byte_arena": [
+    "Failed to allocate tail memory. Requested: 176, available 80, missing: 96",
+    "Failed to allocate memory for node_and_registrations.",
+    "Failed starting model allocation."
+  ]
 }

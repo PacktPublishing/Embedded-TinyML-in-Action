@@ -1,8 +1,10 @@
 Chapter 9 diagnostic build (env esp32dev) on the Wokwi ESP32
 simulator (wokwi.com, board-esp32-devkit-c-v4), 15 December 2026.
-Boot-loader lines removed. The sensorStuck switch was turned on
-before window 17 and off after window 28; the ventStuck switch was
-turned on after window 29 and left on.
+Boot-loader lines are removed. The three "Failed" lines are
+TensorFlow Lite Micro's own messages for the 512-byte arena.
+The sensorStuck switch was turned on before window 17 and off
+after window 28; the ventStuck switch was turned on after
+window 29 and left on.
 
 Chapter 9 model deployment ready.
 Resolver: FullyConnected only
@@ -25,6 +27,9 @@ missing:  SOFTMAX
 Fault: Same model after registering Softmax
 begin():  OK
 caught by: nothing to catch
+Failed to allocate tail memory. Requested: 176, available 80, missing: 96
+Failed to allocate memory for node_and_registrations.
+Failed starting model allocation.
 Fault: Arena of 512 bytes
 begin():  ARENA TOO SMALL
 caught by: allocation in begin()
