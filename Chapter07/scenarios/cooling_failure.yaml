@@ -1,0 +1,26 @@
+name: Chapter 7 cooling failure
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 7 cold-room monitor ready.'
+  - wait-serial: 'TinyML classifier: ready'
+  - wait-serial: 'Commissioning complete'
+
+  # The first monitoring window must be normal.
+  - wait-serial: '--- Monitoring Window 1 ---'
+  - wait-serial: 'Monitor state:         NORMAL'
+
+  # The compressor stops cooling. Both probes rise together.
+  - set-control:
+      part-id: coolingFailure
+      name: pressed
+      value: 1
+
+  # One abnormal window is only suspected; the second is confirmed.
+  - wait-serial: 'Monitor state:         ANOMALY SUSPECTED'
+  - wait-serial: 'Response:              log event'
+  - wait-serial: 'Rule evidence:         NONE'
+  - wait-serial: 'Classifier:            ENVIRONMENTAL_ANOMALY'
+  - wait-serial: 'Monitor state:         ANOMALY CONFIRMED'
+  - wait-serial: 'Response:              ALERT: environmental anomaly'

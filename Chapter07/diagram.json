@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "author": "Embedded TinyML in Action",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "coolingFailure",
+      "top": -190,
+      "left": -260,
+      "attrs": {
+        "label": "Cooling failure",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "doorOpen",
+      "top": -105,
+      "left": -260,
+      "attrs": {
+        "label": "Door open",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "probeStuck",
+      "top": -20,
+      "left": -260,
+      "attrs": {
+        "label": "Probe B stuck",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "probeSpikes",
+      "top": 65,
+      "left": 260,
+      "attrs": {
+        "label": "Probe B spikes",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "probeDrift",
+      "top": 150,
+      "left": 260,
+      "attrs": {
+        "label": "Probe B drift",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "probeDisconnect",
+      "top": 235,
+      "left": 260,
+      "attrs": {
+        "label": "Probe B disconnect",
+        "bounce": "0"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "coolingFailure:1.l",
+      "esp:27",
+      "green",
+      []
+    ],
+    [
+      "coolingFailure:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "doorOpen:1.l",
+      "esp:26",
+      "green",
+      []
+    ],
+    [
+      "doorOpen:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "probeStuck:1.l",
+      "esp:25",
+      "green",
+      []
+    ],
+    [
+      "probeStuck:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "probeSpikes:1.l",
+      "esp:33",
+      "green",
+      []
+    ],
+    [
+      "probeSpikes:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "probeDrift:1.l",
+      "esp:32",
+      "green",
+      []
+    ],
+    [
+      "probeDrift:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "probeDisconnect:1.l",
+      "esp:14",
+      "green",
+      []
+    ],
+    [
+      "probeDisconnect:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ]
+  ],
+  "serialMonitor": {
+    "display": "terminal"
+  },
+  "dependencies": {}
+}

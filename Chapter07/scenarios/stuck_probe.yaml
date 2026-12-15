@@ -1,0 +1,24 @@
+name: Chapter 7 stuck probe
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 7 cold-room monitor ready.'
+  - wait-serial: 'TinyML classifier: ready'
+  - wait-serial: 'Commissioning complete'
+
+  # The first monitoring window must be normal.
+  - wait-serial: '--- Monitoring Window 1 ---'
+  - wait-serial: 'Monitor state:         NORMAL'
+
+  # Probe B freezes at its last reading.
+  - set-control:
+      part-id: probeStuck
+      name: pressed
+      value: 1
+
+  # The stuck-reading rule names the probe and confirms immediately.
+  - wait-serial: 'Rule evidence:         PROBE B'
+  - wait-serial: 'Classifier:            SENSOR_FAULT'
+  - wait-serial: 'Monitor state:         SENSOR FAULT CONFIRMED'
+  - wait-serial: 'Response:              maintenance request for probe B'

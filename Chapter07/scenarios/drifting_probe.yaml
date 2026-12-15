@@ -1,0 +1,27 @@
+name: Chapter 7 drifting probe
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 7 cold-room monitor ready.'
+  - wait-serial: 'TinyML classifier: ready'
+  - wait-serial: 'Commissioning complete'
+
+  # The first monitoring window must be normal.
+  - wait-serial: '--- Monitoring Window 1 ---'
+  - wait-serial: 'Monitor state:         NORMAL'
+
+  # Probe B gains a slowly growing offset. No immediate rule applies.
+  - set-control:
+      part-id: probeDrift
+      name: pressed
+      value: 1
+
+  # Only the classifier recognises the drift, and it needs confirmation.
+  - wait-serial: 'Rule evidence:         NONE'
+  - wait-serial: 'Monitor state:         SENSOR FAULT SUSPECTED'
+  - wait-serial: 'Response:              log event'
+  - wait-serial: 'Rule evidence:         NONE'
+  - wait-serial: 'Classifier:            SENSOR_FAULT'
+  - wait-serial: 'Monitor state:         SENSOR FAULT CONFIRMED'
+  - wait-serial: 'Response:              maintenance request for probe B'
