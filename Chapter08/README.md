@@ -124,11 +124,11 @@ The TinyML path evaluates weaker combinations of behavior over each five-second 
 
 A small 7-5-3-5-7 autoencoder is trained using controlled synthetic normal behavior. Reconstruction error is used as the anomaly measure. The training and evaluation data are teaching datasets and should not be interpreted as field-collected tamper data.
 
-The final model is fully INT8 quantized and occupies approximately 3.4 KB. In the controlled evaluation dataset, the quantized model produced a 0.533% normal false-positive rate and detected 99.333% of the generated weak-abnormal windows.
+The final model is fully INT8 quantized, with one weight scale per layer so that the ESP32 kernels reproduce the Python scores, and occupies approximately 2.9 KB (2,968 bytes). In the controlled evaluation dataset, the quantized model produced a 0.533% normal false-positive rate and detected 99.467% of the generated weak-abnormal windows.
 
 Wokwi validation demonstrates both branches of the hybrid design. Clear disturbances trigger the direct checks immediately, while a weaker movement-plus-communication pattern is classified as abnormal by TinyML without triggering either direct rule.
 
-The TinyML-enabled ESP32 build uses approximately 30,856 bytes of RAM and 357,205 bytes of flash. Observed Wokwi inference latency was approximately 339-492 microseconds per five-second observation window.
+The TinyML-enabled ESP32 build uses approximately 30,856 bytes of RAM and 356,741 bytes of flash. Observed Wokwi inference latency was approximately 349-408 microseconds per five-second observation window.
 
 The Wokwi commissioning baseline is specific to the simulation. Physical deployments must establish their own baseline during authorized commissioning.
 
@@ -163,7 +163,7 @@ The complete Chapter 8 implementation is validated using host-side unit tests, a
 
 ## Final Chapter 8 validation
 
-The final software build uses 30,856 bytes of RAM (9.4%) and 357,205 bytes of flash (27.3%) on the ESP32 Dev Module target.
+The final software build uses 30,856 bytes of RAM (9.4%) and 356,741 bytes of flash (27.2%) on the ESP32 Dev Module target.
 
 Five host-side regression tests pass: behavior accumulation, direct tamper checks, feature construction, context-aware severity decisions, and tamper-event evidence construction.
 
