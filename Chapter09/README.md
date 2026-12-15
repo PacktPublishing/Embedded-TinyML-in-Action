@@ -81,7 +81,7 @@ tools/build_tflm_host.sh
 | Path | Contents |
 |---|---|
 | `firmware/` | Sketch, model runner, deployment checks, fault catalogue, generated model headers and manifests, and the greenhouse pipeline copied from Chapter 5 |
-| `model/` | Conversion, inventory, and export scripts, and their results |
+| `model/` | Conversion, inventory, export, and figure scripts, with their results and figures |
 | `tools/` | Desktop TensorFlow Lite Micro build, sketch runner, and scoring tool |
 | `tests/` | Host-side runner test |
 | `scenarios/` | Wokwi automation scenarios |
