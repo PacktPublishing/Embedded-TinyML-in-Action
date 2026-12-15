@@ -36,7 +36,7 @@ ar rcs build/libtflm_host.a build/tflm/*.o
 
 # gnu++11 matches the ESP32 toolchain, so desktop builds catch
 # code that only a newer C++ standard accepts.
-HOST="-std=gnu++11 -O2 -DARDUINO -DMODEL_ARENA_BYTES=4096 -Itools/host_stub -Ifirmware $INCLUDES"
+HOST="-std=gnu++11 -O2 -DARDUINO -DMODEL_ARENA_BYTES=4096 -DRUN_ARENA_SWEEP=1 -Itools/host_stub -Ifirmware $INCLUDES"
 FW="firmware/model_runner.cpp firmware/deployment_checks.cpp"
 # The desktop has 64-bit pointers, so its arenas are larger.
 c++ $HOST tools/host_stub/run_sketch.cpp $FW firmware/fault_catalogue.cpp \

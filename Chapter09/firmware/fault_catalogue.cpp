@@ -4,6 +4,7 @@
 #include <Chirale_TensorFlowLite.h>
 
 #include "classifier_manifest.h"
+#include "config.h"
 #include "deployment_checks.h"
 #include "greenhouse_manifest.h"
 #include "greenhouse_parity.h"
@@ -34,8 +35,7 @@ void report(const char *fault, RunnerStatus status,
 
 }  // namespace
 
-void runFaultCatalogue(uint8_t *arena, size_t arenaBytes,
-                       size_t minimumGreenhouseArena) {
+void runFaultCatalogue(uint8_t *arena, size_t arenaBytes) {
   static tflite::MicroMutableOpResolver<1> fcOnly;
   static tflite::MicroMutableOpResolver<2> fcSoftmax;
   static bool ready = false;
@@ -66,10 +66,10 @@ void runFaultCatalogue(uint8_t *arena, size_t arenaBytes,
          "nothing to catch");
   r.end();
 
-  // 2. An arena 16 bytes smaller than the measured minimum.
-  s = r.begin(gm, fcOnly, arena, minimumGreenhouseArena - 16);
-  report("Arena 16 bytes below the measured minimum", s,
-         nullptr, "allocation in begin()");
+  // 2. An arena far too small for the model. (One only slightly
+  // too small can crash this runtime instead; see config.h.)
+  s = r.begin(gm, fcOnly, arena, Config::TOO_SMALL_ARENA_BYTES);
+  report("Arena of 512 bytes", s, nullptr, "allocation in begin()");
 
   // 3. New model bytes with the old manifest (stale header).
   ModelManifest stale = gm;

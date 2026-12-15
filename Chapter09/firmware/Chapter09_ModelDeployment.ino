@@ -49,7 +49,7 @@ alignas(16) uint8_t
     behaviourArena[Config::BEHAVIOUR_ARENA_BYTES];
 ModelRunner behaviourModel;
 #endif
-#if RUN_FAULT_CATALOGUE
+#if RUN_FAULT_CATALOGUE || RUN_ARENA_SWEEP
 alignas(16) uint8_t scratchArena[Config::SCRATCH_ARENA_BYTES];
 #endif
 
@@ -130,17 +130,17 @@ void runDeploymentChecks() {
                     ? "AllOpsResolver (every kernel)"
                     : "FullyConnected only");
 
-#if RUN_FAULT_CATALOGUE
-  // Smallest arena each model needs on this target.
-  const size_t ghMin =
-      minimumArena(GreenhouseManifest::MANIFEST, resolver,
-                   scratchArena, sizeof(scratchArena));
-  Serial.printf("Minimum arena: greenhouse %u bytes", ghMin);
+#if RUN_ARENA_SWEEP
+  // Smallest arena each model needs (desktop build only).
+  Serial.printf("Minimum arena: greenhouse %u bytes",
+                static_cast<unsigned>(minimumArena(
+                    GreenhouseManifest::MANIFEST, resolver,
+                    scratchArena, sizeof(scratchArena))));
 #if DEPLOY_SECOND_MODEL
-  Serial.printf(
-      ", behaviour %u bytes",
-      minimumArena(BehaviourManifest::MANIFEST, resolver,
-                   scratchArena, sizeof(scratchArena)));
+  Serial.printf(", behaviour %u bytes",
+                static_cast<unsigned>(minimumArena(
+                    BehaviourManifest::MANIFEST, resolver,
+                    scratchArena, sizeof(scratchArena))));
 #endif
   Serial.println();
 #endif
@@ -196,7 +196,7 @@ void runDeploymentChecks() {
       "on average\n",
       static_cast<unsigned long>(total /
                                  Config::ALLOCATION_RUNS));
-  runFaultCatalogue(scratchArena, sizeof(scratchArena), ghMin);
+  runFaultCatalogue(scratchArena, sizeof(scratchArena));
 #endif
 
   const uint32_t stackEnd =

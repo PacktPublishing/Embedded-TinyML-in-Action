@@ -11,6 +11,14 @@
 #ifndef RUN_FAULT_CATALOGUE
 #define RUN_FAULT_CATALOGUE 1
 #endif
+// Searching for the smallest arena tries arenas just below the
+// minimum. In the pinned TensorFlow Lite Micro release, an
+// arena that is only slightly too small can crash the ESP32
+// instead of failing cleanly, so the search runs only in the
+// desktop build.
+#ifndef RUN_ARENA_SWEEP
+#define RUN_ARENA_SWEEP 0
+#endif
 
 namespace Config {
 constexpr uint32_t SERIAL_BAUD = 115200;
@@ -49,4 +57,8 @@ constexpr size_t SCRATCH_ARENA_BYTES = 8192;
 
 constexpr int TIMING_RUNS = 500;
 constexpr int ALLOCATION_RUNS = 20;
+
+// An arena far too small to hold the model, which fails
+// cleanly.
+constexpr size_t TOO_SMALL_ARENA_BYTES = 512;
 }  // namespace Config
