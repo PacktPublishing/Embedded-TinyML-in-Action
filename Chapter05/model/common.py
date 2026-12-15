@@ -142,7 +142,8 @@ def to_tflite_int8(model, x_train, seed=42):
     converter = tf.lite.TFLiteConverter.from_keras_model(model)
     converter.optimizations = [tf.lite.Optimize.DEFAULT]
     rng = np.random.default_rng(seed)
-    sample = x_train[rng.choice(len(x_train), 1000, replace=False)]
+    sample = x_train[rng.choice(len(x_train), 1000,
+                                replace=False)]
 
     def representative():
         for row in sample:
@@ -153,8 +154,9 @@ def to_tflite_int8(model, x_train, seed=42):
         tf.lite.OpsSet.TFLITE_BUILTINS_INT8]
     converter.inference_input_type = tf.int8
     converter.inference_output_type = tf.int8
-    # The TensorFlow Lite Micro release used by the firmware applies
-    # one weight scale per fully connected layer (see Chapter 6).
+    # The TensorFlow Lite Micro release used by the firmware
+    # applies one weight scale per fully connected layer (see
+    # Chapter 6).
     setattr(converter, "_experimental_disable_per_channel_"
             "quantization_for_dense_layers", True)
     return converter.convert()

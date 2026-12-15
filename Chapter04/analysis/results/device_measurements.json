@@ -1,0 +1,27 @@
+{
+  "source": "Wokwi ESP32 runs of the Chapter 4 firmware, 15 December 2026",
+  "build": {
+    "ram_bytes": 21700,
+    "ram_percent": 6.6,
+    "flash_bytes": 280873,
+    "flash_percent": 21.4
+  },
+  "benchmark": {
+    "samples": 2880,
+    "clean_and_push_us_per_sample": 44.84,
+    "incremental_features_us_per_window": 178.4,
+    "recomputed_features_us_per_window": 7026.3,
+    "largest_feature_difference": 8e-06
+  },
+  "state_bytes": {
+    "cleaner": 16,
+    "window": 128,
+    "feature_vector": 52
+  },
+  "scenarios": {
+    "normal_pipeline": "pass",
+    "failed_reads": "pass",
+    "spikes": "pass",
+    "stuck_sensor": "pass"
+  }
+}

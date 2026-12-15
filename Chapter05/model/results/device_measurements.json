@@ -1,0 +1,34 @@
+{
+  "source": "Wokwi ESP32 runs of the Chapter 5 firmware, 15 December 2026",
+  "build": {
+    "ram_bytes": 26056,
+    "ram_percent": 8.0,
+    "flash_bytes": 325401,
+    "flash_percent": 24.8
+  },
+  "parity": {
+    "autoencoder_decisions": "24/24",
+    "outputs_identical": "270/312",
+    "largest_step": 3,
+    "largest_score_difference": 0.0114,
+    "tree_decisions": "24/24"
+  },
+  "detector_us_per_window": {
+    "range_threshold": 7.67,
+    "rolling_zscore": 38.78,
+    "decision_tree": 74.04,
+    "autoencoder_including_standardisation": 2017.6
+  },
+  "autoencoder_inference_us": {
+    "min": 1754,
+    "max": 1842
+  },
+  "model_bytes": 4456,
+  "arena_used_bytes": 1012,
+  "scenarios": {
+    "normal_operation": "pass",
+    "vent_stuck": "range alarm at 13:30",
+    "heater_failed": "range alarm at 21:00 (15.81 C)",
+    "sensor_stuck": "autoencoder alarm and tree confirmation"
+  }
+}
