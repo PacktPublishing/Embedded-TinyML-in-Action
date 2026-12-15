@@ -1,0 +1,108 @@
+Chapter 9 diagnostic build (env esp32dev) on the Wokwi ESP32
+simulator (wokwi.com, board-esp32-devkit-c-v4), 15 December 2026.
+Boot-loader lines removed. The sensorStuck switch was turned on
+before window 17 and off after window 28; the ventStuck switch was
+turned on after window 29 and left on.
+
+Chapter 9 model deployment ready.
+Resolver: FullyConnected only
+Model Greenhouse v5.1: 4456 bytes, CRC-32 24508867, 13 inputs, 13 outputs, threshold 0.0579
+begin(): OK in 27766 us
+arena: 1012 of 2048 bytes used, interpreter heap 196 bytes
+greenhouse inference: first 1746 us, min 1715, median 1743, max 1904 us
+Parity greenhouse: 48/48 decisions, 614/624 outputs identical, largest step 1, score gap 0.0035: PASS
+Model Behaviour v8.2: 2968 bytes, CRC-32 3fa8e3ce, 7 inputs, 7 outputs, threshold 2.5570
+begin(): OK in 19940 us
+arena: 996 of 2048 bytes used, interpreter heap 196 bytes
+behaviour inference: first 491 us, min 327, median 460, max 513 us
+Parity behaviour: 18/18 decisions, 122/126 outputs identical, largest step 1, score gap 0.0457: PASS
+Re-creating the greenhouse interpreter: 27806 us on average
+=== Deployment fault catalogue ===
+Fault: Chapter 7 classifier with a FullyConnected-only resolver
+begin():  MISSING OPERATOR
+caught by: operator check in begin()
+missing:  SOFTMAX
+Fault: Same model after registering Softmax
+begin():  OK
+caught by: nothing to catch
+Fault: Arena of 512 bytes
+begin():  ARENA TOO SMALL
+caught by: allocation in begin()
+Fault: Model bytes regenerated without the manifest
+begin():  CHECKSUM MISMATCH
+caught by: checksum in begin()
+Fault: Output scale typed as 0.0668
+begin():  QUANTISATION MISMATCH
+caught by: quantisation check in begin()
+Fault: Per-channel INT8 weights (converter default)
+begin():  OK
+parity:   19/48 decisions, largest step 122: FAIL
+caught by: parity check
+Fault: Temperature and humidity means swapped
+begin():  OK
+parity:   17/48 decisions, largest step 62: FAIL
+caught by: parity check
+Fault: Standardisation skipped
+begin():  OK
+parity:   17/48 decisions, largest step 171: FAIL
+caught by: parity check
+Fault: Threshold taken from the float32 model
+begin():  OK
+parity:   38/48 decisions, largest step 1: FAIL
+caught by: parity check
+=== End of catalogue ===
+Loop task stack: 7116 bytes free at start, 5868 bytes at the lowest point
+Free heap after deployment: 332060 bytes
+Greenhouse monitor running.
+Window 1 (12:10): 20.76 C 73.8 %RH, range ok, model 0.0316 ok (1745 us)
+Window 2 (12:15): 21.19 C 72.7 %RH, range ok, model 0.0230 ok (1744 us)
+Window 3 (12:20): 21.64 C 72.0 %RH, range ok, model 0.0183 ok (1744 us)
+Window 4 (12:25): 22.11 C 71.1 %RH, range ok, model 0.0139 ok (1744 us)
+Window 5 (12:30): 22.54 C 70.1 %RH, range ok, model 0.0124 ok (1744 us)
+Window 6 (12:35): 22.94 C 69.2 %RH, range ok, model 0.0060 ok (1744 us)
+Window 7 (12:40): 23.36 C 68.4 %RH, range ok, model 0.0301 ok (1744 us)
+Window 8 (12:45): 23.75 C 67.8 %RH, range ok, model 0.0025 ok (1744 us)
+Window 9 (12:50): 24.09 C 67.0 %RH, range ok, model 0.0022 ok (1744 us)
+Window 10 (12:55): 24.43 C 66.1 %RH, range ok, model 0.0030 ok (1744 us)
+Window 11 (13:00): 24.76 C 65.4 %RH, range ok, model 0.0032 ok (1744 us)
+Window 12 (13:05): 25.06 C 64.9 %RH, range ok, model 0.0070 ok (1739 us)
+Window 13 (13:10): 25.35 C 64.3 %RH, range ok, model 0.0062 ok (1746 us)
+Window 14 (13:15): 25.67 C 63.8 %RH, range ok, model 0.0124 ok (1743 us)
+Window 15 (13:20): 25.75 C 63.6 %RH, range ok, model 0.0042 ok (1744 us)
+Window 16 (13:25): 25.43 C 63.4 %RH, range ok, model 0.0119 ok (1744 us)
+Window 17 (13:30): 25.20 C 63.4 %RH, range ok, model 0.1186 flag (1742 us)
+Window 18 (13:35): 25.20 C 63.4 %RH, range ok, model 0.1179 flag (1739 us)
+ALARM: autoencoder
+Window 19 (13:40): 25.20 C 63.4 %RH, range ok, model 0.1100 flag (1738 us)
+Window 20 (13:45): 25.20 C 63.4 %RH, range ok, model 0.1099 flag (1743 us)
+Window 21 (13:50): 25.20 C 63.4 %RH, range ok, model 0.1168 flag (1742 us)
+Window 22 (13:55): 25.20 C 63.4 %RH, range ok, model 0.1101 flag (1741 us)
+Window 23 (14:00): 25.20 C 63.4 %RH, range ok, model 0.1027 flag (1739 us)
+Window 24 (14:05): 25.20 C 63.4 %RH, range ok, model 0.1029 flag (1739 us)
+Window 25 (14:10): 25.20 C 63.4 %RH, range ok, model 0.1034 flag (1739 us)
+Window 26 (14:15): 25.20 C 63.4 %RH, range ok, model 0.1039 flag (1739 us)
+Window 27 (14:20): 25.20 C 63.4 %RH, range ok, model 0.0859 flag (1743 us)
+Window 28 (14:25): 25.20 C 63.4 %RH, range ok, model 0.0859 flag (1743 us)
+Window 29 (14:30): 25.16 C 63.6 %RH, range ok, model 0.0044 ok (1744 us)
+Window 30 (14:35): 25.04 C 64.6 %RH, range ok, model 0.0092 ok (1737 us)
+Window 31 (14:40): 25.03 C 65.2 %RH, range ok, model 0.0041 ok (1743 us)
+Window 32 (14:45): 25.19 C 64.7 %RH, range ok, model 0.0115 ok (1738 us)
+Window 33 (14:50): 25.41 C 64.2 %RH, range ok, model 0.0098 ok (1744 us)
+Window 34 (14:55): 25.64 C 63.5 %RH, range ok, model 0.0113 ok (1744 us)
+Window 35 (15:00): 25.80 C 63.1 %RH, range ok, model 0.0050 ok (1744 us)
+Window 36 (15:05): 25.97 C 62.8 %RH, range ok, model 0.0097 ok (1744 us)
+Window 37 (15:10): 26.10 C 62.5 %RH, range flag, model 0.0113 ok (1746 us)
+Window 38 (15:15): 26.24 C 62.2 %RH, range flag, model 0.0047 ok (1745 us)
+ALARM: range threshold
+Window 39 (15:20): 26.40 C 62.0 %RH, range flag, model 0.0284 ok (1744 us)
+Window 40 (15:25): 26.47 C 61.7 %RH, range flag, model 0.0042 ok (1743 us)
+Window 41 (15:30): 26.48 C 61.5 %RH, range flag, model 0.0030 ok (1743 us)
+Window 42 (15:35): 26.55 C 61.4 %RH, range flag, model 0.0160 ok (1744 us)
+Window 43 (15:40): 26.58 C 61.3 %RH, range flag, model 0.0032 ok (1745 us)
+Window 44 (15:45): 26.63 C 61.0 %RH, range flag, model 0.0081 ok (1743 us)
+Window 45 (15:50): 26.69 C 61.0 %RH, range flag, model 0.0157 ok (1744 us)
+Window 46 (15:55): 26.67 C 61.0 %RH, range flag, model 0.0069 ok (1745 us)
+Window 47 (16:00): 26.67 C 60.9 %RH, range flag, model 0.0122 ok (1744 us)
+Window 48 (16:05): 26.65 C 61.0 %RH, range flag, model 0.0101 ok (1743 us)
+Window 49 (16:10): 26.61 C 61.1 %RH, range flag, model 0.0071 ok (1744 us)
+Window 50 (16:15): 26.58 C 61.1 %RH, range flag, model 0.0048 ok (1743 us)

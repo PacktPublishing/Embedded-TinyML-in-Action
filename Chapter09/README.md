@@ -53,6 +53,8 @@ wokwi-cli --timeout 120000 --scenario scenarios/sensor_stuck.yaml .
 wokwi-cli --timeout 120000 --scenario scenarios/vent_stuck.yaml .
 ```
 
+You can also run the diagnostic build in the Wokwi web simulator: open a new ESP32 project, paste `diagram.json`, and use **Upload Firmware and Start Simulation** with a merged image (bootloader at `0x1000`, partition table at `0x8000`, application at `0x10000`). The serial log from that run is in `model/results/esp32_wokwi_log.txt`, and the measurements it produced are in `model/results/device_measurements.json`.
+
 ## Reproduce the experiments
 
 The experiments use the Chapter 5 dataset and models; generate the Chapter 5 dataset first (see `Chapter05/README.md`).

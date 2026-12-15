@@ -1,0 +1,158 @@
+{
+  "platform": "ESP32 (Wokwi simulator, board-esp32-devkit-c-v4), env esp32dev diagnostic build",
+  "date": "2026-12-15",
+  "resolver": "FullyConnected only",
+  "arena_bytes": 2048,
+  "models": {
+    "greenhouse": {
+      "version": "5.1",
+      "bytes": 4456,
+      "crc32": "0x24508867",
+      "begin_us": 27766,
+      "arena_used_bytes": 1012,
+      "interpreter_heap_bytes": 196,
+      "inference_us": {
+        "first": 1746,
+        "min": 1715,
+        "median": 1743,
+        "max": 1904
+      },
+      "parity": {
+        "decisions": "48/48",
+        "outputs_identical": "614/624",
+        "largest_step": 1,
+        "score_gap": 0.0035,
+        "result": "PASS"
+      },
+      "recreate_interpreter_us": 27806
+    },
+    "behaviour": {
+      "version": "8.2",
+      "bytes": 2968,
+      "crc32": "0x3fa8e3ce",
+      "begin_us": 19940,
+      "arena_used_bytes": 996,
+      "interpreter_heap_bytes": 196,
+      "inference_us": {
+        "first": 491,
+        "min": 327,
+        "median": 460,
+        "max": 513
+      },
+      "parity": {
+        "decisions": "18/18",
+        "outputs_identical": "122/126",
+        "largest_step": 1,
+        "score_gap": 0.0457,
+        "result": "PASS"
+      }
+    }
+  },
+  "host_comparison": {
+    "greenhouse_arena_used_bytes_desktop_64bit": 1648,
+    "greenhouse_minimum_arena_bytes_desktop_64bit": 2112
+  },
+  "fault_catalogue": [
+    {
+      "fault": "Chapter 7 classifier with a FullyConnected-only resolver",
+      "begin": "MISSING OPERATOR",
+      "missing": "SOFTMAX",
+      "caught_by": "operator check in begin()"
+    },
+    {
+      "fault": "Same model after registering Softmax",
+      "begin": "OK",
+      "caught_by": "nothing to catch"
+    },
+    {
+      "fault": "Arena of 512 bytes",
+      "begin": "ARENA TOO SMALL",
+      "caught_by": "allocation in begin()"
+    },
+    {
+      "fault": "Model bytes regenerated without the manifest",
+      "begin": "CHECKSUM MISMATCH",
+      "caught_by": "checksum in begin()"
+    },
+    {
+      "fault": "Output scale typed as 0.0668",
+      "begin": "QUANTISATION MISMATCH",
+      "caught_by": "quantisation check in begin()"
+    },
+    {
+      "fault": "Per-channel INT8 weights",
+      "begin": "OK",
+      "parity": "19/48",
+      "largest_step": 122,
+      "caught_by": "parity check"
+    },
+    {
+      "fault": "Temperature and humidity means swapped",
+      "begin": "OK",
+      "parity": "17/48",
+      "largest_step": 62,
+      "caught_by": "parity check"
+    },
+    {
+      "fault": "Standardisation skipped",
+      "begin": "OK",
+      "parity": "17/48",
+      "largest_step": 171,
+      "caught_by": "parity check"
+    },
+    {
+      "fault": "Threshold taken from the float32 model",
+      "begin": "OK",
+      "parity": "38/48",
+      "largest_step": 1,
+      "caught_by": "parity check"
+    }
+  ],
+  "loop_stack_free_bytes": {
+    "at_start": 7116,
+    "lowest": 5868
+  },
+  "free_heap_after_deployment_bytes": 332060,
+  "monitor": {
+    "inference_us_range": [
+      1737,
+      1746
+    ],
+    "sensor_stuck": {
+      "first_flag_window": 17,
+      "alarm_window": 18,
+      "alarm": "autoencoder",
+      "scores_while_stuck": [
+        0.0859,
+        0.1186
+      ],
+      "range_check": "ok throughout"
+    },
+    "vent_stuck": {
+      "first_flag_window": 37,
+      "alarm_window": 38,
+      "alarm": "range threshold",
+      "peak_temperature_c": 26.69,
+      "model_scores_max": 0.0284
+    }
+  },
+  "build_sizes_bytes": {
+    "esp32dev_single": {
+      "ram": 28484,
+      "flash": 327137
+    },
+    "esp32dev_two_models": {
+      "ram": 31108,
+      "flash": 331473
+    },
+    "esp32dev_allops": {
+      "ram": 34204,
+      "flash": 564141
+    },
+    "esp32dev": {
+      "ram": 39512,
+      "flash": 362901
+    }
+  },
+  "log": "esp32_wokwi_log.txt"
+}
