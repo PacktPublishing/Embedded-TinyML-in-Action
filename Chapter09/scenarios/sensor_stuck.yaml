@@ -1,0 +1,21 @@
+name: Chapter 9 deployed model detects a stuck sensor
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 9 model deployment ready.'
+
+  - wait-serial: 'Greenhouse monitor running.'
+  - wait-serial: 'Window 2 (12:15)'
+
+  # The deployed autoencoder confirms the frozen sensor.
+  - set-control:
+      part-id: sensorStuck
+      name: pressed
+      value: 1
+
+  - wait-serial: 'ALARM: autoencoder'
+  - set-control:
+      part-id: sensorStuck
+      name: pressed
+      value: 0

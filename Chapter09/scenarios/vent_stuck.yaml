@@ -1,0 +1,18 @@
+name: Chapter 9 range threshold beside the deployed model
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 9 model deployment ready.'
+
+  - wait-serial: 'Greenhouse monitor running.'
+  - set-control:
+      part-id: ventStuck
+      name: pressed
+      value: 1
+
+  - wait-serial: 'ALARM: range threshold'
+  - set-control:
+      part-id: ventStuck
+      name: pressed
+      value: 0

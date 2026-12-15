@@ -1,0 +1,14 @@
+name: Chapter 9 deployment checks
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 9 model deployment ready.'
+
+  # Both models pass every start-up check before the monitor runs.
+  - wait-serial: 'begin(): OK'
+  - wait-serial: 'Parity greenhouse: 48/48 decisions'
+  - wait-serial: 'begin(): OK'
+  - wait-serial: 'Parity behaviour: 18/18 decisions'
+  - wait-serial: 'Greenhouse monitor running.'
+  - wait-serial: 'Window 1 (12:10)'

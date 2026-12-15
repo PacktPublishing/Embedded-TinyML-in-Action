@@ -1,0 +1,83 @@
+{
+  "Chapter 5 greenhouse autoencoder": {
+    "file": "Chapter05/model/greenhouse_autoencoder_int8.tflite",
+    "bytes": 4456,
+    "operators": {
+      "FULLY_CONNECTED": 4
+    },
+    "input": [
+      1,
+      13
+    ],
+    "output": [
+      1,
+      13
+    ],
+    "types": "int8 in, int8 out"
+  },
+  "Chapter 6 pump autoencoder": {
+    "file": "Chapter06/model/deployed_autoencoder_int8.tflite",
+    "bytes": 4232,
+    "operators": {
+      "FULLY_CONNECTED": 4
+    },
+    "input": [
+      1,
+      16
+    ],
+    "output": [
+      1,
+      16
+    ],
+    "types": "int8 in, int8 out"
+  },
+  "Chapter 6 large pump autoencoder": {
+    "file": "Chapter06/model/large_autoencoder_int8.tflite",
+    "bytes": 6152,
+    "operators": {
+      "FULLY_CONNECTED": 4
+    },
+    "input": [
+      1,
+      16
+    ],
+    "output": [
+      1,
+      16
+    ],
+    "types": "int8 in, int8 out"
+  },
+  "Chapter 7 cold-room classifier": {
+    "file": "Chapter07/model/fault_classifier_int8.tflite",
+    "bytes": 2896,
+    "operators": {
+      "FULLY_CONNECTED": 3,
+      "SOFTMAX": 1
+    },
+    "input": [
+      1,
+      7
+    ],
+    "output": [
+      1,
+      3
+    ],
+    "types": "int8 in, int8 out"
+  },
+  "Chapter 8 behaviour autoencoder": {
+    "file": "Chapter08/model/behavior_model_int8.tflite",
+    "bytes": 2968,
+    "operators": {
+      "FULLY_CONNECTED": 4
+    },
+    "input": [
+      1,
+      7
+    ],
+    "output": [
+      1,
+      7
+    ],
+    "types": "int8 in, int8 out"
+  }
+}

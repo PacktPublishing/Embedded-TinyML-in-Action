@@ -1,0 +1,231 @@
+{
+  "float32": {
+    "bytes": 7636,
+    "python_threshold": 0.02212102897465229,
+    "python_results": {
+      "false_alarms_per_day": 0.0527086383601757,
+      "vent_stuck": {
+        "detected": 12,
+        "episodes": 27,
+        "median_delay_min": 142.5
+      },
+      "heater_failed": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 35.0
+      },
+      "irrigation_missed": {
+        "detected": 4,
+        "episodes": 40,
+        "median_delay_min": 125.0
+      },
+      "sensor_stuck": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 10.0
+      }
+    },
+    "python_agreement_with_float_model": 1.0,
+    "device_status": "OK",
+    "device_arena_bytes_host": 1728,
+    "device_identical_scores": 0.9997364568081991,
+    "device_largest_score_gap": 4.917690429806498e-05,
+    "device_raw_decision_mismatches": 0,
+    "device_confirmed_agreement": 1.0,
+    "device_results": {
+      "false_alarms_per_day": 0.0527086383601757,
+      "vent_stuck": {
+        "detected": 12,
+        "episodes": 27,
+        "median_delay_min": 142.5
+      },
+      "heater_failed": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 35.0
+      },
+      "irrigation_missed": {
+        "detected": 4,
+        "episodes": 40,
+        "median_delay_min": 125.0
+      },
+      "sensor_stuck": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 10.0
+      }
+    }
+  },
+  "dynamic_range": {
+    "bytes": 7636,
+    "python_threshold": 0.02212102897465229,
+    "python_results": {
+      "false_alarms_per_day": 0.0527086383601757,
+      "vent_stuck": {
+        "detected": 12,
+        "episodes": 27,
+        "median_delay_min": 142.5
+      },
+      "heater_failed": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 35.0
+      },
+      "irrigation_missed": {
+        "detected": 4,
+        "episodes": 40,
+        "median_delay_min": 125.0
+      },
+      "sensor_stuck": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 10.0
+      }
+    },
+    "python_agreement_with_float_model": 1.0,
+    "device_status": "OK",
+    "device_arena_bytes_host": 1728,
+    "device_identical_scores": 0.9997364568081991,
+    "device_largest_score_gap": 4.917690429806498e-05,
+    "device_raw_decision_mismatches": 0,
+    "device_confirmed_agreement": 1.0,
+    "device_results": {
+      "false_alarms_per_day": 0.0527086383601757,
+      "vent_stuck": {
+        "detected": 12,
+        "episodes": 27,
+        "median_delay_min": 142.5
+      },
+      "heater_failed": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 35.0
+      },
+      "irrigation_missed": {
+        "detected": 4,
+        "episodes": 40,
+        "median_delay_min": 125.0
+      },
+      "sensor_stuck": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 10.0
+      }
+    }
+  },
+  "int8_per_channel": {
+    "bytes": 6344,
+    "python_threshold": 0.038298383355140686,
+    "python_results": {
+      "false_alarms_per_day": 0.1054172767203514,
+      "vent_stuck": {
+        "detected": 6,
+        "episodes": 27,
+        "median_delay_min": 167.5
+      },
+      "heater_failed": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 47.5
+      },
+      "irrigation_missed": {
+        "detected": 1,
+        "episodes": 40,
+        "median_delay_min": 160.0
+      },
+      "sensor_stuck": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 12.5
+      }
+    },
+    "python_agreement_with_float_model": 0.9977891654465593,
+    "device_status": "OK",
+    "device_arena_bytes_host": 1648,
+    "device_identical_scores": 0.0,
+    "device_largest_score_gap": 149.3693442624999,
+    "device_raw_decision_mismatches": 129801,
+    "device_confirmed_agreement": 0.04498535871156662,
+    "device_results": {
+      "false_alarms_per_day": 0.4216691068814056,
+      "vent_stuck": {
+        "detected": 27,
+        "episodes": 27,
+        "median_delay_min": 0.0
+      },
+      "heater_failed": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 0.0
+      },
+      "irrigation_missed": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 0.0
+      },
+      "sensor_stuck": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 0.0
+      }
+    }
+  },
+  "int8_per_tensor": {
+    "bytes": 4456,
+    "python_threshold": 0.05789066478610039,
+    "python_results": {
+      "false_alarms_per_day": 0.04216691068814055,
+      "vent_stuck": {
+        "detected": 5,
+        "episodes": 27,
+        "median_delay_min": 165.0
+      },
+      "heater_failed": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 45.0
+      },
+      "irrigation_missed": {
+        "detected": 3,
+        "episodes": 40,
+        "median_delay_min": 185.0
+      },
+      "sensor_stuck": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 15.0
+      }
+    },
+    "python_agreement_with_float_model": 0.9974011713030747,
+    "device_status": "OK",
+    "device_arena_bytes_host": 1648,
+    "device_identical_scores": 0.4996852122986823,
+    "device_largest_score_gap": 1.2491518187500787,
+    "device_raw_decision_mismatches": 92,
+    "device_confirmed_agreement": 0.9997144948755491,
+    "device_results": {
+      "false_alarms_per_day": 0.0527086383601757,
+      "vent_stuck": {
+        "detected": 5,
+        "episodes": 27,
+        "median_delay_min": 165.0
+      },
+      "heater_failed": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 45.0
+      },
+      "irrigation_missed": {
+        "detected": 3,
+        "episodes": 40,
+        "median_delay_min": 185.0
+      },
+      "sensor_stuck": {
+        "detected": 40,
+        "episodes": 40,
+        "median_delay_min": 15.0
+      }
+    }
+  },
+  "test_windows": 136600
+}

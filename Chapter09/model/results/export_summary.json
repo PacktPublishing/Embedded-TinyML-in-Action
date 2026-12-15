@@ -1,0 +1,57 @@
+{
+  "greenhouse": {
+    "bytes": 4456,
+    "crc32": "0x24508867",
+    "threshold": 0.05789066478610039,
+    "inputs": 13,
+    "outputs": 13,
+    "in_scale": 0.06700599193572998,
+    "in_zero": -46,
+    "out_scale": 0.06676863133907318,
+    "out_zero": -47
+  },
+  "greenhouse_parity": {
+    "windows": 48,
+    "flagged": 17,
+    "between_float_and_int8_thresholds": 10,
+    "float32_threshold": 0.02212102897465229
+  },
+  "behaviour": {
+    "bytes": 2968,
+    "crc32": "0x3fa8e3ce",
+    "threshold": 2.5570249557495117,
+    "inputs": 7,
+    "outputs": 7,
+    "in_scale": 0.14900466799736023,
+    "in_zero": -95,
+    "out_scale": 0.12833775579929352,
+    "out_zero": -54
+  },
+  "behaviour_parity": {
+    "windows": 18,
+    "flagged": 10
+  },
+  "classifier": {
+    "bytes": 2896,
+    "crc32": "0x6b2e05b8",
+    "threshold": 0.6,
+    "inputs": 7,
+    "outputs": 3,
+    "in_scale": 0.045538533478975296,
+    "in_zero": -60,
+    "out_scale": 0.00390625,
+    "out_zero": -128
+  },
+  "per_channel": {
+    "bytes": 6344,
+    "crc32": "0x86a04dc3",
+    "threshold": 0.038298383355140686,
+    "inputs": 13,
+    "outputs": 13,
+    "in_scale": 0.06700599193572998,
+    "in_zero": -46,
+    "out_scale": 0.06676863133907318,
+    "out_zero": -47
+  },
+  "per_channel_parity_flagged": 19
+}
