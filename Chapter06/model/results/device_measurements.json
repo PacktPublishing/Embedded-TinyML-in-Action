@@ -1,0 +1,42 @@
+{
+  "source": "Wokwi ESP32 simulation via wokwi-cli v0.29.1 and PlatformIO builds, run on 15 December 2026",
+  "streaming_state_bytes": 164,
+  "feature_us_per_window": 23233,
+  "feature_us_range": [
+    22924,
+    23441
+  ],
+  "feature_windows_measured": 21,
+  "inference_us": {
+    "deployed_int8": 1752,
+    "deployed_float32": 1455,
+    "large_int8": 3566
+  },
+  "arena_int8": 1012,
+  "arena_float32": 1120,
+  "arena_large": 1044,
+  "flash_trimmed": 338329,
+  "ram_trimmed": 34296,
+  "flash_allops": 574981,
+  "ram_allops": 39976,
+  "flash_allops_ratio": 55.91965973534972,
+  "parity_float_line": "Parity check (float32): 24/24 scores match, largest relative difference 0.000001: PASS",
+  "parity_int8_line": "Parity check (INT8): 24/24 decisions match, largest score difference 0.0615, 315/384 outputs identical (largest step 8): PASS",
+  "parity_int8_max_diff": 0.0615,
+  "wokwi": {
+    "bearing_wear": "Passed",
+    "misalignment": "Passed",
+    "imbalance": "Passed",
+    "looseness": "Passed",
+    "healthy_operation": "Passed"
+  },
+  "misalignment_window": [
+    "--- Window 4 ---",
+    "Load: 0.81, shaft speed: 24.45 Hz",
+    "Anomaly score:     18.0327 (threshold 1.3952)",
+    "Largest residual:  z 2x amplitude",
+    "Feature time:      23181 us",
+    "Inference time:    1720 us",
+    "Monitor state:     ANOMALY CONFIRMED"
+  ]
+}

@@ -53,18 +53,18 @@ wokwi-cli --timeout 180000 --scenario scenarios/looseness.yaml .
 wokwi-cli --timeout 180000 --scenario scenarios/bearing_wear.yaml .
 ```
 
-Expected start-up output (timings depend on the target):
+Expected start-up output in Wokwi (inference times vary slightly between runs):
 
 ```text
 Chapter 6 vibration monitor ready.
 Op resolver: MicroMutableOpResolver (FullyConnected only)
-Streaming feature state: 168 bytes (a buffered window needs 6144 bytes)
+Streaming feature state: 164 bytes (a buffered window needs 6144 bytes)
 Model benchmark (200 runs each):
-  deployed INT8     model  4232 bytes, arena  1648 bytes, inference ... us
-  deployed float32  model  7220 bytes, arena  1728 bytes, inference ... us
-  64-6 INT8         model  6152 bytes, arena  1680 bytes, inference ... us
-Parity check (float32): 24/24 scores match, largest relative difference 0.000002: PASS
-Deployed model: 16-32-2-32-16 INT8, arena 1648 of 4096 bytes used
+  deployed INT8     model  4232 bytes, arena  1012 bytes, inference 1752 us
+  deployed float32  model  7220 bytes, arena  1120 bytes, inference 1455 us
+  64-6 INT8         model  6152 bytes, arena  1044 bytes, inference 3566 us
+Parity check (float32): 24/24 scores match, largest relative difference 0.000001: PASS
+Deployed model: 16-32-2-32-16 INT8, arena 1012 of 4096 bytes used
 Parity check (INT8): 24/24 decisions match, largest score difference 0.0615, 315/384 outputs identical (largest step 8): PASS
 Anomaly threshold: 1.3952 (INT8)
 Monitoring started.
@@ -102,7 +102,7 @@ PASS: anomaly decisions with two-window confirmation
 ./run_sketch 14 26:4:14         # hold "Misalignment" (GPIO 26) from 4 s to 14 s
 ```
 
-Desktop timings are not meaningful, so they print as 0 µs. Use the ESP32 or Wokwi for timing.
+Desktop timings are not meaningful, so they print as 0 µs, and the desktop reports larger arena sizes because its pointers are 64-bit. Use the ESP32 or Wokwi for timing and arena sizes.
 
 ## Model workflow and experiments
 
@@ -125,7 +125,7 @@ python export_model_header.py      # firmware/model_data.h and firmware/parity_v
 python make_figures.py             # figures/*.png
 ```
 
-After running the firmware, put the measured feature and inference times in `model/results/device_measurements.json` and run `python energy_estimate.py` for the datasheet-based energy estimate.
+The measurements from the ESP32 (Wokwi) runs are recorded in `model/results/device_measurements.json`. `python energy_estimate.py` combines them with datasheet currents for the energy estimate in `model/results/energy_estimate.json`.
 
 Results are written to `model/results/`. INT8 models are converted with per-tensor weight scales because the TensorFlow Lite Micro release used here applies one scale per fully connected layer; see `common.py`.
 
