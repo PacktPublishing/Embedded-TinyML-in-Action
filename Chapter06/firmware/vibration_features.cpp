@@ -59,7 +59,8 @@ void StreamingFeatures::begin(float shaftSpeedHz) {
   count_ = 0;
 }
 
-void StreamingFeatures::addAxis(Axis &axis, float value, float hann) {
+void StreamingFeatures::addAxis(Axis &axis, float value,
+                                float hann) {
   const float v2 = value * value;
   axis.sum1 += value;
   axis.sum2 += v2;

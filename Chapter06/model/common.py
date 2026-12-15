@@ -80,11 +80,13 @@ def arrays(frame):
 
 # ---------------------------------------------------------------- models
 
-def build_autoencoder(hidden, bottleneck, seed, name="autoencoder"):
-    """16 -> hidden -> bottleneck -> hidden -> 16, ReLU inside, linear output.
+def build_autoencoder(hidden, bottleneck, seed,
+                      name="autoencoder"):
+    """Builds a 16-hidden-bottleneck-hidden-16 autoencoder.
 
-    The seed fixes the initial weights; train_autoencoder reuses it for the
-    order in which training windows are shuffled.
+    Hidden layers use ReLU and the output is linear. The seed
+    fixes the initial weights; train_autoencoder reuses it for
+    the order in which training windows are shuffled.
     """
     tf.keras.utils.set_random_seed(seed)
     return tf.keras.Sequential([
@@ -96,16 +98,20 @@ def build_autoencoder(hidden, bottleneck, seed, name="autoencoder"):
     ], name=name)
 
 
-def train_autoencoder(model, x_train, x_val, seed, epochs=300, patience=20,
-                      y_train=None, y_val=None, callbacks=(), lr=0.003):
+def train_autoencoder(model, x_train, x_val, seed, epochs=300,
+                      patience=20, y_train=None, y_val=None,
+                      callbacks=(), lr=0.003):
     tf.keras.utils.set_random_seed(seed)
-    model.compile(optimizer=tf.keras.optimizers.Adam(lr), loss="mse")
+    optimiser = tf.keras.optimizers.Adam(lr)
+    model.compile(optimizer=optimiser, loss="mse")
     history = model.fit(
         x_train, x_train if y_train is None else y_train,
-        validation_data=(x_val, x_val if y_val is None else y_val),
+        validation_data=(x_val,
+                         x_val if y_val is None else y_val),
         epochs=epochs, batch_size=256, verbose=0, shuffle=True,
         callbacks=[tf.keras.callbacks.EarlyStopping(
-            patience=patience, restore_best_weights=True), *callbacks],
+            patience=patience, restore_best_weights=True),
+            *callbacks],
     )
     return history
 
@@ -121,28 +127,34 @@ def keras_scores(model, x):
 # ---------------------------------------------------------------- TFLite
 
 def to_tflite(model, mode, x_train=None):
-    """mode: 'float32', 'dynamic_range', or 'int8' (full integer)."""
+    """mode: 'float32', 'dynamic_range', or 'int8'."""
     converter = tf.lite.TFLiteConverter.from_keras_model(model)
     if mode in ("dynamic_range", "int8"):
         converter.optimizations = [tf.lite.Optimize.DEFAULT]
     if mode == "int8":
         rng = np.random.default_rng(SEED)
-        sample = x_train[rng.choice(len(x_train), size=min(1000, len(x_train)), replace=False)]
+        count = min(1000, len(x_train))
+        sample = x_train[rng.choice(len(x_train), size=count,
+                                    replace=False)]
 
-        def representative_dataset():
+        def representative():
             for row in sample:
                 yield [row.reshape(1, -1)]
 
-        converter.representative_dataset = representative_dataset
-        converter.target_spec.supported_ops = [tf.lite.OpsSet.TFLITE_BUILTINS_INT8]
+        converter.representative_dataset = representative
+        int8_ops = tf.lite.OpsSet.TFLITE_BUILTINS_INT8
+        converter.target_spec.supported_ops = [int8_ops]
         converter.inference_input_type = tf.int8
         converter.inference_output_type = tf.int8
     if mode in ("dynamic_range", "int8"):
-        # Recent converters give each dense-layer output neuron its own weight
-        # scale (per-channel). The TensorFlow Lite Micro release used by the
-        # firmware applies only one scale per fully connected layer, so ask
-        # for per-tensor weights to keep device and host results identical.
-        converter._experimental_disable_per_channel_quantization_for_dense_layers = True
+        # Recent converters give every output neuron of a
+        # dense layer its own weight scale (per-channel). The
+        # TensorFlow Lite Micro release used by the firmware
+        # applies one scale per fully connected layer, so
+        # request per-tensor weights to keep device and host
+        # results identical.
+        setattr(converter, "_experimental_disable_per_channel_"
+                "quantization_for_dense_layers", True)
     return converter.convert()
 
 
@@ -182,10 +194,12 @@ def threshold_from(healthy_val_scores, percentile=THRESHOLD_PERCENTILE):
 
 
 def false_alarms_per_day(frame, scores, threshold):
-    """Confirmed alarms on healthy machines, scaled to one window per minute.
+    """Confirmed false alarms per day on healthy machines.
 
-    An alarm is raised when CONFIRMATION_WINDOWS consecutive windows from the
-    same machine exceed the threshold; a new alarm needs the state to clear.
+    An alarm is raised when CONFIRMATION_WINDOWS consecutive
+    windows from one machine exceed the threshold; a new alarm
+    needs the state to clear first. Rates assume one window per
+    minute.
     """
     alarms = 0
     windows = 0

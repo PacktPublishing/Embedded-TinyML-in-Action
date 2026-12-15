@@ -98,25 +98,29 @@ bool checkInt8Parity(AutoencoderRunner &runner) {
   for (size_t i = 0; i < Parity::COUNT; ++i) {
     const float score = runner.score(Parity::FEATURES[i]).score;
     for (size_t k = 0; k < n; ++k) {
-      const int step = abs(runner.rawOutput(k) - Parity::INT8_OUTPUT[i][k]);
+      const int step =
+          abs(runner.rawOutput(k) - Parity::INT8_OUTPUT[i][k]);
       if (step == 0) ++identical;
       if (step > largestStep) largestStep = step;
     }
-    worstScore = fmaxf(worstScore, fabsf(score - Parity::INT8_SCORE[i]));
+    const float gap = fabsf(score - Parity::INT8_SCORE[i]);
+    worstScore = fmaxf(worstScore, gap);
     if ((score > ModelData::THRESHOLD_INT8) ==
         (Parity::INT8_SCORE[i] > ModelData::THRESHOLD_INT8)) {
       ++sameDecision;
     }
   }
-  const bool pass = sameDecision == Parity::COUNT &&
-                    worstScore <= 0.1f * ModelData::THRESHOLD_INT8;
-  Serial.printf("Parity check (INT8): %u/%u decisions match, largest score "
-                "difference %.4f, %u/%u outputs identical (largest step %d): %s\n",
+  const float limit = 0.1f * ModelData::THRESHOLD_INT8;
+  const bool pass =
+      sameDecision == Parity::COUNT && worstScore <= limit;
+  Serial.printf("Parity check (INT8): %u/%u decisions match, "
+                "largest score difference %.4f, %u/%u outputs "
+                "identical (largest step %d): %s\n",
                 static_cast<unsigned>(sameDecision),
-                static_cast<unsigned>(Parity::COUNT), worstScore,
-                static_cast<unsigned>(identical),
-                static_cast<unsigned>(Parity::COUNT * n), largestStep,
-                pass ? "PASS" : "FAIL");
+                static_cast<unsigned>(Parity::COUNT),
+                worstScore, static_cast<unsigned>(identical),
+                static_cast<unsigned>(Parity::COUNT * n),
+                largestStep, pass ? "PASS" : "FAIL");
   return pass;
 }
 

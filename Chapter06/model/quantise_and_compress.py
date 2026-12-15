@@ -86,7 +86,7 @@ print("INT8 with the float threshold:", brief(quantisation["int8_with_float_thre
 
 # ------------------------------------------------ magnitude (unstructured) pruning
 class KeepPruned(tf.keras.callbacks.Callback):
-    """Re-applies the pruning masks after every training step."""
+    """Re-applies the pruning masks after each training step."""
 
     def __init__(self, masks):
         super().__init__()
@@ -99,9 +99,11 @@ class KeepPruned(tf.keras.callbacks.Callback):
 
 
 def magnitude_prune(model, sparsity):
-    """Zeroes the smallest-magnitude weights across all layers."""
-    dense = [layer for layer in model.layers if layer.get_weights()]
-    magnitudes = np.concatenate([np.abs(l.get_weights()[0]).ravel() for l in dense])
+    """Zeroes the smallest weights across all layers."""
+    dense = [layer for layer in model.layers
+             if layer.get_weights()]
+    magnitudes = np.concatenate(
+        [np.abs(l.get_weights()[0]).ravel() for l in dense])
     cutoff = np.quantile(magnitudes, sparsity)
     masks = []
     for layer in dense:
@@ -134,17 +136,22 @@ pruning["unpruned"] = {"measured_sparsity": 0.0, "int8_bytes": len(blobs["int8"]
 
 # ------------------------------------------------ structured pruning (remove neurons)
 def neuron_prune(model, keep):
-    """Keeps the `keep` strongest neurons in both 32-unit hidden layers."""
+    """Keeps the `keep` strongest neurons per hidden layer."""
     w = [layer.get_weights() for layer in model.layers]
-    small = build_autoencoder(keep, BOTTLENECK, SEED, name=f"structured_{keep}")
-    # Encoder hidden layer: importance = incoming plus outgoing weight norm.
-    enc = np.linalg.norm(w[0][0], axis=0) * np.linalg.norm(w[1][0], axis=1)
+    small = build_autoencoder(keep, BOTTLENECK, SEED,
+                              name=f"structured_{keep}")
+    # Importance: incoming times outgoing weight norm.
+    enc = (np.linalg.norm(w[0][0], axis=0)
+           * np.linalg.norm(w[1][0], axis=1))
     e_idx = np.sort(np.argsort(enc)[-keep:])
-    dec = np.linalg.norm(w[2][0], axis=0) * np.linalg.norm(w[3][0], axis=1)
+    dec = (np.linalg.norm(w[2][0], axis=0)
+           * np.linalg.norm(w[3][0], axis=1))
     d_idx = np.sort(np.argsort(dec)[-keep:])
-    small.layers[0].set_weights([w[0][0][:, e_idx], w[0][1][e_idx]])
+    small.layers[0].set_weights(
+        [w[0][0][:, e_idx], w[0][1][e_idx]])
     small.layers[1].set_weights([w[1][0][e_idx, :], w[1][1]])
-    small.layers[2].set_weights([w[2][0][:, d_idx], w[2][1][d_idx]])
+    small.layers[2].set_weights(
+        [w[2][0][:, d_idx], w[2][1][d_idx]])
     small.layers[3].set_weights([w[3][0][d_idx, :], w[3][1]])
     return small
 
