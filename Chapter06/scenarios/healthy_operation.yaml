@@ -1,0 +1,20 @@
+name: Chapter 6 healthy operation and start-up checks
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 6 vibration monitor ready.'
+  - wait-serial: 'Op resolver: MicroMutableOpResolver (FullyConnected only)'
+  - wait-serial: 'Model benchmark (200 runs each):'
+
+  # The float32 and INT8 models must reproduce the Python results.
+  - wait-serial: 'Parity check (float32): 24/24 scores match'
+  - wait-serial: 'Deployed model: 16-32-2-32-16 INT8'
+  - wait-serial: 'Parity check (INT8): 24/24 decisions match'
+  - wait-serial: 'Monitoring started.'
+
+  # A healthy motor stays normal.
+  - wait-serial: '--- Window 1 ---'
+  - wait-serial: 'Monitor state:     NORMAL'
+  - wait-serial: '--- Window 5 ---'
+  - wait-serial: 'Monitor state:     NORMAL'

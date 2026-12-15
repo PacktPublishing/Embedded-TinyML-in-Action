@@ -1,0 +1,21 @@
+name: Chapter 6 misalignment
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Monitoring started.'
+  - wait-serial: '--- Window 2 ---'
+  - wait-serial: 'Monitor state:     NORMAL'
+
+  # Coupling misalignment raises axial vibration at twice running speed.
+  - set-control:
+      part-id: misalignment
+      name: pressed
+      value: 1
+
+  # One window above the threshold is suspected; two in a row are confirmed.
+  - wait-serial: 'Monitor state:     ANOMALY SUSPECTED'
+  - wait-serial: 'Monitor state:     ANOMALY CONFIRMED'
+
+  # The largest residual points at the affected feature.
+  - wait-serial: 'Largest residual:  z 2x amplitude'

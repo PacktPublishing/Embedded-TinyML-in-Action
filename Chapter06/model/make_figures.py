@@ -1,0 +1,94 @@
+"""Draws the chapter's data figures from the saved experiment results."""
+
+import json
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+
+from common import FIGURES, RESULTS, ROOT, arrays, load_soak, load_splits, tflite_scores
+
+BLUE, ORANGE = "#257de0", "#f47230"
+INK, MUTED, GRID = "#191919", "#666666", "#e4e4e4"
+
+plt.rcParams.update({
+    "font.family": "DejaVu Sans", "font.size": 10, "axes.edgecolor": MUTED,
+    "axes.labelcolor": INK, "xtick.color": MUTED, "ytick.color": MUTED,
+    "axes.spines.top": False, "axes.spines.right": False, "axes.grid": True,
+    "grid.color": GRID, "grid.linewidth": 0.6, "legend.frameon": False,
+    "savefig.dpi": 300, "savefig.bbox": "tight",
+})
+
+# ------------------------------------------------ learning curve
+exp1 = json.loads((RESULTS / "training_experiment.json").read_text())
+curve = exp1["learning_curve"]
+epochs = np.arange(1, len(curve["loss"]) + 1)
+fig, ax = plt.subplots(figsize=(6.0, 3.4))
+ax.plot(epochs, curve["loss"], color=BLUE, lw=2, label="Training loss")
+ax.plot(epochs, curve["val_loss"], color=ORANGE, lw=2, label="Validation loss")
+best = curve["best_epoch"]
+ax.axvline(best, color=MUTED, lw=1, ls="--")
+ax.annotate(f"Best epoch {best}\n(weights restored)", xy=(best, curve["val_loss"][best - 1]),
+            xytext=(best - 95, max(curve["val_loss"]) * 0.35), color=INK, fontsize=9,
+            arrowprops={"arrowstyle": "-", "color": MUTED, "lw": 0.8})
+ax.set_yscale("log")
+ax.set_xlabel("Epoch")
+ax.set_ylabel("Reconstruction loss (MSE, log scale)")
+ax.legend(loc="upper right")
+fig.savefig(FIGURES / "learning_curve.png")
+plt.close(fig)
+
+# ------------------------------------------------ size versus detection
+sweep = json.loads((RESULTS / "size_sweep.json").read_text())
+selected = (sweep["selected"]["hidden"], sweep["selected"]["bottleneck"])
+fig, ax = plt.subplots(figsize=(6.0, 3.6))
+for label, colour, rows in (
+        ("Hidden width sweep (bottleneck 6)", BLUE,
+         [r for r in sweep["configs"] if r["bottleneck"] == 6]),
+        ("Bottleneck sweep (hidden width 32)", ORANGE,
+         [r for r in sweep["configs"] if r["hidden"] == 32])):
+    rows = sorted(rows, key=lambda r: r["parameters"])
+    x = [r["parameters"] for r in rows]
+    y = [r["test_f1"] for r in rows]
+    e = [r["test_f1_std"] for r in rows]
+    ax.errorbar(x, y, yerr=e, color=colour, lw=2, marker="o", ms=6, capsize=3,
+                mec="white", mew=1.5, label=label)
+    for r in rows:
+        ax.annotate(f"{r['hidden']}-{r['bottleneck']}", (r["parameters"], r["test_f1"]),
+                    textcoords="offset points", xytext=(0, 8), ha="center",
+                    fontsize=8, color=INK)
+chosen = next(r for r in sweep["configs"] if (r["hidden"], r["bottleneck"]) == selected)
+ax.scatter([chosen["parameters"]], [chosen["test_f1"]], s=180, facecolors="none",
+           edgecolors=INK, linewidths=1.5, zorder=5)
+ax.set_xscale("log")
+ax.set_xlabel("Trainable parameters (log scale)")
+ax.set_ylabel("Test F1 score (mean of 3 seeds)")
+ax.legend(loc="lower right", fontsize=8.5)
+fig.savefig(FIGURES / "size_sweep.png")
+plt.close(fig)
+
+# ------------------------------------------------ INT8 score distribution
+data, mean, scale = load_splits()
+soak = load_soak(mean, scale)
+test = data[data.split == "test"]
+blob = (ROOT / "deployed_autoencoder_int8.tflite").read_bytes()
+compression = json.loads((RESULTS / "compression.json").read_text())
+threshold = compression["quantisation"]["int8"]["threshold"]
+healthy = tflite_scores(blob, arrays(soak))
+faulty = tflite_scores(blob, arrays(test[test.fault != "none"]))
+bins = np.logspace(np.log10(min(healthy.min(), faulty.min())),
+                   np.log10(max(healthy.max(), faulty.max())), 60)
+fig, ax = plt.subplots(figsize=(6.0, 3.4))
+ax.hist(healthy, bins=bins, color=BLUE, alpha=0.75, density=True, label="Healthy (day-long soak runs)")
+ax.hist(faulty, bins=bins, color=ORANGE, alpha=0.75, density=True, label="Faulty (test machines)")
+ax.axvline(threshold, color=INK, lw=1.2, ls="--")
+ax.text(threshold * 1.08, ax.get_ylim()[1] * 0.9, f"INT8 threshold\n{threshold:.3f}",
+        color=INK, fontsize=9, va="top")
+ax.set_xscale("log")
+ax.set_xlabel("Anomaly score: INT8 reconstruction error (log scale)")
+ax.set_ylabel("Density")
+ax.legend(loc="upper right", fontsize=8.5)
+fig.savefig(FIGURES / "int8_score_distribution.png")
+plt.close(fig)
+print("Figures written to", FIGURES)

@@ -90,6 +90,11 @@ converter.representative_dataset = representative_dataset
 converter.target_spec.supported_ops = [tf.lite.OpsSet.TFLITE_BUILTINS_INT8]
 converter.inference_input_type = tf.int8
 converter.inference_output_type = tf.int8
+# Recent converters give each dense-layer output neuron its own weight scale
+# (per-channel). The TensorFlow Lite Micro release used by the firmware applies
+# one scale per fully connected layer, so request per-tensor weights to keep the
+# ESP32 results identical to the results measured here.
+converter._experimental_disable_per_channel_quantization_for_dense_layers = True
 tflite_model = converter.convert()
 (ROOT / "fault_classifier_int8.tflite").write_bytes(tflite_model)
 

@@ -1,0 +1,16 @@
+.pio/
+.vscode/
+.DS_Store
+*.log
+*.bin
+*.elf
+.venv-ml/
+model/*.csv
+model/*.keras
+model/__pycache__/
+vibration_lab
+build/
+model/results/__pycache__/
+run_sketch
+*_test
+!tests/*_test.cpp

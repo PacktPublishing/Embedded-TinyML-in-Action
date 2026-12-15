@@ -1,0 +1,21 @@
+name: Chapter 6 looseness
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Monitoring started.'
+  - wait-serial: '--- Window 2 ---'
+  - wait-serial: 'Monitor state:     NORMAL'
+
+  # A loose mounting foot adds a half-order component.
+  - set-control:
+      part-id: looseness
+      name: pressed
+      value: 1
+
+  # One window above the threshold is suspected; two in a row are confirmed.
+  - wait-serial: 'Monitor state:     ANOMALY SUSPECTED'
+  - wait-serial: 'Monitor state:     ANOMALY CONFIRMED'
+
+  # The largest residual points at the affected feature.
+  - wait-serial: 'Largest residual:  y 0.5x amplitude'

@@ -1,0 +1,18 @@
+name: Chapter 6 imbalance
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Monitoring started.'
+  - wait-serial: '--- Window 2 ---'
+  - wait-serial: 'Monitor state:     NORMAL'
+
+  # A heavy spot on the rotor raises the once-per-revolution vibration.
+  - set-control:
+      part-id: imbalance
+      name: pressed
+      value: 1
+
+  # One window above the threshold is suspected; two in a row are confirmed.
+  - wait-serial: 'Monitor state:     ANOMALY SUSPECTED'
+  - wait-serial: 'Monitor state:     ANOMALY CONFIRMED'

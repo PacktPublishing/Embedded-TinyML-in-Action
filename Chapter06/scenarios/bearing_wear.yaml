@@ -1,0 +1,21 @@
+name: Chapter 6 bearing wear
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Monitoring started.'
+  - wait-serial: '--- Window 2 ---'
+  - wait-serial: 'Monitor state:     NORMAL'
+
+  # An outer-race defect adds impacts that ring at high frequency.
+  - set-control:
+      part-id: bearingWear
+      name: pressed
+      value: 1
+
+  # One window above the threshold is suspected; two in a row are confirmed.
+  - wait-serial: 'Monitor state:     ANOMALY SUSPECTED'
+  - wait-serial: 'Monitor state:     ANOMALY CONFIRMED'
+
+  # The largest residual points at the affected feature.
+  - wait-serial: 'Largest residual:  y high-frequency RMS'

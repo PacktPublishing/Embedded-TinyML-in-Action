@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "author": "Embedded TinyML in Action",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "imbalance",
+      "top": -190,
+      "left": -260,
+      "attrs": {
+        "label": "Imbalance",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "misalignment",
+      "top": -105,
+      "left": -260,
+      "attrs": {
+        "label": "Misalignment",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "looseness",
+      "top": -20,
+      "left": -260,
+      "attrs": {
+        "label": "Looseness",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "bearingWear",
+      "top": 65,
+      "left": -260,
+      "attrs": {
+        "label": "Bearing wear",
+        "bounce": "0"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "imbalance:1.l",
+      "esp:27",
+      "green",
+      []
+    ],
+    [
+      "imbalance:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "misalignment:1.l",
+      "esp:26",
+      "green",
+      []
+    ],
+    [
+      "misalignment:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "looseness:1.l",
+      "esp:25",
+      "green",
+      []
+    ],
+    [
+      "looseness:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "bearingWear:1.l",
+      "esp:33",
+      "green",
+      []
+    ],
+    [
+      "bearingWear:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
