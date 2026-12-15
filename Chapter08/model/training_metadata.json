@@ -31,12 +31,12 @@
   "model_parameters": 120,
   "normal_false_positive_rate": 0.006,
   "weak_abnormal_detection_rate": 0.994,
-  "int8_anomaly_threshold": 2.568772554397583,
+  "int8_anomaly_threshold": 2.5570249557495117,
   "int8_input_scale": 0.14900466799736023,
   "int8_input_zero_point": -95,
-  "int8_output_scale": 0.1283377707004547,
+  "int8_output_scale": 0.12833775579929352,
   "int8_output_zero_point": -54,
-  "int8_model_size_bytes": 3432,
+  "int8_model_size_bytes": 2968,
   "int8_normal_false_positive_rate": 0.005333333333333333,
-  "int8_weak_abnormal_detection_rate": 0.9933333333333333
+  "int8_weak_abnormal_detection_rate": 0.9946666666666667
 }

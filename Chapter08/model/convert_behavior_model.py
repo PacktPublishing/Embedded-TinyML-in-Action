@@ -48,6 +48,15 @@ converter.target_spec.supported_ops = [
 converter.inference_input_type = tf.int8
 converter.inference_output_type = tf.int8
 
+# The pinned TFLM build applies one weight scale per fully
+# connected layer, so keep dense weights per tensor.
+setattr(
+    converter,
+    "_experimental_disable_per_channel_"
+    "quantization_for_dense_layers",
+    True,
+)
+
 tflite_model = converter.convert()
 
 model_path = ROOT / "behavior_model_int8.tflite"

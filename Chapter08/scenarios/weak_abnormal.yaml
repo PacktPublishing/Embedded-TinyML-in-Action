@@ -42,8 +42,8 @@ steps:
   # TinyML should detect the combined weak pattern.
   - wait-serial: '--- Observation Window 2 ---'
   - wait-serial: 'Enclosure opened:      NO'
-  - wait-serial: 'Peripheral failures:   0 failed checks'
   - wait-serial: 'Peak movement:'
   - wait-serial: 'Packets sent:'
+  - wait-serial: 'Peripheral failures:   0 failed checks'
   - wait-serial: 'TinyML reconstruction error:'
   - wait-serial: 'TinyML classification:       ABNORMAL'
