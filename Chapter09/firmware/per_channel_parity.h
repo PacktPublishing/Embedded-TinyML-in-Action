@@ -7,12 +7,9 @@
 // scored by the per-channel model.
 // Raw features, Python's INT8 outputs and scores, and decisions at
 // threshold 0.0382984.
-struct PerChannelParity {
-  static constexpr size_t COUNT = 48;
-  static constexpr size_t FEATURES = 13;
-  static constexpr size_t OUTPUTS = 13;
+namespace PerChannelParityData {
 
-  static constexpr float RAW_FEATURES[COUNT][FEATURES] = {
+constexpr float RAW_FEATURES[48][13] = {
     {16.7150002f, 0.152559996f, 16.5f, 17.0f, -2.82405996f, 72.7599869f, 2.90849996f, 66.5f, 76.0999985f, 56.8601494f, 0.0f, 0.980790019f, -0.195089996f},
     {16.7999992f, 0.0774599984f, 16.6000004f, 16.8999996f, -0.324809998f, 68.2599869f, 0.438630015f, 67.4000015f, 69.0f, -4.7458601f, 0.0f, 0.555570006f, 0.831470013f},
     {16.0400009f, 0.0860200003f, 15.8999996f, 16.2000008f, 0.433079988f, 80.6399994f, 0.443170011f, 79.5999985f, 81.5f, 4.76390982f, 0.0500000007f, 0.854910016f, -0.518769979f},
@@ -62,7 +59,7 @@ struct PerChannelParity {
     {24.2000008f, 0.0f, 24.2000008f, 24.2000008f, 0.0f, 64.8000031f, 0.0f, 64.8000031f, 64.8000031f, 0.0f, 0.0f, -0.896870017f, -0.442290008f},
     {20.5f, 0.0f, 20.5f, 20.5f, 0.0f, 73.8000031f, 0.0f, 73.8000031f, 73.8000031f, 0.0f, 0.0f, -0.279830009f, -0.960049987f}};
 
-  static constexpr int8_t INT8_OUTPUT[COUNT][OUTPUTS] = {
+constexpr int8_t INT8_OUTPUT[48][13] = {
     {-60, -39, -61, -59, -66, -33, 74, -41, -26, 47, -51, -27, -53},
     {-60, -59, -59, -60, -45, -40, -51, -40, -40, -53, -50, -37, -29},
     {-62, -58, -62, -63, -45, -17, -49, -17, -18, -38, 6, -28, -58},
@@ -112,7 +109,7 @@ struct PerChannelParity {
     {-26, -77, -25, -27, -48, -46, -56, -46, -47, -48, -48, -65, -56},
     {-44, -76, -44, -45, -44, -29, -58, -29, -30, -45, -47, -51, -68}};
 
-  static constexpr float SCORE[COUNT] = {
+constexpr float SCORE[48] = {
     0.00921780709f, 0.0100526018f, 0.00627542753f, 0.0186228734f,
     0.0415691994f, 0.0172502734f, 0.016224457f, 0.013497537f,
     0.0136404438f, 0.00546531193f, 0.0111611299f, 0.0128953476f,
@@ -125,4 +122,21 @@ struct PerChannelParity {
     0.00781940296f, 0.00793501548f, 0.00481754541f, 0.00632213894f,
     0.128958195f, 0.118397072f, 0.0867898613f, 0.121109709f,
     0.084429957f, 0.115328662f, 0.113415398f, 0.10676837f};
+
+}  // namespace PerChannelParityData
+
+// Accessors, so the parity check can take this set as a template
+// argument. The ESP32 toolchain compiles C++11, where static array
+// members of a struct need a separate definition; functions do not.
+struct PerChannelParity {
+  static constexpr size_t COUNT = 48;
+  static constexpr size_t FEATURES = 13;
+  static constexpr size_t OUTPUTS = 13;
+  static float raw(size_t i, size_t k) {
+    return PerChannelParityData::RAW_FEATURES[i][k];
+  }
+  static int8_t output(size_t i, size_t k) {
+    return PerChannelParityData::INT8_OUTPUT[i][k];
+  }
+  static float score(size_t i) { return PerChannelParityData::SCORE[i]; }
 };

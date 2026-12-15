@@ -106,7 +106,7 @@ void standardisedRows(const ModelManifest &m, float *out) {
   for (size_t i = 0; i < Parity::COUNT; ++i) {
     for (size_t k = 0; k < Parity::FEATURES; ++k) {
       out[i * Parity::FEATURES + k] =
-          (Parity::RAW_FEATURES[i][k] - m.featureMean[k]) /
+          (Parity::raw(i, k) - m.featureMean[k]) /
           m.featureScale[k];
     }
   }

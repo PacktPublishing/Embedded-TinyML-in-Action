@@ -43,7 +43,7 @@ ParityResult checkParity(
   for (size_t i = 0; i < Parity::COUNT; ++i) {
     float raw[Parity::FEATURES];
     for (size_t k = 0; k < Parity::FEATURES; ++k) {
-      raw[k] = Parity::RAW_FEATURES[i][k];
+      raw[k] = Parity::raw(i, k);
     }
     ModelOutput out;
     if (fault == FeatureFault::SwappedOrder) {
@@ -56,15 +56,15 @@ ParityResult checkParity(
               : runner.score(raw);
     for (size_t k = 0; k < Parity::OUTPUTS; ++k) {
       const int step =
-          abs(runner.rawOutput(k) - Parity::INT8_OUTPUT[i][k]);
+          abs(runner.rawOutput(k) - Parity::output(i, k));
       if (step == 0) ++r.identicalOutputs;
       if (step > r.largestStep) r.largestStep = step;
       ++r.totalOutputs;
     }
     r.largestScoreGap = fmaxf(
-        r.largestScoreGap, fabsf(out.score - Parity::SCORE[i]));
+        r.largestScoreGap, fabsf(out.score - Parity::score(i)));
     if ((out.score > threshold) ==
-        (Parity::SCORE[i] > referenceThreshold)) {
+        (Parity::score(i) > referenceThreshold)) {
       ++r.decisionsMatched;
     }
   }
