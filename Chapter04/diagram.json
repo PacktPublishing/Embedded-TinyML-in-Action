@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "author": "Embedded TinyML in Action",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "failedReads",
+      "top": -190,
+      "left": -260,
+      "attrs": {
+        "label": "Failed reads",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "spikes",
+      "top": -105,
+      "left": -260,
+      "attrs": {
+        "label": "Spikes",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "stuckSensor",
+      "top": -20,
+      "left": -260,
+      "attrs": {
+        "label": "Stuck sensor",
+        "bounce": "0"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "failedReads:1.l",
+      "esp:27",
+      "green",
+      []
+    ],
+    [
+      "failedReads:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "spikes:1.l",
+      "esp:26",
+      "green",
+      []
+    ],
+    [
+      "spikes:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "stuckSensor:1.l",
+      "esp:25",
+      "green",
+      []
+    ],
+    [
+      "stuckSensor:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ]
+  ],
+  "serialMonitor": {
+    "display": "terminal"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,26 @@
+name: Chapter 4 failed reads
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 4 greenhouse data pipeline ready.'
+  - wait-serial: 'Largest feature difference: 0.0000'
+
+  - wait-serial: '--- Window 1 (11:10) ---'
+  - wait-serial: 'Data quality: GOOD'
+
+  # One read in four now fails. The cleaner holds the last valid
+  # value, so the windows stay usable but are reported degraded.
+  - set-control:
+      part-id: failedReads
+      name: pressed
+      value: 1
+
+  - wait-serial: 'Data quality: DEGRADED'
+  - set-control:
+      part-id: failedReads
+      name: pressed
+      value: 0
+
+  # After the fault clears, the held samples leave the window.
+  - wait-serial: 'Data quality: GOOD'

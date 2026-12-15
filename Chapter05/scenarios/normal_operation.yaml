@@ -1,0 +1,15 @@
+name: Chapter 5 normal operation
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 5 greenhouse anomaly detectors ready.'
+  - wait-serial: 'Autoencoder: ready'
+  - wait-serial: 'tree 24/24: PASS'
+
+  # Normal windows: every detector reports ok.
+  - wait-serial: '--- Window 1 (12:10) ---'
+  - wait-serial: 'Range:       ok'
+  - wait-serial: 'Tree:        ok'
+  - wait-serial: '--- Window 6 (12:35) ---'
+  - wait-serial: 'Range:       ok'

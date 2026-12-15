@@ -1,0 +1,24 @@
+name: Chapter 5 stuck sensor
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 5 greenhouse anomaly detectors ready.'
+  - wait-serial: 'Autoencoder: ready'
+  - wait-serial: 'tree 24/24: PASS'
+
+  - wait-serial: '--- Window 2 (12:15) ---'
+
+  # The sensor freezes at plausible values. The range threshold
+  # stays quiet; the autoencoder and the tree confirm it.
+  - set-control:
+      part-id: sensorStuck
+      name: pressed
+      value: 1
+
+  - wait-serial: 'Tree:        CONFIRMED'
+  - wait-serial: 'ALARM: autoencoder'
+  - set-control:
+      part-id: sensorStuck
+      name: pressed
+      value: 0

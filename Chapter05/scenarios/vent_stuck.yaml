@@ -1,0 +1,23 @@
+name: Chapter 5 vent stuck closed
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 5 greenhouse anomaly detectors ready.'
+  - wait-serial: 'Autoencoder: ready'
+  - wait-serial: 'tree 24/24: PASS'
+
+  - wait-serial: '--- Window 1 (12:10) ---'
+
+  # The vents stay shut on a sunny afternoon. The air passes the
+  # controller's 26 C limit, which the range threshold confirms.
+  - set-control:
+      part-id: ventStuck
+      name: pressed
+      value: 1
+
+  - wait-serial: 'ALARM: range threshold'
+  - set-control:
+      part-id: ventStuck
+      name: pressed
+      value: 0

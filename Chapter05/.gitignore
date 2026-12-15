@@ -1,0 +1,15 @@
+.pio/
+.vscode/
+.DS_Store
+*.log
+*.bin
+*.elf
+.venv-ml/
+build/
+model/*.csv
+model/*.keras
+model/__pycache__/
+detector_lab
+run_sketch
+*_test
+!tests/*_test.cpp

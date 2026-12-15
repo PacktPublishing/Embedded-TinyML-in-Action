@@ -1,0 +1,23 @@
+name: Chapter 4 stuck sensor
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 4 greenhouse data pipeline ready.'
+  - wait-serial: 'Largest feature difference: 0.0000'
+
+  - wait-serial: '--- Window 1 (11:10) ---'
+
+  # The sensor freezes. Every reading is plausible, so nothing is
+  # rejected, but the window spread falls to zero.
+  - set-control:
+      part-id: stuckSensor
+      name: pressed
+      value: 1
+
+  - wait-serial: 'Temperature: mean'
+  - wait-serial: 'std 0.00'
+  - set-control:
+      part-id: stuckSensor
+      name: pressed
+      value: 0

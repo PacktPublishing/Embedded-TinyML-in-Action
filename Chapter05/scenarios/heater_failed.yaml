@@ -1,0 +1,23 @@
+name: Chapter 5 heater failure
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 5 greenhouse anomaly detectors ready.'
+  - wait-serial: 'Autoencoder: ready'
+  - wait-serial: 'tree 24/24: PASS'
+
+  - wait-serial: '--- Window 1 (12:10) ---'
+
+  # The heater fails. Nothing changes until evening, when the
+  # greenhouse cools below the 16 C the heater normally holds.
+  - set-control:
+      part-id: heaterFailed
+      name: pressed
+      value: 1
+
+  - wait-serial: 'ALARM: range threshold'
+  - set-control:
+      part-id: heaterFailed
+      name: pressed
+      value: 0

@@ -1,0 +1,21 @@
+name: Chapter 4 spikes
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 4 greenhouse data pipeline ready.'
+  - wait-serial: 'Largest feature difference: 0.0000'
+
+  - wait-serial: '--- Window 1 (11:10) ---'
+
+  # Frequent single-sample spikes are rejected by the step check.
+  - set-control:
+      part-id: spikes
+      name: pressed
+      value: 1
+
+  - wait-serial: 'Spikes removed:'
+  - set-control:
+      part-id: spikes
+      name: pressed
+      value: 0

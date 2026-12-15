@@ -1,0 +1,10 @@
+.pio/
+.vscode/
+.DS_Store
+*.log
+*.bin
+*.elf
+pipeline_lab
+run_sketch
+*_test
+!tests/*_test.cpp

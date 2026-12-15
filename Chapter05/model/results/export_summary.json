@@ -1,0 +1,9 @@
+{
+  "tree_depth": 4,
+  "tree_leaves": 11,
+  "tree_nodes": 21,
+  "model_bytes": 4456,
+  "parity_windows": 24,
+  "parity_flagged_by_autoencoder": 8,
+  "parity_flagged_by_tree": 9
+}

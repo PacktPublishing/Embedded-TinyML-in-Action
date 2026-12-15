@@ -1,0 +1,13 @@
+name: Chapter 4 normal pipeline
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 4 greenhouse data pipeline ready.'
+  - wait-serial: 'Largest feature difference: 0.0000'
+
+  # Normal readings: windows fill and the data quality is good.
+  - wait-serial: '--- Window 1 (11:10) ---'
+  - wait-serial: 'Data quality: GOOD'
+  - wait-serial: '--- Window 4 (11:25) ---'
+  - wait-serial: 'Data quality: GOOD'
