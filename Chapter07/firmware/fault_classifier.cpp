@@ -78,7 +78,8 @@ ClassifierOutput FaultClassifier::run(const WindowFeatureVector &features) {
   for (size_t i = 0; i < FaultModel::CLASS_COUNT; ++i) {
     out.probabilities[i] =
         (static_cast<int32_t>(gOutput->data.int8[i]) -
-         FaultModel::OUTPUT_ZERO_POINT) * FaultModel::OUTPUT_QUANT_SCALE;
+         FaultModel::OUTPUT_ZERO_POINT) *
+        FaultModel::OUTPUT_QUANT_SCALE;
     if (out.probabilities[i] > out.probabilities[best]) best = i;
   }
 

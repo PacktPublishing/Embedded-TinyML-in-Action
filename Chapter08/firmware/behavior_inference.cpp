@@ -114,31 +114,19 @@ BehaviorInferenceResult BehaviorInference::run(
   result.inferenceUs = micros() - startUs;
 
   float squaredError = 0.0f;
-
-  for (size_t i = 0;
-       i < BehaviorModel::FEATURE_COUNT;
-       ++i) {
-
+  for (size_t i = 0; i < BehaviorModel::FEATURE_COUNT; ++i) {
     const float reconstructed =
-        (static_cast<int32_t>(
-             gOutput->data.int8[i]) -
+        (static_cast<int32_t>(gOutput->data.int8[i]) -
          gOutput->params.zero_point) *
         gOutput->params.scale;
-
-    const float error =
-        normalized[i] - reconstructed;
-
+    const float error = normalized[i] - reconstructed;
     squaredError += error * error;
   }
-
   result.reconstructionError =
       squaredError /
-      static_cast<float>(
-          BehaviorModel::FEATURE_COUNT);
-
-  result.abnormal =
-      result.reconstructionError >
-      BehaviorModel::ANOMALY_THRESHOLD;
+      static_cast<float>(BehaviorModel::FEATURE_COUNT);
+  result.abnormal = result.reconstructionError >
+                    BehaviorModel::ANOMALY_THRESHOLD;
 
   result.valid = true;
 

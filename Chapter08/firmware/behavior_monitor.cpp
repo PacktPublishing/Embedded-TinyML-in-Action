@@ -21,7 +21,8 @@ DirectCheckState BehaviorMonitor::sampleTelemetry() {
 
   const bool peripheralOk = telemetry_.peripheralResponding();
 
-  // Direct checks operate on raw telemetry before feature construction.
+  // Direct checks operate on raw telemetry before feature
+  // construction.
   const DirectCheckState directState =
       directChecks_.update(enclosureOpenNow_,
                            maintenanceActiveNow_,
@@ -32,7 +33,8 @@ DirectCheckState BehaviorMonitor::sampleTelemetry() {
   accumulator_.samplePeripheral(peripheralOk);
 
   float movementG = 0.0f;
-  if (peripheralOk && telemetry_.readMovementDynamicG(movementG)) {
+  if (peripheralOk &&
+      telemetry_.readMovementDynamicG(movementG)) {
     accumulator_.sampleMovement(movementG);
   }
 

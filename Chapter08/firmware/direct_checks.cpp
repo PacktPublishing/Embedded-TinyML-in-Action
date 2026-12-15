@@ -24,7 +24,8 @@ DirectCheckState DirectChecks::update(bool enclosureOpen,
   }
 
   state_.peripheralUnavailable =
-      state_.consecutivePeripheralFailures >= peripheralFailureLimit_;
+      state_.consecutivePeripheralFailures >=
+      peripheralFailureLimit_;
 
   return state_;
 }

@@ -22,9 +22,11 @@ ProbeRuleState ProbeRules::update(float readingC) {
   state_.spike = false;
 
   if (!state_.valid) {
-    if (state_.consecutiveInvalid < UINT16_MAX) ++state_.consecutiveInvalid;
-    state_.disconnected =
-        state_.consecutiveInvalid >= MonitorConfig::INVALID_SAMPLE_LIMIT;
+    if (state_.consecutiveInvalid < UINT16_MAX) {
+      ++state_.consecutiveInvalid;
+    }
+    state_.disconnected = state_.consecutiveInvalid >=
+                          MonitorConfig::INVALID_SAMPLE_LIMIT;
     return state_;
   }
 
@@ -32,16 +34,20 @@ ProbeRuleState ProbeRules::update(float readingC) {
   state_.disconnected = false;
 
   if (haveLastValid_) {
-    state_.spike = fabsf(readingC - lastValid_) > MonitorConfig::SPIKE_STEP_C;
+    state_.spike = fabsf(readingC - lastValid_) >
+                   MonitorConfig::SPIKE_STEP_C;
 
     if (readingC == lastValid_) {
-      if (state_.identicalCount < UINT16_MAX) ++state_.identicalCount;
+      if (state_.identicalCount < UINT16_MAX) {
+        ++state_.identicalCount;
+      }
     } else {
       state_.identicalCount = 0;
     }
   }
 
-  state_.stuck = state_.identicalCount >= MonitorConfig::STUCK_SAMPLE_LIMIT;
+  state_.stuck = state_.identicalCount >=
+                 MonitorConfig::STUCK_SAMPLE_LIMIT;
   lastValid_ = readingC;
   haveLastValid_ = true;
   return state_;

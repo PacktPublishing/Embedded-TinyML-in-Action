@@ -89,7 +89,8 @@ ProbeSample ColdRoomSim::step() {
 
   const bool defrost = defrostSamples_ > 0;
 
-  // Compressor hysteresis. A cooling failure or defrost stops cooling.
+  // Compressor hysteresis. A cooling failure or defrost
+  // stops cooling.
   if (coolingFailure_ || defrost) {
     compressorOn_ = false;
   } else if (air_ > COMPRESSOR_ON_C) {

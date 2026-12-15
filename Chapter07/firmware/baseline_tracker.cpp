@@ -27,7 +27,9 @@ void BaselineTracker::update(float rawMeanDifferenceC, bool windowJudgedNormal) 
   const float error = rawMeanDifferenceC - offset_;
   if (mode_ == OffsetTracking::Gated) {
     if (!windowJudgedNormal) return;
-    if (fabsf(error) > MonitorConfig::OFFSET_TRACKING_LIMIT_C) return;
+    if (fabsf(error) > MonitorConfig::OFFSET_TRACKING_LIMIT_C) {
+      return;
+    }
   }
   offset_ += MonitorConfig::OFFSET_TRACKING_ALPHA * error;
 }

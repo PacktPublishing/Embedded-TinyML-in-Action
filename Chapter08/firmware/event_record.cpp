@@ -16,28 +16,16 @@ TamperEventRecord EventRecorder::build(
   record.bootCount = snapshot.bootCount;
 
   record.severity = decision.severity;
-
-  record.enclosureDirect =
-      direct.enclosureOutsideMaintenance;
-  record.peripheralDirect =
-      direct.peripheralUnavailable;
-
+  record.enclosureDirect = direct.enclosureOutsideMaintenance;
+  record.peripheralDirect = direct.peripheralUnavailable;
   record.tinymlValid = inference.valid;
-  record.tinymlAbnormal =
-      inference.valid && inference.abnormal;
-
-  record.maintenanceActive =
-      snapshot.maintenanceActive;
-
+  record.tinymlAbnormal = inference.valid && inference.abnormal;
+  record.maintenanceActive = snapshot.maintenanceActive;
   record.reconstructionError =
       inference.valid ? inference.reconstructionError : 0.0f;
-
-  record.peakMovementG =
-      snapshot.peakDynamicAccelerationG;
-  record.packetsSent =
-      snapshot.packetsSent;
-  record.peripheralFailedChecks =
-      snapshot.peripheralFailedChecks;
+  record.peakMovementG = snapshot.peakDynamicAccelerationG;
+  record.packetsSent = snapshot.packetsSent;
+  record.peripheralFailedChecks = snapshot.peripheralFailedChecks;
   record.batteryDropV =
       snapshot.batteryValid ? snapshot.batteryDropV : 0.0f;
 

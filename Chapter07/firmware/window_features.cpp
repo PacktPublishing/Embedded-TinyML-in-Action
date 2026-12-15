@@ -90,8 +90,10 @@ WindowFeatureVector WindowFeatures::compute(float commissionedOffsetC) const {
     const double mean = dSum / paired;
     const double var = dSq / paired - mean * mean;
     out.rawMeanDifferenceC = static_cast<float>(mean);
-    out.values[1] = fabsf(static_cast<float>(mean) - commissionedOffsetC);
-    out.values[2] = static_cast<float>(sqrt(var > 0.0 ? var : 0.0));
+    out.values[1] =
+        fabsf(static_cast<float>(mean) - commissionedOffsetC);
+    out.values[2] =
+        static_cast<float>(sqrt(var > 0.0 ? var : 0.0));
     out.pairedDataAvailable = true;
   }
 
@@ -133,7 +135,11 @@ WindowFeatureVector WindowFeatures::compute(float commissionedOffsetC) const {
   const Stats sb = statsOf(b_, validB_, n);
   const float hi = sa.stddev > sb.stddev ? sa.stddev : sb.stddev;
   const float lo = sa.stddev > sb.stddev ? sb.stddev : sa.stddev;
-  out.values[5] = (sa.n == 0 || sb.n == 0) ? 0.0f : (hi > 1e-4f ? lo / hi : 1.0f);
+  if (sa.n == 0 || sb.n == 0) {
+    out.values[5] = 0.0f;
+  } else {
+    out.values[5] = hi > 1e-4f ? lo / hi : 1.0f;
+  }
 
   return out;
 }

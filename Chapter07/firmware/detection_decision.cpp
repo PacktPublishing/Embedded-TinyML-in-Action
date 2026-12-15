@@ -23,8 +23,9 @@ MonitorDecision DetectionDecision::evaluate(const RuleEvidence &rules,
     return decision;
   }
 
-  // A missing or low-confidence prediction is recorded, not acted upon.
-  if (!model.valid || model.confidence < MonitorConfig::MIN_CLASS_CONFIDENCE) {
+  // A missing or low-confidence prediction is only logged.
+  if (!model.valid ||
+      model.confidence < MonitorConfig::MIN_CLASS_CONFIDENCE) {
     faultWindows_ = 0;
     anomalyWindows_ = 0;
     decision.state = MonitorState::Uncertain;
