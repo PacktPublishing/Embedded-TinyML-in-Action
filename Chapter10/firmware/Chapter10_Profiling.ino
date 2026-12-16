@@ -81,7 +81,8 @@ FeatureVector timingWindow(size_t i) {
 
 // Stages shorter than the timer's resolution are timed as a
 // batch of calls, and the total is divided by the count.
-void printBatch(const char *stage, uint32_t cycles, int calls) {
+void printBatch(const char *stage, uint32_t cycles,
+                int calls) {
   const float mhz = static_cast<float>(getCpuFrequencyMhz());
   Serial.printf("%-28s batch of %d: %8.2f us per call\n", stage,
                 calls, cycles / mhz / calls);

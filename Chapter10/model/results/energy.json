@@ -1,0 +1,508 @@
+{
+  "assumptions": {
+    "supply_v": 3.3,
+    "battery_mah": 2000.0,
+    "cpu_active_ma": {
+      "low": 30.0,
+      "high": 68.0
+    },
+    "light_sleep_ma": 0.8,
+    "deep_sleep_ma": 0.01,
+    "dht22_measuring_ma": 1.5,
+    "dht22_standby_ma": 0.05,
+    "deep_sleep_boot_ms": {
+      "short": 100.0,
+      "long": 300.0
+    },
+    "light_sleep_wake_ms": 1.0,
+    "readings_per_window": 10
+  },
+  "measured_s": {
+    "per_reading": 0.00645106,
+    "per_window": 0.0022131,
+    "create_interpreter": 0.0044476,
+    "serial_line": 0.0067488999999999995
+  },
+  "designs": {
+    "30s|always_awake|cpu_low": {
+      "charge_mAs_per_day": {
+        "wake_up": 0.0,
+        "sensor_and_pipeline": 557.371584,
+        "window_and_decision": 19.121184,
+        "dht22": 4347.8685792,
+        "idle": 2591423.507232
+      },
+      "average_current_mA": 30.050322553,
+      "energy_J_per_day": 8567.94796631136,
+      "battery_days": 2.7731260849649,
+      "awake_fraction": 0.00022241233333333333,
+      "inference_share": 5.779971236370641e-06
+    },
+    "30s|always_awake|cpu_high": {
+      "charge_mAs_per_day": {
+        "wake_up": 0.0,
+        "sensor_and_pipeline": 1263.3755904,
+        "window_and_decision": 43.341350399999996,
+        "dht22": 4347.8685792,
+        "idle": 5873893.2830592
+      },
+      "average_current_mA": 68.050322553,
+      "energy_J_per_day": 19402.50796631136,
+      "battery_days": 1.2245839579736066,
+      "awake_fraction": 0.00022241233333333333,
+      "inference_share": 5.785385264363851e-06
+    },
+    "30s|light_sleep|cpu_low": {
+      "charge_mAs_per_day": {
+        "wake_up": 86.39999999999999,
+        "sensor_and_pipeline": 557.371584,
+        "window_and_decision": 19.121184,
+        "dht22": 4347.8685792,
+        "sleep": 69102.32285952
+      },
+      "average_current_mA": 0.8577903264666666,
+      "energy_J_per_day": 244.573177882176,
+      "battery_days": 97.14883784781365,
+      "awake_fraction": 0.0002557456666666667,
+      "inference_share": 0.000202485379749441
+    },
+    "30s|light_sleep|cpu_high": {
+      "charge_mAs_per_day": {
+        "wake_up": 195.84,
+        "sensor_and_pipeline": 1263.3755904,
+        "window_and_decision": 43.341350399999996,
+        "dht22": 4347.8685792,
+        "sleep": 69102.32285952
+      },
+      "average_current_mA": 0.8675086618000001,
+      "energy_J_per_day": 247.34406965241598,
+      "battery_days": 96.06052020325006,
+      "awake_fraction": 0.0002557456666666667,
+      "inference_share": 0.00045382524771158804
+    },
+    "30s|deep_sleep|cpu_low|boot_short": {
+      "charge_mAs_per_day": {
+        "wake_up": 8640.0,
+        "sensor_and_pipeline": 557.371584,
+        "window_and_decision": 57.548448,
+        "dht22": 4347.8685792,
+        "sleep": 860.915026656
+      },
+      "average_current_mA": 0.16740397728999998,
+      "energy_J_per_day": 47.73022200492479,
+      "battery_days": 497.79781031708694,
+      "awake_fraction": 0.003570571,
+      "inference_share": 0.0010375500200876977
+    },
+    "30s|deep_sleep|cpu_low|boot_long": {
+      "charge_mAs_per_day": {
+        "wake_up": 25920.0,
+        "sensor_and_pipeline": 557.371584,
+        "window_and_decision": 57.548448,
+        "dht22": 4347.8685792,
+        "sleep": 855.155026656
+      },
+      "average_current_mA": 0.3673373106233333,
+      "energy_J_per_day": 104.73521400492479,
+      "battery_days": 226.85779778788415,
+      "awake_fraction": 0.010237237666666666,
+      "inference_share": 0.00047283517077333114
+    },
+    "30s|deep_sleep|cpu_high|boot_short": {
+      "charge_mAs_per_day": {
+        "wake_up": 19584.0,
+        "sensor_and_pipeline": 1263.3755904,
+        "window_and_decision": 130.4431488,
+        "dht22": 4347.8685792,
+        "sleep": 860.915026656
+      },
+      "average_current_mA": 0.30308567528999997,
+      "energy_J_per_day": 86.41578773868478,
+      "battery_days": 274.94975885481193,
+      "awake_fraction": 0.003570571,
+      "inference_share": 0.0012989638423413902
+    },
+    "30s|deep_sleep|cpu_high|boot_long": {
+      "charge_mAs_per_day": {
+        "wake_up": 58752.0,
+        "sensor_and_pipeline": 1263.3755904,
+        "window_and_decision": 130.4431488,
+        "dht22": 4347.8685792,
+        "sleep": 855.155026656
+      },
+      "average_current_mA": 0.7563523419566667,
+      "energy_J_per_day": 215.6511797386848,
+      "battery_days": 110.17792728419649,
+      "awake_fraction": 0.010237237666666666,
+      "inference_share": 0.0005205210739677847
+    },
+    "60s|always_awake|cpu_low": {
+      "charge_mAs_per_day": {
+        "wake_up": 0.0,
+        "sensor_and_pipeline": 278.685792,
+        "window_and_decision": 9.560592,
+        "dht22": 4333.9342896,
+        "idle": 2591711.753616
+      },
+      "average_current_mA": 30.050161276500003,
+      "energy_J_per_day": 8567.90198315568,
+      "battery_days": 2.7731409680819965,
+      "awake_fraction": 0.00011120616666666667,
+      "inference_share": 2.890001128476971e-06
+    },
+    "60s|always_awake|cpu_high": {
+      "charge_mAs_per_day": {
+        "wake_up": 0.0,
+        "sensor_and_pipeline": 631.6877952,
+        "window_and_decision": 21.670675199999998,
+        "dht22": 4333.9342896,
+        "idle": 5874546.6415296
+      },
+      "average_current_mA": 68.05016127649999,
+      "energy_J_per_day": 19402.461983155677,
+      "battery_days": 1.2245868601947183,
+      "awake_fraction": 0.00011120616666666667,
+      "inference_share": 2.8926994877622003e-06
+    },
+    "60s|light_sleep|cpu_low": {
+      "charge_mAs_per_day": {
+        "wake_up": 43.199999999999996,
+        "sensor_and_pipeline": 278.685792,
+        "window_and_decision": 9.560592,
+        "dht22": 4333.9342896,
+        "sleep": 69111.16142976
+      },
+      "average_current_mA": 0.8538951632333334,
+      "energy_J_per_day": 243.462588941088,
+      "battery_days": 97.59199597499286,
+      "awake_fraction": 0.00012787283333333334,
+      "inference_share": 0.00010170452268537904
+    },
+    "60s|light_sleep|cpu_high": {
+      "charge_mAs_per_day": {
+        "wake_up": 97.92,
+        "sensor_and_pipeline": 631.6877952,
+        "window_and_decision": 21.670675199999998,
+        "dht22": 4333.9342896,
+        "sleep": 69111.16142976
+      },
+      "average_current_mA": 0.8587543309,
+      "energy_J_per_day": 244.84803482620796,
+      "battery_days": 97.03978231585455,
+      "awake_fraction": 0.00012787283333333334,
+      "inference_share": 0.00022922582114999457
+    },
+    "60s|deep_sleep|cpu_low|boot_short": {
+      "charge_mAs_per_day": {
+        "wake_up": 4320.0,
+        "sensor_and_pipeline": 278.685792,
+        "window_and_decision": 28.774224,
+        "dht22": 4333.9342896,
+        "sleep": 862.4575133280001
+      },
+      "average_current_mA": 0.113701988645,
+      "energy_J_per_day": 32.4187110024624,
+      "battery_days": 732.9100777077559,
+      "awake_fraction": 0.0017852855,
+      "inference_share": 0.0007637949083823607
+    },
+    "60s|deep_sleep|cpu_low|boot_long": {
+      "charge_mAs_per_day": {
+        "wake_up": 12960.0,
+        "sensor_and_pipeline": 278.685792,
+        "window_and_decision": 28.774224,
+        "dht22": 4333.9342896,
+        "sleep": 859.5775133280001
+      },
+      "average_current_mA": 0.21366865531166665,
+      "energy_J_per_day": 60.92120700246239,
+      "battery_days": 390.01197069256415,
+      "awake_fraction": 0.005118618833333333,
+      "inference_share": 0.0004064470751375488
+    },
+    "60s|deep_sleep|cpu_high|boot_short": {
+      "charge_mAs_per_day": {
+        "wake_up": 9792.0,
+        "sensor_and_pipeline": 631.6877952,
+        "window_and_decision": 65.2215744,
+        "dht22": 4333.9342896,
+        "sleep": 862.4575133280001
+      },
+      "average_current_mA": 0.18154283764499998,
+      "energy_J_per_day": 51.761493869342395,
+      "battery_days": 459.028482832732,
+      "awake_fraction": 0.0017852855,
+      "inference_share": 0.0010843097376917541
+    },
+    "60s|deep_sleep|cpu_high|boot_long": {
+      "charge_mAs_per_day": {
+        "wake_up": 29376.0,
+        "sensor_and_pipeline": 631.6877952,
+        "window_and_decision": 65.2215744,
+        "dht22": 4333.9342896,
+        "sleep": 859.5775133280001
+      },
+      "average_current_mA": 0.4081761709783333,
+      "energy_J_per_day": 116.37918986934238,
+      "battery_days": 204.16021134598964,
+      "awake_fraction": 0.005118618833333333,
+      "inference_share": 0.00048226398467811517
+    },
+    "120s|always_awake|cpu_low": {
+      "charge_mAs_per_day": {
+        "wake_up": 0.0,
+        "sensor_and_pipeline": 139.342896,
+        "window_and_decision": 4.780296,
+        "dht22": 4326.9671448,
+        "idle": 2591855.876808
+      },
+      "average_current_mA": 30.050080638249998,
+      "energy_J_per_day": 8567.878991577838,
+      "battery_days": 2.773148409700452,
+      "awake_fraction": 5.560308333333333e-05,
+      "inference_share": 1.4450044418426145e-06
+    },
+    "120s|always_awake|cpu_high": {
+      "charge_mAs_per_day": {
+        "wake_up": 0.0,
+        "sensor_and_pipeline": 315.8438976,
+        "window_and_decision": 10.835337599999999,
+        "dht22": 4326.9671448,
+        "idle": 5874873.3207648005
+      },
+      "average_current_mA": 68.05008063825001,
+      "energy_J_per_day": 19402.43899157784,
+      "battery_days": 1.2245883113104326,
+      "awake_fraction": 5.560308333333333e-05,
+      "inference_share": 1.4463514577822612e-06
+    },
+    "120s|light_sleep|cpu_low": {
+      "charge_mAs_per_day": {
+        "wake_up": 21.599999999999998,
+        "sensor_and_pipeline": 139.342896,
+        "window_and_decision": 4.780296,
+        "dht22": 4326.9671448,
+        "sleep": 69115.58071488001
+      },
+      "average_current_mA": 0.8519475816166668,
+      "energy_J_per_day": 242.90729447054406,
+      "battery_days": 97.81509465077524,
+      "awake_fraction": 6.393641666666667e-05,
+      "inference_share": 5.0968511369679454e-05
+    },
+    "120s|light_sleep|cpu_high": {
+      "charge_mAs_per_day": {
+        "wake_up": 48.96,
+        "sensor_and_pipeline": 315.8438976,
+        "window_and_decision": 10.835337599999999,
+        "dht22": 4326.9671448,
+        "sleep": 69115.58071488001
+      },
+      "average_current_mA": 0.8543771654500001,
+      "energy_J_per_day": 243.60001741310398,
+      "battery_days": 97.53693884063686,
+      "awake_fraction": 6.393641666666667e-05,
+      "inference_share": 0.00011520009816916546
+    },
+    "120s|deep_sleep|cpu_low|boot_short": {
+      "charge_mAs_per_day": {
+        "wake_up": 2160.0,
+        "sensor_and_pipeline": 139.342896,
+        "window_and_decision": 14.387112,
+        "dht22": 4326.9671448,
+        "sleep": 863.228756664
+      },
+      "average_current_mA": 0.0868509943225,
+      "energy_J_per_day": 24.762955501231197,
+      "battery_days": 959.4977464955128,
+      "awake_fraction": 0.00089264275,
+      "inference_share": 0.0004999654907664169
+    },
+    "120s|deep_sleep|cpu_low|boot_long": {
+      "charge_mAs_per_day": {
+        "wake_up": 6480.0,
+        "sensor_and_pipeline": 139.342896,
+        "window_and_decision": 14.387112,
+        "dht22": 4326.9671448,
+        "sleep": 861.788756664
+      },
+      "average_current_mA": 0.13683432765583334,
+      "energy_J_per_day": 39.014203501231194,
+      "battery_days": 609.0089728283236,
+      "awake_fraction": 0.0025593094166666665,
+      "inference_share": 0.0003173363054716546
+    },
+    "120s|deep_sleep|cpu_high|boot_short": {
+      "charge_mAs_per_day": {
+        "wake_up": 4896.0,
+        "sensor_and_pipeline": 315.8438976,
+        "window_and_decision": 32.6107872,
+        "dht22": 4326.9671448,
+        "sleep": 863.228756664
+      },
+      "average_current_mA": 0.1207714188225,
+      "energy_J_per_day": 34.4343469346712,
+      "battery_days": 690.0087300937474,
+      "awake_fraction": 0.00089264275,
+      "inference_share": 0.0008149637910438842
+    },
+    "120s|deep_sleep|cpu_high|boot_long": {
+      "charge_mAs_per_day": {
+        "wake_up": 14688.0,
+        "sensor_and_pipeline": 315.8438976,
+        "window_and_decision": 32.6107872,
+        "dht22": 4326.9671448,
+        "sleep": 861.788756664
+      },
+      "average_current_mA": 0.23408808548916665,
+      "energy_J_per_day": 66.7431949346712,
+      "battery_days": 355.99134897957,
+      "awake_fraction": 0.0025593094166666665,
+      "inference_share": 0.0004204585343489782
+    },
+    "240s|always_awake|cpu_low": {
+      "charge_mAs_per_day": {
+        "wake_up": 0.0,
+        "sensor_and_pipeline": 69.671448,
+        "window_and_decision": 2.390148,
+        "dht22": 4323.4835724,
+        "idle": 2591927.938404
+      },
+      "average_current_mA": 30.050040319124996,
+      "energy_J_per_day": 8567.867495788918,
+      "battery_days": 2.7731521305246574,
+      "awake_fraction": 2.7801541666666666e-05,
+      "inference_share": 7.225031903262415e-07
+    },
+    "240s|always_awake|cpu_high": {
+      "charge_mAs_per_day": {
+        "wake_up": 0.0,
+        "sensor_and_pipeline": 157.9219488,
+        "window_and_decision": 5.4176687999999995,
+        "dht22": 4323.4835724,
+        "idle": 5875036.6603824
+      },
+      "average_current_mA": 68.050040319125,
+      "energy_J_per_day": 19402.42749578892,
+      "battery_days": 1.2245890368695795,
+      "awake_fraction": 2.7801541666666666e-05,
+      "inference_share": 7.231761573671826e-07
+    },
+    "240s|light_sleep|cpu_low": {
+      "charge_mAs_per_day": {
+        "wake_up": 10.799999999999999,
+        "sensor_and_pipeline": 69.671448,
+        "window_and_decision": 2.390148,
+        "dht22": 4323.4835724,
+        "sleep": 69117.79035744
+      },
+      "average_current_mA": 0.8509737908083334,
+      "energy_J_per_day": 242.62964723527196,
+      "battery_days": 97.92702693484325,
+      "awake_fraction": 3.1968208333333335e-05,
+      "inference_share": 2.5513417962469388e-05
+    },
+    "240s|light_sleep|cpu_high": {
+      "charge_mAs_per_day": {
+        "wake_up": 24.48,
+        "sensor_and_pipeline": 157.9219488,
+        "window_and_decision": 5.4176687999999995,
+        "dht22": 4323.4835724,
+        "sleep": 69117.79035744
+      },
+      "average_current_mA": 0.8521885827250001,
+      "energy_J_per_day": 242.97600870655202,
+      "battery_days": 97.78743229211376,
+      "awake_fraction": 3.1968208333333335e-05,
+      "inference_share": 5.7747976990378614e-05
+    },
+    "240s|deep_sleep|cpu_low|boot_short": {
+      "charge_mAs_per_day": {
+        "wake_up": 1080.0,
+        "sensor_and_pipeline": 69.671448,
+        "window_and_decision": 7.193556,
+        "dht22": 4323.4835724,
+        "sleep": 863.6143783320001
+      },
+      "average_current_mA": 0.07342549716125,
+      "energy_J_per_day": 20.9350777506156,
+      "battery_days": 1134.9372705005278,
+      "awake_fraction": 0.000446321375,
+      "inference_share": 0.00029569088176985503
+    },
+    "240s|deep_sleep|cpu_low|boot_long": {
+      "charge_mAs_per_day": {
+        "wake_up": 3240.0,
+        "sensor_and_pipeline": 69.671448,
+        "window_and_decision": 7.193556,
+        "dht22": 4323.4835724,
+        "sleep": 862.8943783320001
+      },
+      "average_current_mA": 0.09841716382791668,
+      "energy_J_per_day": 28.0607017506156,
+      "battery_days": 846.7357734372678,
+      "awake_fraction": 0.0012796547083333333,
+      "inference_share": 0.00022060430473247857
+    },
+    "240s|deep_sleep|cpu_high|boot_short": {
+      "charge_mAs_per_day": {
+        "wake_up": 2448.0,
+        "sensor_and_pipeline": 157.9219488,
+        "window_and_decision": 16.3053936,
+        "dht22": 4323.4835724,
+        "sleep": 863.6143783320001
+      },
+      "average_current_mA": 0.09038570941125,
+      "energy_J_per_day": 25.770773467335598,
+      "battery_days": 921.9746559068453,
+      "awake_fraction": 0.000446321375,
+      "inference_share": 0.0005444684451471638
+    },
+    "240s|deep_sleep|cpu_high|boot_long": {
+      "charge_mAs_per_day": {
+        "wake_up": 7344.0,
+        "sensor_and_pipeline": 157.9219488,
+        "window_and_decision": 16.3053936,
+        "dht22": 4323.4835724,
+        "sleep": 862.8943783320001
+      },
+      "average_current_mA": 0.14704404274458335,
+      "energy_J_per_day": 41.9251974673356,
+      "battery_days": 566.7236276826528,
+      "awake_fraction": 0.0012796547083333333,
+      "inference_share": 0.00033467637143347984
+    },
+    "30s|light_sleep|cpu_high|serial_False": {
+      "charge_mAs_per_day": {
+        "wake_up": 195.84,
+        "sensor_and_pipeline": 1263.3755904,
+        "window_and_decision": 43.341350399999996,
+        "dht22": 4347.8685792,
+        "sleep": 69102.32285952
+      },
+      "average_current_mA": 0.8675086618000001,
+      "energy_J_per_day": 247.34406965241598,
+      "battery_days": 96.06052020325006,
+      "awake_fraction": 0.0002557456666666667,
+      "inference_share": 0.00045382524771158804
+    },
+    "30s|light_sleep|cpu_high|serial_True": {
+      "charge_mAs_per_day": {
+        "wake_up": 195.84,
+        "sensor_and_pipeline": 1263.3755904,
+        "window_and_decision": 175.51180799999997,
+        "dht22": 4347.8685792,
+        "sleep": 69100.76791296
+      },
+      "average_current_mA": 0.8690204154,
+      "energy_J_per_day": 247.77510083884798,
+      "battery_days": 95.89341269385021,
+      "awake_fraction": 0.000278242,
+      "inference_share": 0.00045303577034161966
+    }
+  },
+  "breakeven_boot_ms|30s|cpu_low": 789.55524,
+  "breakeven_boot_ms|240s|cpu_low": 6319.555240000001,
+  "breakeven_boot_ms|30s|cpu_high": 348.0846517647059,
+  "breakeven_boot_ms|240s|cpu_high": 2787.7905341176474
+}

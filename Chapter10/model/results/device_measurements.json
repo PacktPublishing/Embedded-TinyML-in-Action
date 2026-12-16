@@ -1,0 +1,85 @@
+{
+  "source": "Wokwi ESP32 web simulator, Chapter 10 profiling build, 15 December 2026; see esp32_wokwi_log.txt",
+  "cpu_mhz": 240,
+  "build": {
+    "ram_bytes": 75400,
+    "flash_bytes": 354633
+  },
+  "per_reading_us": {
+    "dht22_read": 6408.4,
+    "clean_batch": 26.66,
+    "clean_median": 30.5,
+    "add_to_window_median": 16.0
+  },
+  "per_window_us": {
+    "features_median": 189.1,
+    "standardise_batch": 65.43,
+    "range_batch": 4.05,
+    "zscore_batch": 34.96,
+    "tree_batch": 2.77,
+    "autoencoder_score_int8_median": 1943.9,
+    "decision_in_monitor": [
+      2018,
+      2030
+    ],
+    "pipeline_in_monitor": [
+      251,
+      255
+    ]
+  },
+  "invoke_us": {
+    "greenhouse_int8": 1736.9,
+    "greenhouse_float32": 1508.8,
+    "pump_int8": 1714.0,
+    "pump_float32": 1471.0,
+    "pump_large_int8": 3533.5
+  },
+  "invoke_cycles": {
+    "greenhouse_int8": 416845,
+    "greenhouse_float32": 362101,
+    "pump_int8": 411355,
+    "pump_float32": 353037,
+    "pump_large_int8": 848043
+  },
+  "invoke_us_range": {
+    "greenhouse_int8": [
+      1710.3,
+      1897.3
+    ],
+    "greenhouse_float32": [
+      1413.9,
+      1599.4
+    ]
+  },
+  "arena_bytes": {
+    "greenhouse_int8": 1012,
+    "greenhouse_float32": 1120,
+    "pump_int8": 1012,
+    "pump_float32": 1120,
+    "pump_large_int8": 1044
+  },
+  "create_interpreter_us": 4447.6,
+  "crc32_model_us": 23396.5,
+  "chapter09_begin_us": 27766,
+  "frequency_test": {
+    "240": {
+      "cycles": 416845,
+      "us": 1736.9
+    },
+    "160": {
+      "cycles": 279395,
+      "us": 1746.2
+    },
+    "80": {
+      "cycles": 141945,
+      "us": 1774.3
+    },
+    "note": "Wokwi keeps simulated time per instruction fixed when the CPU frequency changes; the cycle counter scales with the setting."
+  },
+  "serial": {
+    "line_chars": 78,
+    "print_us": 82.1,
+    "flush_us": 6748.9,
+    "baud": 115200
+  }
+}

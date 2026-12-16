@@ -1,0 +1,88 @@
+{
+  "sample_seconds": 120,
+  "window_minutes": 40,
+  "hop_minutes": 20,
+  "train_windows": 20120,
+  "test_windows": 34000,
+  "epochs": 1831,
+  "autoencoder_threshold": 0.044760800898075104,
+  "range_limits": {
+    "t_mean": [
+      16.035,
+      25.975
+    ],
+    "rh_mean": [
+      40.72,
+      85.84
+    ]
+  },
+  "range_threshold": {
+    "false_alarms_per_day": 0.0,
+    "vent_stuck": {
+      "detected": 27,
+      "episodes": 27,
+      "median_delay_min": 40.0
+    },
+    "heater_failed": {
+      "detected": 40,
+      "episodes": 40,
+      "median_delay_min": 20.0
+    },
+    "irrigation_missed": {
+      "detected": 0,
+      "episodes": 40,
+      "median_delay_min": null
+    },
+    "sensor_stuck": {
+      "detected": 0,
+      "episodes": 40,
+      "median_delay_min": null
+    }
+  },
+  "autoencoder": {
+    "false_alarms_per_day": 0.06352941176470589,
+    "vent_stuck": {
+      "detected": 7,
+      "episodes": 27,
+      "median_delay_min": 180.0
+    },
+    "heater_failed": {
+      "detected": 40,
+      "episodes": 40,
+      "median_delay_min": 60.0
+    },
+    "irrigation_missed": {
+      "detected": 0,
+      "episodes": 40,
+      "median_delay_min": null
+    },
+    "sensor_stuck": {
+      "detected": 25,
+      "episodes": 40,
+      "median_delay_min": 160.0
+    }
+  },
+  "combined": {
+    "false_alarms_per_day": 0.06352941176470589,
+    "vent_stuck": {
+      "detected": 27,
+      "episodes": 27,
+      "median_delay_min": 40.0
+    },
+    "heater_failed": {
+      "detected": 40,
+      "episodes": 40,
+      "median_delay_min": 20.0
+    },
+    "irrigation_missed": {
+      "detected": 0,
+      "episodes": 40,
+      "median_delay_min": null
+    },
+    "sensor_stuck": {
+      "detected": 25,
+      "episodes": 40,
+      "median_delay_min": 160.0
+    }
+  }
+}

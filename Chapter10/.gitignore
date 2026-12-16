@@ -13,3 +13,4 @@ run_sketch
 *_test
 !tests/*_test.cpp
 model/data/
+__pycache__/

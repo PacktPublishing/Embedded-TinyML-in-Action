@@ -1,0 +1,65 @@
+Chapter 10 profiling build (env esp32dev) on the Wokwi ESP32
+simulator (wokwi.com, board-esp32-devkit-c-v4, with a
+wokwi-dht22 on GPIO 15), 15 December 2026. Boot-loader lines
+and the ten "Timing line" outputs of the serial test are
+removed. The monitor ran for 18 windows (decision 2,018 to
+2,030 us, pipeline 251 to 255 us); the first nine are shown.
+
+Chapter 10 profiling ready.
+CPU 240 MHz, cycle counts below
+--- Sensor ---
+DHT22 read                   n=   5  median  1538014 cycles    6408.4 us  min    6408.4  max    6408.4 us
+5 of 5 reads succeeded
+--- Pipeline ---
+Clean one reading            batch of 200:    26.66 us per call
+Clean one reading            n=1000  median     7320 cycles      30.5 us  min       0.6  max      54.5 us
+Add reading to window        n=1000  median     3840 cycles      16.0 us  min       0.5  max      38.7 us
+Compute 13 features          n=  99  median    45390 cycles     189.1 us  min      23.0  max     219.0 us
+--- Detectors, per window ---
+Standardise features         batch of 400:    65.43 us per call
+Range threshold              batch of 400:     4.05 us per call
+Rolling z-score              batch of 400:    34.96 us per call
+Decision tree (depth 4)      batch of 400:     2.77 us per call
+Standardise features         n= 400  median    17910 cycles      74.6 us  min       2.5  max      97.2 us
+Range threshold              n= 400  median      990 cycles       4.1 us  min       0.1  max      25.3 us
+Rolling z-score              n= 400  median     9450 cycles      39.4 us  min       0.2  max      62.1 us
+Decision tree (depth 4)      n= 400  median      840 cycles       3.5 us  min       0.1  max      24.7 us
+Autoencoder score (INT8)     n= 400  median   466525 cycles    1943.9 us  min    1917.1  max    1998.0 us
+--- Models, Invoke() only ---
+Greenhouse INT8 Invoke()     n= 400  median   416845 cycles    1736.9 us  min    1710.3  max    1897.3 us
+arena 1012 bytes
+Greenhouse float32 Invoke()  n= 400  median   362101 cycles    1508.8 us  min    1413.9  max    1599.4 us
+arena 1120 bytes
+Pump INT8 Invoke()           n= 400  median   411355 cycles    1714.0 us  min    1687.7  max    1873.6 us
+arena 1012 bytes
+Pump float32 Invoke()        n= 400  median   353037 cycles    1471.0 us  min    1349.6  max    1534.1 us
+arena 1120 bytes
+Pump large INT8 Invoke()     n= 400  median   848043 cycles    3533.5 us  min    3475.1  max    3665.6 us
+arena 1044 bytes
+Create interpreter (INT8)    n=  10  median  1067423 cycles    4447.6 us  min    4288.7  max    4457.2 us
+CRC-32 of the model bytes    n=  10  median  5615155 cycles   23396.5 us  min   23263.7  max   23408.6 us
+--- CPU frequency ---
+CPU at 240 MHz:
+Greenhouse INT8 Invoke()   n= 400  median   416845 cycles    1736.9 us  min    1711.4  max    1895.5 us
+arena 1012 bytes
+CPU at 160 MHz:
+Greenhouse INT8 Invoke()   n= 400  median   279395 cycles    1746.2 us  min    1717.8  max    1908.4 us
+arena 1012 bytes
+CPU at 80 MHz:
+Greenhouse INT8 Invoke()   n= 400  median   141945 cycles    1774.3 us  min    1740.4  max    1927.5 us
+arena 1012 bytes
+--- Serial output ---
+Serial.print() of one line   n=  10  median    19698 cycles      82.1 us  min      58.9  max      82.1 us
+Serial.flush() after it      n=  10  median  1619738 cycles    6748.9 us  min    6748.8  max    6772.7 us
+line length 78 characters
+--- Profile complete ---
+Greenhouse monitor running.
+Window 1 (12:10): range ok, model 0.0316 ok, decision 2028 us, pipeline 251 us
+Window 2 (12:15): range ok, model 0.0230 ok, decision 2026 us, pipeline 253 us
+Window 3 (12:20): range ok, model 0.0183 ok, decision 2029 us, pipeline 253 us
+Window 4 (12:25): range ok, model 0.0139 ok, decision 2024 us, pipeline 253 us
+Window 5 (12:30): range ok, model 0.0124 ok, decision 2025 us, pipeline 253 us
+Window 6 (12:35): range ok, model 0.0060 ok, decision 2025 us, pipeline 253 us
+Window 7 (12:40): range ok, model 0.0301 ok, decision 2021 us, pipeline 253 us
+Window 8 (12:45): range ok, model 0.0025 ok, decision 2024 us, pipeline 253 us
+Window 9 (12:50): range ok, model 0.0022 ok, decision 2025 us, pipeline 253 us
