@@ -13,6 +13,12 @@
         "fn": 11512,
         "tn": 125088
       },
+      "window_recall_by_fault": {
+        "vent_stuck": 0.0,
+        "heater_failed": 0.0,
+        "irrigation_missed": 0.0,
+        "sensor_stuck": 0.0
+      },
       "episode": {
         "false_alarms_per_day": 0.0,
         "vent_stuck": {
@@ -47,6 +53,12 @@
         "fp": 125,
         "fn": 5078,
         "tn": 124963
+      },
+      "window_recall_by_fault": {
+        "vent_stuck": 0.5832721936903889,
+        "heater_failed": 0.9721051575356211,
+        "irrigation_missed": 0.0,
+        "sensor_stuck": 0.0
       },
       "episode": {
         "false_alarms_per_day": 0.010541727672035138,
@@ -83,6 +95,12 @@
         "fn": 11494,
         "tn": 124861
       },
+      "window_recall_by_fault": {
+        "vent_stuck": 0.00036683785766691124,
+        "heater_failed": 0.0030102347983142685,
+        "irrigation_missed": 0.0,
+        "sensor_stuck": 0.0012894906511927789
+      },
       "episode": {
         "false_alarms_per_day": 0.527086383601757,
         "vent_stuck": {
@@ -117,6 +135,12 @@
         "fp": 74,
         "fn": 3855,
         "tn": 125014
+      },
+      "window_recall_by_fault": {
+        "vent_stuck": 0.5480557593543653,
+        "heater_failed": 0.9658840056191049,
+        "irrigation_missed": 0.003552397868561279,
+        "sensor_stuck": 0.8652482269503546
       },
       "episode": {
         "false_alarms_per_day": 0.06325036603221083,
@@ -153,6 +177,12 @@
         "fn": 5648,
         "tn": 125038
       },
+      "window_recall_by_fault": {
+        "vent_stuck": 0.005135730007336757,
+        "heater_failed": 0.8966486052578768,
+        "irrigation_missed": 0.0013321492007104796,
+        "sensor_stuck": 0.8891038039974211
+      },
       "episode": {
         "false_alarms_per_day": 0.04216691068814055,
         "vent_stuck": {
@@ -187,6 +217,12 @@
         "fp": 175,
         "fn": 3657,
         "tn": 124913
+      },
+      "window_recall_by_fault": {
+        "vent_stuck": 0.5836390315480557,
+        "heater_failed": 0.9797310856913506,
+        "irrigation_missed": 0.0013321492007104796,
+        "sensor_stuck": 0.8891038039974211
       },
       "episode": {
         "false_alarms_per_day": 0.0527086383601757,

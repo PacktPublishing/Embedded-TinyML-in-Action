@@ -61,9 +61,16 @@ def main():
            "anomalous_windows": int(test.label.sum()),
            "detectors": {}}
     for name, alarm in detectors.items():
+        confirmed = ch5.confirm(alarm, test.episode.values)
+        per_fault = {}
+        for c in ch5.CONDITIONS:
+            mask = (test.condition.values == c) & \
+                (test.label.values == 1)
+            per_fault[c] = float(confirmed[mask].mean())
         out["detectors"][name] = {
             "window": window_metrics(test.label.values, alarm,
                                      test.episode.values),
+            "window_recall_by_fault": per_fault,
             "episode": ch5.evaluate(test, alarm),
         }
         w = out["detectors"][name]["window"]
