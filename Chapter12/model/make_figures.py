@@ -158,8 +158,9 @@ def lifecycle():
     ax.set_xlim(0, 10)
     ax.set_ylim(0, 4.6)
     ax.axis("off")
-    checks = ["All\nfragments", "Package\nCRC", "Manifest", "Model\nCRC",
-              "Safety\nenvelope", "Loads in\nTFLM", "Parity\nscore"]
+    checks = ["All\nfragments", "Package\nCRC", "Manifest",
+              "Safety\nenvelope", "Model\nCRC", "Loads in\nTFLM",
+              "Parity\nscore"]
     w, gap = 1.12, 0.26
     for k, name in enumerate(checks):
         x = 0.1 + k * (w + gap)
