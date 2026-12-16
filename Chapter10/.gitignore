@@ -1,0 +1,15 @@
+.pio/
+.vscode/
+.DS_Store
+*.log
+*.bin
+*.elf
+.venv-ml/
+build/
+model/__pycache__/
+model/results/_*
+tools/tflm_scores
+run_sketch
+*_test
+!tests/*_test.cpp
+model/data/

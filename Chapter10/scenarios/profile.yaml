@@ -1,0 +1,12 @@
+name: Chapter 10 profiles the greenhouse monitor
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 10 profiling ready.'
+  - wait-serial: '--- Sensor ---'
+  - wait-serial: '5 of 5 reads succeeded'
+  - wait-serial: '--- Models, Invoke() only ---'
+  - wait-serial: '--- Profile complete ---'
+  - wait-serial: 'Greenhouse monitor running.'
+  - wait-serial: 'Window 2 (12:15)'
