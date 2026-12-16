@@ -1,0 +1,54 @@
+Chapter 11 reporting build (env esp32dev) on the Wokwi ESP32
+simulator (wokwi.com), 15 December 2026. Boot-loader lines are
+removed. The run was paused at each step to set the switches:
+at 13:05 the gateway was made unreachable and the sensor was
+stuck; after the first unacknowledged attempt the gateway was
+restored; after the acknowledgement the server command switch
+was turned on, and off again once the command was applied,
+together with the stuck sensor; after the 14:55 heartbeat the
+vent was stuck, and it was released at 16:05.
+
+Chapter 11 event reporting ready.
+Payload  SF7     SF9     SF12    (ms)
+  8 B   56      185     1482
+ 12 B   61      205     1482
+ 28 B   87      287     2138
+140 B   251     too big too big
+LoRaWAN SF9, up to 115 B per frame, 1% duty cycle
+Greenhouse monitor running.
+13:05 hour: 12 windows, frames 0; total windows 12, frames 0
+13:20 ALARM RAISED, seq 0, queue 1
+  ADV BLE: 02 01 06 0B FF FF FF 16 00 00 50 09 E2 80 57
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 00 00 50 09 E2 80 57 [no ACK]
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 00 00 50 09 E2 80 57 [ACK]
+13:50 STATUS, seq 1, queue 1
+  ADV BLE: 02 01 06 0B FF FF FF 36 01 00 6E 09 E2 80 3C
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 01 00 6E 09 E2 80 3C
+  RX LoRa downlink: 11 01
+13:50 COMMAND: heartbeat now 1 h
+13:55 ALARM CLEARED, seq 2, queue 1
+  ADV BLE: 02 01 06 0B FF FF FF 20 02 00 73 09 EA 7E 0C
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 02 00 73 09 EA 7E 0C [ACK]
+14:05 hour: 12 windows, frames 3; total windows 24, frames 3
+14:55 STATUS, seq 3, queue 1
+  ADV BLE: 02 01 06 0B FF FF FF 30 03 00 AF 0A 04 7F 06
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 30 03 00 AF 0A 04 7F 06
+15:05 hour: 12 windows, frames 1; total windows 36, frames 4
+15:15 ALARM RAISED, seq 4, queue 1
+  ADV BLE: 02 01 06 0B FF FF FF 15 04 00 C3 0A 40 7D 03
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 15 04 00 C3 0A 40 7D 03 [ACK]
+15:45 STATUS, seq 5, queue 1
+  ADV BLE: 02 01 06 0B FF FF FF 35 05 00 E1 0A 67 7A 04
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 05 00 E1 0A 67 7A 04
+16:05 hour: 12 windows, frames 2; total windows 48, frames 6
+16:15 ALARM CLEARED, seq 6, queue 1
+  ADV BLE: 02 01 06 0B FF FF FF 20 06 00 FF 09 DF 7C 42
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 06 00 FF 09 DF 7C 42 [ACK]
+17:05 hour: 12 windows, frames 1; total windows 60, frames 7
+17:15 STATUS, seq 7, queue 1
+  ADV BLE: 02 01 06 0B FF FF FF 30 07 01 3B 09 2B 7E 06
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 30 07 01 3B 09 2B 7E 06
+18:05 hour: 12 windows, frames 1; total windows 72, frames 8
+18:15 STATUS, seq 8, queue 1
+  ADV BLE: 02 01 06 0B FF FF FF 30 08 01 77 08 56 84 04
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 30 08 01 77 08 56 84 04
