@@ -87,9 +87,9 @@ def frames_for(policy, times, alarm):
 
 
 def transmit(frames, sf, loss, rng):
-    """Sends frames in order under the duty cycle; returns the
-    delivery time of each frame (None if lost) and the airtime and
-    charge used."""
+    """Sends frames in order under the duty cycle. Returns the
+    delivery time of each frame (None if lost), and the airtime,
+    charge, and number of transmissions used."""
     ready = 0.0
     airtime = charge = 0.0
     sent = 0
@@ -107,8 +107,8 @@ def transmit(frames, sf, loss, rng):
             if rng.random() >= loss:
                 got = end
                 break
-            # No acknowledgement: retry after a growing wait, and
-            # when the duty cycle allows (firmware/uplink_queue).
+            # No acknowledgement: retry after a growing wait,
+            # once the duty cycle allows (as uplink_queue.cpp).
             when = max(when + FIRST_BACKOFF_S * 2 ** k, ready)
         delivered.append(got)
     return delivered, airtime, charge, sent
