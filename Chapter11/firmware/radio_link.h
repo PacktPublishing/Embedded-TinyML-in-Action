@@ -24,6 +24,9 @@ class RadioLink {
   virtual bool ready(uint32_t nowMs) const = 0;
   virtual TxResult send(const uint8_t *payload, size_t length,
                         bool confirmed, uint32_t nowMs) = 0;
+  // Copies a downlink received after the last uplink, if any,
+  // and returns its length (0 when there was none).
+  virtual size_t receive(uint8_t *, size_t) { return 0; }
 };
 
 // LoRaWAN uplinks on a simulated radio: computes the time on
@@ -41,13 +44,21 @@ class VirtualLoRaLink : public RadioLink {
   }
   TxResult send(const uint8_t *payload, size_t length,
                 bool confirmed, uint32_t nowMs) override;
+  size_t receive(uint8_t *out, size_t max) override;
   void setLinkUp(bool up) { linkUp_ = up; }
   uint32_t nextSlotMs() const { return duty_.nextAllowedMs(); }
+  // The simulated server's next command. As in LoRaWAN class A,
+  // it can only reach the device just after an uplink.
+  void queueDownlink(const uint8_t *data, size_t length);
 
  private:
   uint8_t sf_;
   DutyCycleLimiter duty_;
   bool linkUp_ = true;
+  uint8_t pending_[8] = {};
+  size_t pendingLength_ = 0;
+  uint8_t received_[8] = {};
+  size_t receivedLength_ = 0;
 };
 
 // The same payload as a BLE advertisement: one manufacturer

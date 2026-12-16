@@ -52,6 +52,18 @@ bool decodeEvent(const uint8_t *in, size_t length, Event &e);
 size_t encodeSummary(const Summary &s, uint8_t *out);
 bool decodeSummary(const uint8_t *in, size_t length,
                    Summary &s);
+// Commands sent down from the server, two bytes each.
+enum CommandType : uint8_t {
+  SET_STATUS_MINUTES = 0x10,   // status interval during alarms
+  SET_HEARTBEAT_HOURS = 0x11,  // heartbeat interval
+};
+struct Command {
+  CommandType type = SET_HEARTBEAT_HOURS;
+  uint8_t value = 0;
+};
+bool decodeCommand(const uint8_t *in, size_t length,
+                   Command &c);
+
 // 13 standardised features in 1/1000 steps, for streaming.
 size_t encodeFeatures(uint8_t sequence, const float *x,
                       uint8_t *out);

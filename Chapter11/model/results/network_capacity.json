@@ -1,0 +1,57 @@
+{
+  "target_success": 0.99,
+  "stream|sf7": {
+    "uplinks_per_day": 288.42228739002917,
+    "time_on_air_s": 0.087296,
+    "channel_load_per_device": 0.00029141333333333313,
+    "devices_at_99pct": 17.244124931657424
+  },
+  "stream|sf9": {
+    "uplinks_per_day": 288.42228739002917,
+    "time_on_air_s": 0.287744,
+    "channel_load_per_device": 0.0009605530400782008,
+    "devices_at_99pct": 5.231536122504609
+  },
+  "stream|sf12": {
+    "uplinks_per_day": 288.42228739002917,
+    "time_on_air_s": 2.138112,
+    "channel_load_per_device": 0.007137490205278588,
+    "devices_at_99pct": 0.7040525145707831
+  },
+  "summary|sf7": {
+    "uplinks_per_day": 47.718475073313755,
+    "time_on_air_s": 0.061696,
+    "channel_load_per_device": 3.40745259042033e-05,
+    "devices_at_99pct": 147.47579880871768
+  },
+  "summary|sf9": {
+    "uplinks_per_day": 47.718475073313755,
+    "time_on_air_s": 0.20582399999999998,
+    "channel_load_per_device": 0.0001136760117302052,
+    "devices_at_99pct": 44.20605412052359
+  },
+  "summary|sf12": {
+    "uplinks_per_day": 47.718475073313755,
+    "time_on_air_s": 1.4827519999999998,
+    "channel_load_per_device": 0.0008189197262952096,
+    "devices_at_99pct": 6.13633762308373
+  },
+  "event_status|sf7": {
+    "uplinks_per_day": 3.906158357771259,
+    "time_on_air_s": 0.056575999999999994,
+    "channel_load_per_device": 2.557810361681328e-06,
+    "devices_at_99pct": 1964.6366290609312
+  },
+  "event_status|sf9": {
+    "uplinks_per_day": 3.906158357771259,
+    "time_on_air_s": 0.18534399999999998,
+    "channel_load_per_device": 8.379433040078196e-06,
+    "devices_at_99pct": 599.702617434345
+  },
+  "event_status|sf12": {
+    "uplinks_per_day": 3.906158357771259,
+    "time_on_air_s": 1.4827519999999998,
+    "channel_load_per_device": 6.703546432062557e-05,
+    "devices_at_99pct": 74.96282717929313
+  }
+}

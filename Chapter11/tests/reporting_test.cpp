@@ -135,6 +135,30 @@ int main() {
   expect(n == 15 && adv[4] == 0xFF && adv[7] == buf[0],
          "BLE advertisement carries the frame");
 
+  // Downlink commands: delivered only after an uplink, then
+  // applied to the reporter.
+  VirtualLoRaLink lora(9);
+  const uint8_t cmd[2] = {ReportCodec::SET_HEARTBEAT_HOURS, 1};
+  lora.queueDownlink(cmd, 2);
+  uint8_t rx[8];
+  expect(lora.receive(rx, sizeof(rx)) == 0,
+         "no downlink before an uplink");
+  lora.send(buf, 8, false, 0);
+  const size_t got = lora.receive(rx, sizeof(rx));
+  ReportCodec::Command c;
+  expect(got == 2 && ReportCodec::decodeCommand(rx, got, c) &&
+             c.value == 1,
+         "downlink arrives after the uplink");
+  EventReporter quiet(s);
+  EventReporter::Window qw;
+  qw.timeS = 0;
+  quiet.update(qw, f, confirmed);
+  quiet.apply(c);
+  qw.timeS = 3600;
+  expect(quiet.update(qw, f, confirmed) &&
+             quiet.settings().heartbeatIntervalS == 3600,
+         "command shortens the heartbeat to 1 hour");
+
   std::printf(failures ? "FAILED\n" : "ALL PASSED\n");
   return failures ? EXIT_FAILURE : EXIT_SUCCESS;
 }

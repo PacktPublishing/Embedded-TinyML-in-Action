@@ -79,6 +79,18 @@ bool decodeSummary(const uint8_t *in, size_t length,
   return true;
 }
 
+bool decodeCommand(const uint8_t *in, size_t length,
+                   Command &c) {
+  if (length != 2 || in[1] == 0) return false;
+  if (in[0] != SET_STATUS_MINUTES &&
+      in[0] != SET_HEARTBEAT_HOURS) {
+    return false;
+  }
+  c.type = static_cast<CommandType>(in[0]);
+  c.value = in[1];
+  return true;
+}
+
 size_t encodeFeatures(uint8_t sequence, const float *x,
                       uint8_t *out) {
   out[0] = static_cast<uint8_t>(FEATURES << 4);

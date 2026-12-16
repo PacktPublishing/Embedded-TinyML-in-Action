@@ -33,11 +33,17 @@ class EventReporter {
   bool update(const Window &w, ReportCodec::Event &frame,
               bool &confirmed);
 
+  // Applies a command from the server. A new heartbeat
+  // interval counts from the last frame sent.
+  bool apply(const ReportCodec::Command &c);
+  const Settings &settings() const { return settings_; }
+
  private:
   Settings settings_;
   bool alarm_ = false;
   uint8_t sequence_ = 0;
   uint32_t nextStatusS_ = 0;
   uint32_t nextHeartbeatS_ = 0;
+  uint32_t lastFrameS_ = 0;
   bool started_ = false;
 };

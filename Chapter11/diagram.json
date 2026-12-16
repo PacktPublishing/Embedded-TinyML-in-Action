@@ -56,6 +56,16 @@
       "top": 160,
       "left": -260,
       "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "serverCommand",
+      "top": 250,
+      "left": -260,
+      "attrs": {
+        "label": "Server command",
+        "bounce": "0"
+      }
     }
   ],
   "connections": [
@@ -127,6 +137,18 @@
     ],
     [
       "linkDown:3",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "serverCommand:1.l",
+      "esp:14",
+      "blue",
+      []
+    ],
+    [
+      "serverCommand:2.l",
       "esp:3V3",
       "red",
       []

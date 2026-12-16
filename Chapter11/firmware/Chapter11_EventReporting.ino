@@ -124,6 +124,24 @@ void report(const FeatureVector &f, float score, bool rangeOk,
   ble.send(payload, n, false, simMs());
 }
 
+// Applies a command the server sent after the last uplink.
+void handleDownlink() {
+  uint8_t data[8];
+  const size_t n = lora.receive(data, sizeof(data));
+  ReportCodec::Command c;
+  if (n == 0 || !ReportCodec::decodeCommand(data, n, c)) return;
+  reporter.apply(c);
+  printClock();
+  Serial.printf(" COMMAND: %s now %u %s\n",
+                c.type == ReportCodec::SET_HEARTBEAT_HOURS
+                    ? "heartbeat"
+                    : "status interval",
+                c.value,
+                c.type == ReportCodec::SET_HEARTBEAT_HOURS
+                    ? "h"
+                    : "min");
+}
+
 void scoreWindow(const FeatureVector &f) {
   float x[FeatureVector::SIZE];
   standardise(f, x);
@@ -154,6 +172,7 @@ void setup() {
   delay(200);
   controls.begin();
   pinMode(Config::PIN_LINK_DOWN, INPUT_PULLDOWN);
+  pinMode(Config::PIN_SERVER_COMMAND, INPUT_PULLDOWN);
   modelReady = autoencoder.begin(GREENHOUSE_INT8, arena,
                                  sizeof(arena));
   Serial.println("Chapter 11 event reporting ready.");
@@ -174,7 +193,13 @@ void loop() {
   lora.setLinkUp(digitalRead(Config::PIN_LINK_DOWN) == LOW);
   const ClimateSample raw = greenhouse.step();
   ++samples;
+  if (digitalRead(Config::PIN_SERVER_COMMAND) == HIGH) {
+    const uint8_t hourly[2] = {
+        ReportCodec::SET_HEARTBEAT_HOURS, 1};
+    lora.queueDownlink(hourly, sizeof(hourly));
+  }
   queue.service(lora, simMs());
+  handleDownlink();
   const CleanSample clean =
       cleaner.clean(raw.temperatureC, raw.humidityPct);
   if (!cleaner.hasReference()) return;

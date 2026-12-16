@@ -18,6 +18,9 @@ constexpr uint8_t PIN_IRRIGATION_MISSED = 25;
 constexpr uint8_t PIN_SENSOR_STUCK = 33;
 // Held to make the gateway unreachable: no acknowledgements.
 constexpr uint8_t PIN_LINK_DOWN = 32;
+// Pressed to have the simulated server send a command: a
+// heartbeat every hour instead of every 6 hours.
+constexpr uint8_t PIN_SERVER_COMMAND = 14;
 
 constexpr uint32_t SIMULATION_SEED = 2034;
 constexpr float START_HOUR = 12.0f;

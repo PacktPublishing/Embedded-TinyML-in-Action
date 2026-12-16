@@ -37,7 +37,32 @@ TxResult VirtualLoRaLink::send(const uint8_t *payload,
   Serial.println(confirmed ? (r.acknowledged ? " [ACK]"
                                              : " [no ACK]")
                            : "");
+  if (linkUp_ && pendingLength_ > 0) {
+    // Delivered in a receive window after this uplink.
+    for (size_t i = 0; i < pendingLength_; ++i) {
+      received_[i] = pending_[i];
+    }
+    receivedLength_ = pendingLength_;
+    pendingLength_ = 0;
+    Serial.print("  RX LoRa downlink: ");
+    printHex(received_, receivedLength_);
+    Serial.println();
+  }
   return r;
+}
+
+size_t VirtualLoRaLink::receive(uint8_t *out, size_t max) {
+  const size_t n = receivedLength_ <= max ? receivedLength_ : 0;
+  for (size_t i = 0; i < n; ++i) out[i] = received_[i];
+  receivedLength_ = 0;
+  return n;
+}
+
+void VirtualLoRaLink::queueDownlink(const uint8_t *data,
+                                   size_t length) {
+  if (length > sizeof(pending_)) return;
+  for (size_t i = 0; i < length; ++i) pending_[i] = data[i];
+  pendingLength_ = length;
 }
 
 TxResult VirtualBleLink::send(const uint8_t *payload,

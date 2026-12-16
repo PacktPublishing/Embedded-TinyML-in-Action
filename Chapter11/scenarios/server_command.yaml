@@ -1,0 +1,21 @@
+name: Chapter 11 applies a server command after the next uplink
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Greenhouse monitor running.'
+  - wait-serial: '13:05 hour: 12 windows, frames 0'
+  - set-control:
+      part-id: serverCommand
+      name: pressed
+      value: 1
+  - set-control:
+      part-id: sensorStuck
+      name: pressed
+      value: 1
+  - wait-serial: 'RX LoRa downlink: 11 01'
+  - wait-serial: 'COMMAND: heartbeat now 1 h'
+  - set-control:
+      part-id: serverCommand
+      name: pressed
+      value: 0
