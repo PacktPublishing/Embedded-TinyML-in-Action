@@ -1,0 +1,3932 @@
+
+=== factory model, spring: none (day 110)
+d0 06:00 BOOT 1: model v1, NORMAL, threshold 0.0579, range 16.0 to 26.0 C
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 00 00 00 00 00 01 00 01 00 02 43 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 01 01 71 00 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 02 02 D9 00 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 03 04 41 00 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 04 05 A9 00 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 05 07 11 00 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 06 08 79 00 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 07 09 E1 00 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 08 0B 49 00 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 09 0C B1 00 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 0A 0E 19 00 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 0B 0F 81 00 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 0C 10 E9 00 00 01 00 01 00 02 43
+  (vent stuck closed)
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 0D 12 51 00 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 0E 13 B9 00 00 01 00 01 00 02 43
+  (sensor stuck)
+d3 20:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 0E 14 36 07 44 83 41 [ACK]
+d3 20:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 0F 14 54 07 44 83 43
+d3 21:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 10 14 72 07 44 83 46
+d3 21:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 11 14 90 07 44 83 41
+d3 22:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 12 14 AE 07 44 83 4C
+d3 22:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 13 14 CC 07 44 83 4A
+d3 23:14 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 14 14 EA 06 59 84 06 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 0F 16 52 00 00 01 00 01 01 02 43
+
+=== factory model, summer: season (day 200)
+d0 06:00 BOOT 1: model v1, NORMAL, threshold 0.0579, range 16.0 to 26.0 C
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 00 00 00 00 00 01 00 01 00 02 43 [ACK]
+d0 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 00 00 2C 07 D2 72 45 [ACK]
+d0 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 01 00 31 07 DF 74 17 [ACK]
+d0 08:24 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 02 00 90 09 3B 64 22 [ACK]
+d0 08:29 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 03 00 95 09 4F 64 12 [ACK]
+d0 08:39 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 04 00 9F 09 79 62 21 [ACK]
+d0 09:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 05 00 B8 09 F3 5F 1F [ACK]
+d0 09:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 06 00 C2 0A 1D 5D 62 [ACK]
+d0 09:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 07 00 E0 0A 14 54 55
+d0 09:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 08 00 E5 0A 14 53 17 [ACK]
+d0 10:04 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 17 09 00 F4 0A 2D 50 50 [ACK]
+d0 10:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0A 01 12 0A 68 4B 52
+d0 11:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0B 01 30 0A A9 48 48
+d0 11:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0C 01 4E 0A E2 46 74
+d0 12:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0D 01 6C 0B 15 44 88
+d0 12:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0E 01 8A 0B 3D 43 94
+d0 13:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0F 01 A8 0B 64 41 72
+d0 13:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 10 01 C6 0B 77 40 5D
+d0 14:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 11 01 E4 0B 87 41 3A
+d0 14:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 12 02 02 0B 88 44 62
+d0 15:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 13 02 20 0B 83 40 56
+d0 15:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 14 02 3E 0B 72 3F 39
+d0 16:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 15 02 5C 0B 55 3E 3F
+d0 16:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 16 02 7A 0B 2C 3E 46
+d0 17:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 17 02 98 0B 00 3E 49
+d0 17:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 18 02 B6 0A C6 3F 23
+d0 18:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 19 02 D4 0A 89 40 21
+d0 18:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1A 02 F2 0A 4F 41 23
+d0 19:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1B 03 10 0A 1F 42 24
+d0 19:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1C 03 2E 09 EF 44 0E
+d0 20:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1D 03 4C 09 B9 46 0D
+d0 20:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1E 03 6A 09 85 48 12
+d0 21:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1F 03 88 09 57 4A 30
+d0 21:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 20 03 A6 09 48 4B 29
+d0 22:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 21 03 C4 09 2A 4C 27
+d0 22:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 22 03 E2 09 09 4E 25
+d0 23:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 23 04 00 08 E5 50 21
+d0 23:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 24 04 1E 08 BC 52 2D
+d1 00:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 25 04 3C 08 91 54 21
+d1 00:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 26 04 5A 08 6B 56 28
+d1 00:44 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 27 04 64 08 5E 56 1F [ACK]
+d1 00:54 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 28 04 6E 08 51 57 27 [ACK]
+d1 00:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 29 04 73 08 4A 58 1B [ACK]
+d1 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2A 05 CC 07 DF 71 53 [ACK]
+d1 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2B 05 D1 07 EF 73 0F [ACK]
+d1 07:34 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2C 05 FE 08 80 6A 22 [ACK]
+d1 07:39 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2D 06 03 08 92 6A 20 [ACK]
+d1 07:59 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2E 06 17 08 E4 66 28 [ACK]
+d1 08:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2F 06 1C 08 FC 65 1A [ACK]
+d1 08:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 30 06 26 09 27 64 36 [ACK]
+d1 08:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 31 06 44 09 B8 5F 28
+d1 09:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 32 06 62 0A 38 56 CD
+d1 09:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 33 06 80 0A 83 4C A7
+d1 10:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 34 06 9E 0A DF 46 C8
+d1 10:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 35 06 BC 0B 38 42 E7
+d1 11:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 36 06 DA 0B 8B 3F F4
+d1 11:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 37 06 F8 0B D7 3C DB
+d1 12:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 38 07 16 0C 1B 3A FF
+d1 12:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 39 07 34 0C 57 38 FF
+d1 13:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3A 07 52 0C 85 36 FF
+d1 13:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3B 07 70 0C A2 35 E5
+d1 14:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3C 07 8E 0C B7 3C 64
+d1 14:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3D 07 AC 0C C0 37 FF
+d1 15:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3E 07 CA 0C B9 34 FF
+d1 15:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3F 07 E8 0C A5 33 FF
+d1 16:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 40 08 06 0C 82 33 DB
+d1 16:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 41 08 24 0C 53 34 0F
+d1 17:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 42 08 42 0C 1B 34 96
+d1 17:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 43 08 60 0B DB 35 88
+d1 18:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 44 08 7E 0B 88 37 5A
+d1 18:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 45 08 9C 0B 49 38 92
+d1 19:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 46 08 BA 0B 07 3A 40
+d1 19:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 47 08 D8 0A C2 3C 50
+d1 20:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 48 08 F6 0A 77 3F 36
+d1 20:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 49 09 14 0A 29 42 32
+d1 21:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4A 09 32 09 D8 45 29
+d1 21:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4B 09 50 09 89 48 2B
+d1 22:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4C 09 6E 09 56 4B 34
+d1 22:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4D 09 8C 09 39 4C 3F
+d1 23:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4E 09 AA 09 11 4E 44
+d1 23:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4F 09 C8 08 E6 4F 2C
+d2 00:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 50 09 E6 08 99 54 25
+d2 00:39 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 51 09 FF 08 34 59 1E [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 01 0B 67 00 00 01 00 01 0A 02 43
+d2 09:39 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 53 0C 1B 0A 14 66 4A [ACK]
+d2 10:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 54 0C 39 0A 01 5B 45
+d2 10:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 55 0C 57 0A 3A 52 4B
+d2 11:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 56 0C 75 0A 8F 4D 08
+d2 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 57 0C 93 0A DD 4A 3C
+d2 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 58 0C B1 0B 2A 46 62
+d2 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 59 0C CF 0B 65 44 4C
+d2 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5A 0C ED 0B 8F 42 74
+d2 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5B 0D 0B 0B B6 40 8E
+d2 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5C 0D 29 0B C8 44 51
+d2 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5D 0D 47 0B CF 43 88
+d2 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5E 0D 65 0B C2 40 5A
+d2 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5F 0D 83 0B AB 3E 5D
+d2 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 60 0D A1 0B 80 3E 07
+d2 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 61 0D BF 0B 4F 3E 31
+d2 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 62 0D DD 0B 07 3F 2D
+d2 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 63 0D FB 0A BB 40 2D
+d2 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 64 0E 19 0A 65 41 0F
+d2 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 65 0E 37 0A 17 43 18
+d2 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 66 0E 55 09 D1 45 0F
+d2 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 67 0E 73 09 89 48 0B
+d2 20:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 68 0E 91 09 59 4A 0C
+d2 20:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 69 0E AF 09 3D 4B 0E
+d2 21:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 6A 0E CD 09 0E 4E 10
+d2 21:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 6B 0E EB 08 E0 50 10
+d2 21:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 6C 0E FF 08 BE 52 14 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 02 10 67 00 00 01 00 01 0B 02 43
+d3 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 6E 11 0C 07 94 77 3A [ACK]
+d3 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 6F 11 11 07 9E 79 12 [ACK]
+d3 09:09 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 70 11 9D 09 B8 62 2F [ACK]
+d3 09:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 71 11 BB 0A 1E 5C 46
+  (vent stuck closed)
+d3 10:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 72 11 D9 0A 31 54 2C
+d3 10:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 73 11 F7 0A DA 51 3F
+d3 11:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 74 12 15 0B 7F 4F 5D
+d3 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 75 12 33 0C 0B 4D 6A
+d3 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 76 12 51 0C 8A 4B 69
+d3 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 77 12 6F 0C F4 49 C6
+d3 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 78 12 8D 0D 4D 48 89
+d3 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 79 12 AB 0D 92 47 AB
+d3 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7A 12 C9 0D BC 4A 3F
+d3 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7B 12 E7 0D D5 4D C0
+d3 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7C 13 05 0D D5 4C 55
+d3 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7D 13 23 0D C0 4B 6D
+d3 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7E 13 41 0D 92 4B 59
+d3 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7F 13 5F 0D 55 4B 49
+d3 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 80 13 7D 0D 00 4B 3D
+d3 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 81 13 9B 0C 9C 4D 30
+d3 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 82 13 B9 0B DB 4D 2C
+d3 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 83 13 D7 0A A3 4A 1B
+d3 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 84 13 F5 0A 1E 48 12
+d3 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 85 14 13 09 D0 47 11
+  (sensor stuck)
+d3 20:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 86 14 31 09 9C 49 87
+d3 20:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 87 14 4F 09 9C 49 7D
+d3 21:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 88 14 6D 09 9C 49 80
+d3 21:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 89 14 8B 09 9C 49 7D
+d3 22:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8A 14 A9 09 9C 49 A5
+d3 22:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8B 14 C7 09 9C 49 99
+d3 23:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8C 14 E5 08 FC 4F FF
+d3 23:19 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 8D 14 EF 08 A9 53 1E [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 03 16 57 00 00 01 00 01 0D 02 43
+
+=== server settings: settings sent at 08:00 (day 200)
+d0 06:00 BOOT 1: model v1, NORMAL, threshold 0.0579, range 16.0 to 26.0 C
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 00 00 00 00 00 01 00 01 00 02 43 [ACK]
+d0 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 00 00 2C 07 D2 72 45 [ACK]
+d0 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 01 00 31 07 DF 74 17 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 12 0F 06 00 96 01 4C 1E 4C
+d0 08:00 SETTINGS: threshold 0.3846, 15.0 to 33.2 C, 30 to 76 %RH
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 01 01 99 00 00 01 00 01 01 0F 06
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 02 03 01 00 00 01 00 01 01 0F 06
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 03 04 69 00 00 01 00 01 01 0F 06
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 04 05 D1 00 00 01 00 01 01 0F 06
+d1 11:09 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 06 06 D5 0B 7F 3F 23 [ACK]
+d1 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 07 06 F3 0B CC 3C 2C
+d1 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 08 07 11 0C 12 3A 24
+d1 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 09 07 2F 0C 4F 38 2D
+d1 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0A 07 4D 0C 80 37 33
+d1 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0B 07 6B 0C 9C 35 27
+d1 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 0C 07 89 0C B5 39 1A
+d1 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0D 07 A7 0C BC 38 3D
+d1 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0E 07 C5 0C BD 35 34
+d1 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0F 07 E3 0C A6 34 21
+d1 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 10 08 01 0C 86 33 23
+d1 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 11 08 1F 0C 5E 33 19
+d1 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 12 08 3D 0C 29 34 10
+d1 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 13 08 5B 0B E7 35 1F
+d1 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 14 08 79 0B 96 36 0C
+d1 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 15 08 97 0B 54 37 0B
+d1 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 16 08 B5 0B 14 39 0B
+d1 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 17 08 D3 0A CE 3B 03
+d1 19:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 18 08 DD 0A B6 3C 0C [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 05 0A 45 00 00 01 00 01 02 0F 06
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 06 0B AD 00 00 01 00 01 02 0F 06
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 07 0D 15 00 00 01 00 01 02 0F 06
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 08 0E 7D 00 00 01 00 01 02 0F 06
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 09 0F E5 00 00 01 00 01 02 0F 06
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 0A 11 4D 00 00 01 00 01 02 0F 06
+  (vent stuck closed)
+d3 12:49 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 15 1F 12 79 0D 14 49 0E [ACK]
+d3 13:19 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 20 12 97 0D 67 47 11
+d3 13:49 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 21 12 B5 0D A1 46 10
+d3 14:19 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 22 12 D3 0D C8 4E 12
+d3 14:49 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 23 12 F1 0D D7 4D 02
+d3 15:19 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 24 13 0F 0D D2 4B 09
+d3 15:49 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 25 13 2D 0D B3 4B 0F
+d3 16:19 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 26 13 4B 0D 84 4B 0E
+d3 16:49 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 27 13 69 0D 3D 4B 0B
+d3 17:14 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 28 13 82 0C EF 4C 08 [ACK]
+  (sensor stuck)
+d3 23:09 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 29 14 E5 08 FC 4F FF [ACK]
+d3 23:14 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2A 14 EA 08 B0 52 05 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 0B 16 52 00 00 01 00 01 04 0F 06
+
+=== model update: version 2 sent at 08:00 (day 200)
+d0 06:00 BOOT 1: model v1, NORMAL, threshold 0.0579, range 16.0 to 26.0 C
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 00 00 00 00 00 01 00 01 00 02 43 [ACK]
+d0 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 00 00 2C 07 D2 72 45 [ACK]
+d0 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 01 00 31 07 DF 74 17 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 20 00 02 12 58 2B 3A CA 2C
+d0 08:00 UPDATE: model v2, 4696 B in 47 fragments
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 00 47 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 01 70 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 02 E3 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 03 08 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 04 73 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 05 69 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 06 10 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 07 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 08 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 09 E3 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0A 03 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0B E4 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0C 9A ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0D C0 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0E FE ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0F 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 08:24 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 02 00 90 09 3B 64 22 [ACK]
+  RX LoRa downlink: 21 10 13 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 11 FC ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 12 A7 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 13 0B ... (102 B)
+d0 08:29 ALARM CLEARED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 03 00 95 09 4F 64 12 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 14 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 15 F6 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 16 02 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 17 62 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 18 65 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 19 14 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 08:39 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 04 00 9F 09 79 62 21 [ACK]
+  RX LoRa downlink: 21 1A 0B ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1B 06 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1C 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1D 6E ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1E 61 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1F 64 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 20 61 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 21 01 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 22 64 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 23 9E ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 24 02 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 25 2F ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 26 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 27 01 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 28 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 29 20 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2A 30 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 09:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 05 00 B8 09 F3 5F 1F [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2B 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2C 30 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2D 20 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2E 01 ... (98 B)
+d0 09:10 UPDATE COMPLETE: model v2 passed its checks, in shadow for 24 h
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 01 00 BE 08 00 01 00 01 03 02 43 [ACK]
+d0 09:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 06 00 C2 0A 1D 5D 62 [ACK]
+d0 09:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 07 00 E0 0A 14 54 55
+d0 09:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 08 00 E5 0A 14 53 17 [ACK]
+d0 10:04 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 17 09 00 F4 0A 2D 50 50 [ACK]
+d0 10:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0A 01 12 0A 68 4B 52
+d0 11:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0B 01 30 0A A9 48 48
+d0 11:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0C 01 4E 0A E2 46 74
+d0 12:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0D 01 6C 0B 15 44 88
+d0 12:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0E 01 8A 0B 3D 43 94
+d0 13:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0F 01 A8 0B 64 41 72
+d0 13:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 10 01 C6 0B 77 40 5D
+d0 14:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 11 01 E4 0B 87 41 3A
+d0 14:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 12 02 02 0B 88 44 62
+d0 15:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 13 02 20 0B 83 40 56
+d0 15:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 14 02 3E 0B 72 3F 39
+d0 16:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 15 02 5C 0B 55 3E 3F
+d0 16:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 16 02 7A 0B 2C 3E 46
+d0 17:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 17 02 98 0B 00 3E 49
+d0 17:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 18 02 B6 0A C6 3F 23
+d0 18:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 19 02 D4 0A 89 40 21
+d0 18:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1A 02 F2 0A 4F 41 23
+d0 19:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1B 03 10 0A 1F 42 24
+d0 19:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1C 03 2E 09 EF 44 0E
+d0 20:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1D 03 4C 09 B9 46 0D
+d0 20:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1E 03 6A 09 85 48 12
+d0 21:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1F 03 88 09 57 4A 30
+d0 21:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 20 03 A6 09 48 4B 29
+d0 22:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 21 03 C4 09 2A 4C 27
+d0 22:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 22 03 E2 09 09 4E 25
+d0 23:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 23 04 00 08 E5 50 21
+d0 23:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 24 04 1E 08 BC 52 2D
+d1 00:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 25 04 3C 08 91 54 21
+d1 00:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 26 04 5A 08 6B 56 28
+d1 00:44 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 27 04 64 08 5E 56 1F [ACK]
+d1 00:54 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 28 04 6E 08 51 57 27 [ACK]
+d1 00:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 29 04 73 08 4A 58 1B [ACK]
+d1 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2A 05 CC 07 DF 71 53 [ACK]
+d1 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2B 05 D1 07 EF 73 0F [ACK]
+d1 07:34 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2C 05 FE 08 80 6A 22 [ACK]
+d1 07:39 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2D 06 03 08 92 6A 20 [ACK]
+d1 07:59 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2E 06 17 08 E4 66 28 [ACK]
+d1 08:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2F 06 1C 08 FC 65 1A [ACK]
+d1 08:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 30 06 26 09 27 64 36 [ACK]
+d1 08:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 31 06 44 09 B8 5F 28
+d1 09:09 PROMOTED: model v2 in charge after 24 h in shadow (alarms 0, old model 7)
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 02 06 5D 00 00 02 00 01 0A 04 8B [ACK]
+d1 09:14 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 32 06 62 0A 38 56 03 [ACK]
+d1 11:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 15 33 06 F8 0B D7 3C 06 [ACK]
+d1 12:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 34 07 16 0C 1B 3A 04
+d1 12:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 35 07 34 0C 57 38 09
+d1 13:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 36 07 52 0C 85 36 03
+d1 13:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 37 07 70 0C A2 35 0B
+d1 14:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 38 07 8E 0C B7 3C 02
+d1 14:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 39 07 AC 0C C0 37 02
+d1 15:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 3A 07 CA 0C B9 34 01
+d1 15:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 3B 07 E8 0C A5 33 02
+d1 16:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 3C 08 06 0C 82 33 01
+d1 16:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 3D 08 24 0C 53 34 0F
+d1 17:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 3E 08 42 0C 1B 34 01
+d1 17:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 3F 08 60 0B DB 35 02
+d1 18:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 40 08 7E 0B 88 37 02
+d1 18:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 41 08 9C 0B 49 38 01
+d1 19:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 42 08 BA 0B 07 3A 01
+d1 19:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 43 08 D8 0A C2 3C 01
+d1 19:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 44 08 DD 0A B6 3C 01 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 03 0A 45 00 00 02 00 01 0B 04 8B
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 04 0B AD 00 00 02 00 01 0B 04 8B
+d2 13:24 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 47 0C FC 0B A8 41 D3 [ACK]
+d2 13:29 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 48 0D 01 0B AC 41 03 [ACK]
+d2 16:19 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 49 0D AB 0B 71 3E E0 [ACK]
+d2 16:24 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 4A 0D B0 0B 66 3E 01 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 05 0F 18 00 00 02 00 01 0D 04 8B
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 06 10 80 00 00 02 00 01 0D 04 8B
+  (vent stuck closed)
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 07 11 E8 00 00 02 00 01 0D 04 8B
+d3 12:49 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 15 4E 12 79 0D 14 49 06 [ACK]
+d3 13:19 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 4F 12 97 0D 67 47 07
+d3 13:49 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 50 12 B5 0D A1 46 0E
+d3 14:19 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 51 12 D3 0D C8 4E 12
+d3 14:49 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 52 12 F1 0D D7 4D 2F
+d3 15:19 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 53 13 0F 0D D2 4B 1A
+d3 15:49 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 54 13 2D 0D B3 4B 16
+d3 16:19 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 55 13 4B 0D 84 4B 19
+d3 16:49 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 56 13 69 0D 3D 4B 28
+d3 17:14 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 57 13 82 0C EF 4C 15 [ACK]
+d3 18:09 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 58 13 B9 0B DB 4D FF [ACK]
+d3 18:29 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 59 13 CD 0A EB 4B 1C [ACK]
+  (sensor stuck)
+d3 20:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 5A 14 36 09 9C 49 71 [ACK]
+d3 20:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 5B 14 54 09 9C 49 78
+d3 21:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 5C 14 72 09 9C 49 74
+d3 21:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 5D 14 90 09 9C 49 7A
+d3 22:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 5E 14 AE 09 9C 49 82
+d3 22:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 5F 14 CC 09 9C 49 8F
+d3 23:14 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 60 14 EA 08 B0 52 03 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 08 16 52 00 00 02 00 01 10 04 8B
+
+=== damaged fragment: fragment 20 altered (day 200)
+d0 06:00 BOOT 1: model v1, NORMAL, threshold 0.0579, range 16.0 to 26.0 C
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 00 00 00 00 00 01 00 01 00 02 43 [ACK]
+d0 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 00 00 2C 07 D2 72 45 [ACK]
+d0 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 01 00 31 07 DF 74 17 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 20 00 02 12 58 2B 3A CA 2C
+d0 08:00 UPDATE: model v2, 4696 B in 47 fragments
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 00 47 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 01 70 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 02 E3 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 03 08 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 04 73 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 05 69 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 06 10 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 07 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 08 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 09 E3 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0A 03 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0B E4 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0C 9A ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0D C0 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0E FE ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0F 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 08:24 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 02 00 90 09 3B 64 22 [ACK]
+  RX LoRa downlink: 21 10 13 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 11 FC ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 12 A7 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 13 0B ... (102 B)
+d0 08:29 ALARM CLEARED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 03 00 95 09 4F 64 12 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 14 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 15 F6 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 16 02 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 17 62 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 18 65 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 19 14 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 08:39 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 04 00 9F 09 79 62 21 [ACK]
+  RX LoRa downlink: 21 1A 0B ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1B 06 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1C 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1D 6E ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1E 61 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1F 64 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 20 61 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 21 01 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 22 64 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 23 9E ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 24 02 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 25 2F ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 26 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 27 01 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 28 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 29 20 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2A 30 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 09:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 05 00 B8 09 F3 5F 1F [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2B 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2C 30 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2D 20 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2E 01 ... (98 B)
+d0 09:10 UPDATE REFUSED: package CRC check failed, model v1 kept
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 01 00 BE 00 00 01 21 01 03 02 43 [ACK]
+d0 09:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 06 00 C2 0A 1D 5D 62 [ACK]
+d0 09:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 07 00 E0 0A 14 54 55
+d0 09:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 08 00 E5 0A 14 53 17 [ACK]
+d0 10:04 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 17 09 00 F4 0A 2D 50 50 [ACK]
+d0 10:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0A 01 12 0A 68 4B 52
+d0 11:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0B 01 30 0A A9 48 48
+d0 11:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0C 01 4E 0A E2 46 74
+d0 12:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0D 01 6C 0B 15 44 88
+d0 12:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0E 01 8A 0B 3D 43 94
+d0 13:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0F 01 A8 0B 64 41 72
+d0 13:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 10 01 C6 0B 77 40 5D
+d0 14:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 11 01 E4 0B 87 41 3A
+d0 14:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 12 02 02 0B 88 44 62
+d0 15:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 13 02 20 0B 83 40 56
+d0 15:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 14 02 3E 0B 72 3F 39
+d0 16:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 15 02 5C 0B 55 3E 3F
+d0 16:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 16 02 7A 0B 2C 3E 46
+d0 17:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 17 02 98 0B 00 3E 49
+d0 17:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 18 02 B6 0A C6 3F 23
+d0 18:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 19 02 D4 0A 89 40 21
+d0 18:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1A 02 F2 0A 4F 41 23
+d0 19:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1B 03 10 0A 1F 42 24
+d0 19:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1C 03 2E 09 EF 44 0E
+d0 20:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1D 03 4C 09 B9 46 0D
+d0 20:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1E 03 6A 09 85 48 12
+d0 21:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1F 03 88 09 57 4A 30
+d0 21:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 20 03 A6 09 48 4B 29
+d0 22:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 21 03 C4 09 2A 4C 27
+d0 22:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 22 03 E2 09 09 4E 25
+d0 23:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 23 04 00 08 E5 50 21
+d0 23:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 24 04 1E 08 BC 52 2D
+d1 00:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 25 04 3C 08 91 54 21
+d1 00:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 26 04 5A 08 6B 56 28
+d1 00:44 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 27 04 64 08 5E 56 1F [ACK]
+d1 00:54 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 28 04 6E 08 51 57 27 [ACK]
+d1 00:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 29 04 73 08 4A 58 1B [ACK]
+d1 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2A 05 CC 07 DF 71 53 [ACK]
+d1 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2B 05 D1 07 EF 73 0F [ACK]
+d1 07:34 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2C 05 FE 08 80 6A 22 [ACK]
+d1 07:39 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2D 06 03 08 92 6A 20 [ACK]
+d1 07:59 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2E 06 17 08 E4 66 28 [ACK]
+d1 08:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2F 06 1C 08 FC 65 1A [ACK]
+d1 08:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 30 06 26 09 27 64 36 [ACK]
+d1 08:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 31 06 44 09 B8 5F 28
+d1 09:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 32 06 62 0A 38 56 CD
+d1 09:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 33 06 80 0A 83 4C A7
+d1 10:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 34 06 9E 0A DF 46 C8
+d1 10:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 35 06 BC 0B 38 42 E7
+d1 11:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 36 06 DA 0B 8B 3F F4
+d1 11:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 37 06 F8 0B D7 3C DB
+d1 12:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 38 07 16 0C 1B 3A FF
+d1 12:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 39 07 34 0C 57 38 FF
+d1 13:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3A 07 52 0C 85 36 FF
+d1 13:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3B 07 70 0C A2 35 E5
+d1 14:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3C 07 8E 0C B7 3C 64
+d1 14:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3D 07 AC 0C C0 37 FF
+d1 15:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3E 07 CA 0C B9 34 FF
+d1 15:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3F 07 E8 0C A5 33 FF
+d1 16:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 40 08 06 0C 82 33 DB
+d1 16:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 41 08 24 0C 53 34 0F
+d1 17:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 42 08 42 0C 1B 34 96
+d1 17:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 43 08 60 0B DB 35 88
+d1 18:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 44 08 7E 0B 88 37 5A
+d1 18:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 45 08 9C 0B 49 38 92
+d1 19:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 46 08 BA 0B 07 3A 40
+d1 19:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 47 08 D8 0A C2 3C 50
+d1 20:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 48 08 F6 0A 77 3F 36
+d1 20:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 49 09 14 0A 29 42 32
+d1 21:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4A 09 32 09 D8 45 29
+d1 21:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4B 09 50 09 89 48 2B
+d1 22:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4C 09 6E 09 56 4B 34
+d1 22:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4D 09 8C 09 39 4C 3F
+d1 23:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4E 09 AA 09 11 4E 44
+d1 23:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4F 09 C8 08 E6 4F 2C
+d2 00:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 50 09 E6 08 99 54 25
+d2 00:39 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 51 09 FF 08 34 59 1E [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 02 0B 67 00 00 01 21 01 0A 02 43
+d2 09:39 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 53 0C 1B 0A 14 66 4A [ACK]
+d2 10:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 54 0C 39 0A 01 5B 45
+d2 10:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 55 0C 57 0A 3A 52 4B
+d2 11:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 56 0C 75 0A 8F 4D 08
+d2 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 57 0C 93 0A DD 4A 3C
+d2 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 58 0C B1 0B 2A 46 62
+d2 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 59 0C CF 0B 65 44 4C
+d2 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5A 0C ED 0B 8F 42 74
+d2 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5B 0D 0B 0B B6 40 8E
+d2 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5C 0D 29 0B C8 44 51
+d2 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5D 0D 47 0B CF 43 88
+d2 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5E 0D 65 0B C2 40 5A
+d2 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5F 0D 83 0B AB 3E 5D
+d2 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 60 0D A1 0B 80 3E 07
+d2 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 61 0D BF 0B 4F 3E 31
+d2 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 62 0D DD 0B 07 3F 2D
+d2 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 63 0D FB 0A BB 40 2D
+d2 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 64 0E 19 0A 65 41 0F
+d2 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 65 0E 37 0A 17 43 18
+d2 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 66 0E 55 09 D1 45 0F
+d2 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 67 0E 73 09 89 48 0B
+d2 20:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 68 0E 91 09 59 4A 0C
+d2 20:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 69 0E AF 09 3D 4B 0E
+d2 21:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 6A 0E CD 09 0E 4E 10
+d2 21:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 6B 0E EB 08 E0 50 10
+d2 21:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 6C 0E FF 08 BE 52 14 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 03 10 67 00 00 01 21 01 0B 02 43
+d3 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 6E 11 0C 07 94 77 3A [ACK]
+d3 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 6F 11 11 07 9E 79 12 [ACK]
+d3 09:09 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 70 11 9D 09 B8 62 2F [ACK]
+d3 09:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 71 11 BB 0A 1E 5C 46
+  (vent stuck closed)
+d3 10:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 72 11 D9 0A 31 54 2C
+d3 10:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 73 11 F7 0A DA 51 3F
+d3 11:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 74 12 15 0B 7F 4F 5D
+d3 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 75 12 33 0C 0B 4D 6A
+d3 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 76 12 51 0C 8A 4B 69
+d3 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 77 12 6F 0C F4 49 C6
+d3 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 78 12 8D 0D 4D 48 89
+d3 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 79 12 AB 0D 92 47 AB
+d3 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7A 12 C9 0D BC 4A 3F
+d3 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7B 12 E7 0D D5 4D C0
+d3 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7C 13 05 0D D5 4C 55
+d3 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7D 13 23 0D C0 4B 6D
+d3 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7E 13 41 0D 92 4B 59
+d3 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7F 13 5F 0D 55 4B 49
+d3 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 80 13 7D 0D 00 4B 3D
+d3 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 81 13 9B 0C 9C 4D 30
+d3 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 82 13 B9 0B DB 4D 2C
+d3 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 83 13 D7 0A A3 4A 1B
+d3 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 84 13 F5 0A 1E 48 12
+d3 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 85 14 13 09 D0 47 11
+  (sensor stuck)
+d3 20:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 86 14 31 09 9C 49 87
+d3 20:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 87 14 4F 09 9C 49 7D
+d3 21:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 88 14 6D 09 9C 49 80
+d3 21:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 89 14 8B 09 9C 49 7D
+d3 22:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8A 14 A9 09 9C 49 A5
+d3 22:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8B 14 C7 09 9C 49 99
+d3 23:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8C 14 E5 08 FC 4F FF
+d3 23:19 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 8D 14 EF 08 A9 53 1E [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 04 16 57 00 00 01 21 01 0D 02 43
+
+=== lost fragment: fragment 30 never sent (day 200)
+d0 06:00 BOOT 1: model v1, NORMAL, threshold 0.0579, range 16.0 to 26.0 C
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 00 00 00 00 00 01 00 01 00 02 43 [ACK]
+d0 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 00 00 2C 07 D2 72 45 [ACK]
+d0 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 01 00 31 07 DF 74 17 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 20 00 02 12 58 2B 3A CA 2C
+d0 08:00 UPDATE: model v2, 4696 B in 47 fragments
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 00 47 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 01 70 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 02 E3 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 03 08 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 04 73 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 05 69 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 06 10 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 07 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 08 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 09 E3 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0A 03 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0B E4 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0C 9A ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0D C0 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0E FE ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0F 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 08:24 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 02 00 90 09 3B 64 22 [ACK]
+  RX LoRa downlink: 21 10 13 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 11 FC ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 12 A7 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 13 0B ... (102 B)
+d0 08:29 ALARM CLEARED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 03 00 95 09 4F 64 12 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 14 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 15 F6 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 16 02 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 17 62 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 18 65 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 19 14 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 08:39 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 04 00 9F 09 79 62 21 [ACK]
+  RX LoRa downlink: 21 1A 0B ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1B 06 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1C 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1D 6E ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1F 64 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 20 61 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 21 01 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 22 64 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 23 9E ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 24 02 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 25 2F ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 26 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 27 01 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 28 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 29 20 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2A 30 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2B 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 09:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 05 00 B8 09 F3 5F 1F [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2C 30 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2D 20 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2E 01 ... (98 B)
+d0 09:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 06 00 C2 0A 1D 5D 62 [ACK]
+d0 09:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 07 00 E0 0A 14 54 55
+d0 09:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 08 00 E5 0A 14 53 17 [ACK]
+d0 10:04 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 17 09 00 F4 0A 2D 50 50 [ACK]
+d0 10:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0A 01 12 0A 68 4B 52
+d0 11:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0B 01 30 0A A9 48 48
+d0 11:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0C 01 4E 0A E2 46 74
+d0 12:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0D 01 6C 0B 15 44 88
+d0 12:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0E 01 8A 0B 3D 43 94
+d0 13:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0F 01 A8 0B 64 41 72
+d0 13:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 10 01 C6 0B 77 40 5D
+d0 14:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 11 01 E4 0B 87 41 3A
+d0 14:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 12 02 02 0B 88 44 62
+d0 15:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 13 02 20 0B 83 40 56
+d0 15:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 14 02 3E 0B 72 3F 39
+d0 16:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 15 02 5C 0B 55 3E 3F
+d0 16:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 16 02 7A 0B 2C 3E 46
+d0 17:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 17 02 98 0B 00 3E 49
+d0 17:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 18 02 B6 0A C6 3F 23
+d0 18:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 19 02 D4 0A 89 40 21
+d0 18:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1A 02 F2 0A 4F 41 23
+d0 19:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1B 03 10 0A 1F 42 24
+d0 19:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1C 03 2E 09 EF 44 0E
+d0 20:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1D 03 4C 09 B9 46 0D
+d0 20:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1E 03 6A 09 85 48 12
+d0 21:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1F 03 88 09 57 4A 30
+d0 21:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 20 03 A6 09 48 4B 29
+d0 22:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 21 03 C4 09 2A 4C 27
+d0 22:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 22 03 E2 09 09 4E 25
+d0 23:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 23 04 00 08 E5 50 21
+d0 23:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 24 04 1E 08 BC 52 2D
+d1 00:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 25 04 3C 08 91 54 21
+d1 00:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 26 04 5A 08 6B 56 28
+d1 00:44 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 27 04 64 08 5E 56 1F [ACK]
+d1 00:54 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 28 04 6E 08 51 57 27 [ACK]
+d1 00:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 29 04 73 08 4A 58 1B [ACK]
+d1 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2A 05 CC 07 DF 71 53 [ACK]
+d1 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2B 05 D1 07 EF 73 0F [ACK]
+d1 07:34 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2C 05 FE 08 80 6A 22 [ACK]
+d1 07:39 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2D 06 03 08 92 6A 20 [ACK]
+d1 07:59 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2E 06 17 08 E4 66 28 [ACK]
+d1 08:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2F 06 1C 08 FC 65 1A [ACK]
+d1 08:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 30 06 26 09 27 64 36 [ACK]
+d1 08:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 31 06 44 09 B8 5F 28
+d1 09:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 32 06 62 0A 38 56 CD
+d1 09:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 33 06 80 0A 83 4C A7
+d1 10:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 34 06 9E 0A DF 46 C8
+d1 10:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 35 06 BC 0B 38 42 E7
+d1 11:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 36 06 DA 0B 8B 3F F4
+d1 11:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 37 06 F8 0B D7 3C DB
+d1 12:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 38 07 16 0C 1B 3A FF
+d1 12:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 39 07 34 0C 57 38 FF
+d1 13:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3A 07 52 0C 85 36 FF
+d1 13:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3B 07 70 0C A2 35 E5
+d1 14:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3C 07 8E 0C B7 3C 64
+d1 14:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3D 07 AC 0C C0 37 FF
+d1 15:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3E 07 CA 0C B9 34 FF
+d1 15:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3F 07 E8 0C A5 33 FF
+d1 16:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 40 08 06 0C 82 33 DB
+d1 16:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 41 08 24 0C 53 34 0F
+d1 17:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 42 08 42 0C 1B 34 96
+d1 17:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 43 08 60 0B DB 35 88
+d1 18:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 44 08 7E 0B 88 37 5A
+d1 18:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 45 08 9C 0B 49 38 92
+d1 19:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 46 08 BA 0B 07 3A 40
+d1 19:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 47 08 D8 0A C2 3C 50
+d1 20:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 48 08 F6 0A 77 3F 36
+d1 20:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 49 09 14 0A 29 42 32
+d1 21:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4A 09 32 09 D8 45 29
+d1 21:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4B 09 50 09 89 48 2B
+d1 22:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4C 09 6E 09 56 4B 34
+d1 22:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4D 09 8C 09 39 4C 3F
+d1 23:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4E 09 AA 09 11 4E 44
+d1 23:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4F 09 C8 08 E6 4F 2C
+d2 00:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 50 09 E6 08 99 54 25
+d2 00:39 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 51 09 FF 08 34 59 1E [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 01 0B 67 10 00 01 00 01 0A 02 43
+d2 09:39 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 53 0C 1B 0A 14 66 4A [ACK]
+d2 10:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 54 0C 39 0A 01 5B 45
+d2 10:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 55 0C 57 0A 3A 52 4B
+d2 11:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 56 0C 75 0A 8F 4D 08
+d2 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 57 0C 93 0A DD 4A 3C
+d2 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 58 0C B1 0B 2A 46 62
+d2 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 59 0C CF 0B 65 44 4C
+d2 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5A 0C ED 0B 8F 42 74
+d2 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5B 0D 0B 0B B6 40 8E
+d2 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5C 0D 29 0B C8 44 51
+d2 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5D 0D 47 0B CF 43 88
+d2 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5E 0D 65 0B C2 40 5A
+d2 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5F 0D 83 0B AB 3E 5D
+d2 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 60 0D A1 0B 80 3E 07
+d2 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 61 0D BF 0B 4F 3E 31
+d2 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 62 0D DD 0B 07 3F 2D
+d2 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 63 0D FB 0A BB 40 2D
+d2 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 64 0E 19 0A 65 41 0F
+d2 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 65 0E 37 0A 17 43 18
+d2 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 66 0E 55 09 D1 45 0F
+d2 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 67 0E 73 09 89 48 0B
+d2 20:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 68 0E 91 09 59 4A 0C
+d2 20:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 69 0E AF 09 3D 4B 0E
+d2 21:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 6A 0E CD 09 0E 4E 10
+d2 21:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 6B 0E EB 08 E0 50 10
+d2 21:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 6C 0E FF 08 BE 52 14 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 02 10 67 10 00 01 00 01 0B 02 43
+d3 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 6E 11 0C 07 94 77 3A [ACK]
+d3 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 6F 11 11 07 9E 79 12 [ACK]
+d3 09:09 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 70 11 9D 09 B8 62 2F [ACK]
+d3 09:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 71 11 BB 0A 1E 5C 46
+  (vent stuck closed)
+d3 10:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 72 11 D9 0A 31 54 2C
+d3 10:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 73 11 F7 0A DA 51 3F
+d3 11:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 74 12 15 0B 7F 4F 5D
+d3 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 75 12 33 0C 0B 4D 6A
+d3 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 76 12 51 0C 8A 4B 69
+d3 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 77 12 6F 0C F4 49 C6
+d3 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 78 12 8D 0D 4D 48 89
+d3 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 79 12 AB 0D 92 47 AB
+d3 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7A 12 C9 0D BC 4A 3F
+d3 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7B 12 E7 0D D5 4D C0
+d3 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7C 13 05 0D D5 4C 55
+d3 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7D 13 23 0D C0 4B 6D
+d3 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7E 13 41 0D 92 4B 59
+d3 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7F 13 5F 0D 55 4B 49
+d3 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 80 13 7D 0D 00 4B 3D
+d3 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 81 13 9B 0C 9C 4D 30
+d3 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 82 13 B9 0B DB 4D 2C
+d3 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 83 13 D7 0A A3 4A 1B
+d3 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 84 13 F5 0A 1E 48 12
+d3 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 85 14 13 09 D0 47 11
+  (sensor stuck)
+d3 20:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 86 14 31 09 9C 49 87
+d3 20:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 87 14 4F 09 9C 49 7D
+d3 21:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 88 14 6D 09 9C 49 80
+d3 21:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 89 14 8B 09 9C 49 7D
+d3 22:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8A 14 A9 09 9C 49 A5
+d3 22:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8B 14 C7 09 9C 49 99
+d3 23:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8C 14 E5 08 FC 4F FF
+d3 23:19 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 8D 14 EF 08 A9 53 1E [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 03 16 57 10 00 01 00 01 0D 02 43
+
+=== wrong scaler: version 3, means shifted 5 C (day 200)
+d0 06:00 BOOT 1: model v1, NORMAL, threshold 0.0579, range 16.0 to 26.0 C
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 00 00 00 00 00 01 00 01 00 02 43 [ACK]
+d0 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 00 00 2C 07 D2 72 45 [ACK]
+d0 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 01 00 31 07 DF 74 17 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 20 00 03 12 58 2B 3A CA 2C
+d0 08:00 UPDATE: model v3, 4696 B in 47 fragments
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 00 47 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 01 70 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 02 E3 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 03 08 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 04 73 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 05 69 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 06 10 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 07 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 08 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 09 E3 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0A 03 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0B E4 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0C 9A ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0D C0 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0E FE ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0F 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 08:24 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 02 00 90 09 3B 64 22 [ACK]
+  RX LoRa downlink: 21 10 13 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 11 FC ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 12 A7 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 13 0B ... (102 B)
+d0 08:29 ALARM CLEARED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 03 00 95 09 4F 64 12 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 14 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 15 F6 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 16 02 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 17 62 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 18 65 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 19 14 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 08:39 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 04 00 9F 09 79 62 21 [ACK]
+  RX LoRa downlink: 21 1A 0B ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1B 06 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1C 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1D 6E ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1E 61 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1F 64 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 20 61 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 21 01 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 22 64 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 23 9E ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 24 02 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 25 2F ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 26 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 27 01 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 28 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 29 20 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2A 30 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 09:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 05 00 B8 09 F3 5F 1F [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2B 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2C 30 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2D 20 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2E 01 ... (98 B)
+d0 09:10 UPDATE REFUSED: parity check failed, model v1 kept
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 01 00 BE 00 00 01 71 01 03 02 43 [ACK]
+d0 09:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 06 00 C2 0A 1D 5D 62 [ACK]
+d0 09:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 07 00 E0 0A 14 54 55
+d0 09:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 08 00 E5 0A 14 53 17 [ACK]
+d0 10:04 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 17 09 00 F4 0A 2D 50 50 [ACK]
+d0 10:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0A 01 12 0A 68 4B 52
+d0 11:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0B 01 30 0A A9 48 48
+d0 11:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0C 01 4E 0A E2 46 74
+d0 12:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0D 01 6C 0B 15 44 88
+d0 12:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0E 01 8A 0B 3D 43 94
+d0 13:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0F 01 A8 0B 64 41 72
+d0 13:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 10 01 C6 0B 77 40 5D
+d0 14:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 11 01 E4 0B 87 41 3A
+d0 14:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 12 02 02 0B 88 44 62
+d0 15:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 13 02 20 0B 83 40 56
+d0 15:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 14 02 3E 0B 72 3F 39
+d0 16:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 15 02 5C 0B 55 3E 3F
+d0 16:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 16 02 7A 0B 2C 3E 46
+d0 17:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 17 02 98 0B 00 3E 49
+d0 17:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 18 02 B6 0A C6 3F 23
+d0 18:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 19 02 D4 0A 89 40 21
+d0 18:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1A 02 F2 0A 4F 41 23
+d0 19:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1B 03 10 0A 1F 42 24
+d0 19:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1C 03 2E 09 EF 44 0E
+d0 20:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1D 03 4C 09 B9 46 0D
+d0 20:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1E 03 6A 09 85 48 12
+d0 21:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1F 03 88 09 57 4A 30
+d0 21:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 20 03 A6 09 48 4B 29
+d0 22:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 21 03 C4 09 2A 4C 27
+d0 22:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 22 03 E2 09 09 4E 25
+d0 23:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 23 04 00 08 E5 50 21
+d0 23:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 24 04 1E 08 BC 52 2D
+d1 00:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 25 04 3C 08 91 54 21
+d1 00:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 26 04 5A 08 6B 56 28
+d1 00:44 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 27 04 64 08 5E 56 1F [ACK]
+d1 00:54 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 28 04 6E 08 51 57 27 [ACK]
+d1 00:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 29 04 73 08 4A 58 1B [ACK]
+d1 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2A 05 CC 07 DF 71 53 [ACK]
+d1 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2B 05 D1 07 EF 73 0F [ACK]
+d1 07:34 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2C 05 FE 08 80 6A 22 [ACK]
+d1 07:39 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2D 06 03 08 92 6A 20 [ACK]
+d1 07:59 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2E 06 17 08 E4 66 28 [ACK]
+d1 08:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2F 06 1C 08 FC 65 1A [ACK]
+d1 08:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 30 06 26 09 27 64 36 [ACK]
+d1 08:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 31 06 44 09 B8 5F 28
+d1 09:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 32 06 62 0A 38 56 CD
+d1 09:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 33 06 80 0A 83 4C A7
+d1 10:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 34 06 9E 0A DF 46 C8
+d1 10:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 35 06 BC 0B 38 42 E7
+d1 11:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 36 06 DA 0B 8B 3F F4
+d1 11:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 37 06 F8 0B D7 3C DB
+d1 12:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 38 07 16 0C 1B 3A FF
+d1 12:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 39 07 34 0C 57 38 FF
+d1 13:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3A 07 52 0C 85 36 FF
+d1 13:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3B 07 70 0C A2 35 E5
+d1 14:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3C 07 8E 0C B7 3C 64
+d1 14:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3D 07 AC 0C C0 37 FF
+d1 15:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3E 07 CA 0C B9 34 FF
+d1 15:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3F 07 E8 0C A5 33 FF
+d1 16:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 40 08 06 0C 82 33 DB
+d1 16:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 41 08 24 0C 53 34 0F
+d1 17:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 42 08 42 0C 1B 34 96
+d1 17:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 43 08 60 0B DB 35 88
+d1 18:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 44 08 7E 0B 88 37 5A
+d1 18:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 45 08 9C 0B 49 38 92
+d1 19:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 46 08 BA 0B 07 3A 40
+d1 19:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 47 08 D8 0A C2 3C 50
+d1 20:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 48 08 F6 0A 77 3F 36
+d1 20:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 49 09 14 0A 29 42 32
+d1 21:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4A 09 32 09 D8 45 29
+d1 21:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4B 09 50 09 89 48 2B
+d1 22:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4C 09 6E 09 56 4B 34
+d1 22:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4D 09 8C 09 39 4C 3F
+d1 23:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4E 09 AA 09 11 4E 44
+d1 23:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4F 09 C8 08 E6 4F 2C
+d2 00:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 50 09 E6 08 99 54 25
+d2 00:39 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 51 09 FF 08 34 59 1E [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 02 0B 67 00 00 01 71 01 0A 02 43
+d2 09:39 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 53 0C 1B 0A 14 66 4A [ACK]
+d2 10:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 54 0C 39 0A 01 5B 45
+d2 10:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 55 0C 57 0A 3A 52 4B
+d2 11:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 56 0C 75 0A 8F 4D 08
+d2 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 57 0C 93 0A DD 4A 3C
+d2 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 58 0C B1 0B 2A 46 62
+d2 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 59 0C CF 0B 65 44 4C
+d2 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5A 0C ED 0B 8F 42 74
+d2 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5B 0D 0B 0B B6 40 8E
+d2 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5C 0D 29 0B C8 44 51
+d2 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5D 0D 47 0B CF 43 88
+d2 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5E 0D 65 0B C2 40 5A
+d2 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5F 0D 83 0B AB 3E 5D
+d2 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 60 0D A1 0B 80 3E 07
+d2 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 61 0D BF 0B 4F 3E 31
+d2 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 62 0D DD 0B 07 3F 2D
+d2 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 63 0D FB 0A BB 40 2D
+d2 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 64 0E 19 0A 65 41 0F
+d2 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 65 0E 37 0A 17 43 18
+d2 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 66 0E 55 09 D1 45 0F
+d2 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 67 0E 73 09 89 48 0B
+d2 20:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 68 0E 91 09 59 4A 0C
+d2 20:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 69 0E AF 09 3D 4B 0E
+d2 21:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 6A 0E CD 09 0E 4E 10
+d2 21:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 6B 0E EB 08 E0 50 10
+d2 21:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 6C 0E FF 08 BE 52 14 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 03 10 67 00 00 01 71 01 0B 02 43
+d3 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 6E 11 0C 07 94 77 3A [ACK]
+d3 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 6F 11 11 07 9E 79 12 [ACK]
+d3 09:09 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 70 11 9D 09 B8 62 2F [ACK]
+d3 09:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 71 11 BB 0A 1E 5C 46
+  (vent stuck closed)
+d3 10:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 72 11 D9 0A 31 54 2C
+d3 10:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 73 11 F7 0A DA 51 3F
+d3 11:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 74 12 15 0B 7F 4F 5D
+d3 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 75 12 33 0C 0B 4D 6A
+d3 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 76 12 51 0C 8A 4B 69
+d3 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 77 12 6F 0C F4 49 C6
+d3 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 78 12 8D 0D 4D 48 89
+d3 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 79 12 AB 0D 92 47 AB
+d3 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7A 12 C9 0D BC 4A 3F
+d3 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7B 12 E7 0D D5 4D C0
+d3 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7C 13 05 0D D5 4C 55
+d3 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7D 13 23 0D C0 4B 6D
+d3 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7E 13 41 0D 92 4B 59
+d3 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7F 13 5F 0D 55 4B 49
+d3 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 80 13 7D 0D 00 4B 3D
+d3 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 81 13 9B 0C 9C 4D 30
+d3 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 82 13 B9 0B DB 4D 2C
+d3 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 83 13 D7 0A A3 4A 1B
+d3 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 84 13 F5 0A 1E 48 12
+d3 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 85 14 13 09 D0 47 11
+  (sensor stuck)
+d3 20:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 86 14 31 09 9C 49 87
+d3 20:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 87 14 4F 09 9C 49 7D
+d3 21:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 88 14 6D 09 9C 49 80
+d3 21:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 89 14 8B 09 9C 49 7D
+d3 22:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8A 14 A9 09 9C 49 A5
+d3 22:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8B 14 C7 09 9C 49 99
+d3 23:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8C 14 E5 08 FC 4F FF
+d3 23:19 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 8D 14 EF 08 A9 53 1E [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 04 16 57 00 00 01 71 01 0D 02 43
+
+=== outside the envelope: version 4, limit 40 C (day 200)
+d0 06:00 BOOT 1: model v1, NORMAL, threshold 0.0579, range 16.0 to 26.0 C
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 00 00 00 00 00 01 00 01 00 02 43 [ACK]
+d0 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 00 00 2C 07 D2 72 45 [ACK]
+d0 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 01 00 31 07 DF 74 17 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 20 00 04 12 58 2B 3A CA 2C
+d0 08:00 UPDATE: model v4, 4696 B in 47 fragments
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 00 47 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 01 70 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 02 E3 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 03 08 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 04 73 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 05 69 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 06 10 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 07 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 08 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 09 E3 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0A 03 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0B E4 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0C 9A ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0D C0 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0E FE ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0F 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 08:24 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 02 00 90 09 3B 64 22 [ACK]
+  RX LoRa downlink: 21 10 13 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 11 FC ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 12 A7 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 13 0B ... (102 B)
+d0 08:29 ALARM CLEARED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 03 00 95 09 4F 64 12 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 14 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 15 F6 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 16 02 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 17 62 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 18 65 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 19 14 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 08:39 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 04 00 9F 09 79 62 21 [ACK]
+  RX LoRa downlink: 21 1A 0B ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1B 06 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1C 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1D 6E ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1E 61 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1F 64 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 20 61 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 21 01 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 22 64 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 23 9E ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 24 02 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 25 2F ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 26 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 27 01 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 28 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 29 20 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2A 30 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 09:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 05 00 B8 09 F3 5F 1F [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2B 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2C 30 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2D 20 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2E 01 ... (98 B)
+d0 09:10 UPDATE REFUSED: safety envelope check failed, model v1 kept
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 01 00 BE 00 00 01 51 01 03 02 43 [ACK]
+d0 09:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 06 00 C2 0A 1D 5D 62 [ACK]
+d0 09:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 07 00 E0 0A 14 54 55
+d0 09:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 08 00 E5 0A 14 53 17 [ACK]
+d0 10:04 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 17 09 00 F4 0A 2D 50 50 [ACK]
+d0 10:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0A 01 12 0A 68 4B 52
+d0 11:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0B 01 30 0A A9 48 48
+d0 11:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0C 01 4E 0A E2 46 74
+d0 12:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0D 01 6C 0B 15 44 88
+d0 12:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0E 01 8A 0B 3D 43 94
+d0 13:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0F 01 A8 0B 64 41 72
+d0 13:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 10 01 C6 0B 77 40 5D
+d0 14:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 11 01 E4 0B 87 41 3A
+d0 14:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 12 02 02 0B 88 44 62
+d0 15:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 13 02 20 0B 83 40 56
+d0 15:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 14 02 3E 0B 72 3F 39
+d0 16:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 15 02 5C 0B 55 3E 3F
+d0 16:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 16 02 7A 0B 2C 3E 46
+d0 17:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 17 02 98 0B 00 3E 49
+d0 17:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 18 02 B6 0A C6 3F 23
+d0 18:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 19 02 D4 0A 89 40 21
+d0 18:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1A 02 F2 0A 4F 41 23
+d0 19:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1B 03 10 0A 1F 42 24
+d0 19:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1C 03 2E 09 EF 44 0E
+d0 20:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1D 03 4C 09 B9 46 0D
+d0 20:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1E 03 6A 09 85 48 12
+d0 21:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1F 03 88 09 57 4A 30
+d0 21:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 20 03 A6 09 48 4B 29
+d0 22:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 21 03 C4 09 2A 4C 27
+d0 22:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 22 03 E2 09 09 4E 25
+d0 23:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 23 04 00 08 E5 50 21
+d0 23:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 24 04 1E 08 BC 52 2D
+d1 00:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 25 04 3C 08 91 54 21
+d1 00:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 26 04 5A 08 6B 56 28
+d1 00:44 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 27 04 64 08 5E 56 1F [ACK]
+d1 00:54 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 28 04 6E 08 51 57 27 [ACK]
+d1 00:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 29 04 73 08 4A 58 1B [ACK]
+d1 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2A 05 CC 07 DF 71 53 [ACK]
+d1 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2B 05 D1 07 EF 73 0F [ACK]
+d1 07:34 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2C 05 FE 08 80 6A 22 [ACK]
+d1 07:39 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2D 06 03 08 92 6A 20 [ACK]
+d1 07:59 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2E 06 17 08 E4 66 28 [ACK]
+d1 08:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2F 06 1C 08 FC 65 1A [ACK]
+d1 08:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 30 06 26 09 27 64 36 [ACK]
+d1 08:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 31 06 44 09 B8 5F 28
+d1 09:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 32 06 62 0A 38 56 CD
+d1 09:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 33 06 80 0A 83 4C A7
+d1 10:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 34 06 9E 0A DF 46 C8
+d1 10:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 35 06 BC 0B 38 42 E7
+d1 11:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 36 06 DA 0B 8B 3F F4
+d1 11:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 37 06 F8 0B D7 3C DB
+d1 12:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 38 07 16 0C 1B 3A FF
+d1 12:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 39 07 34 0C 57 38 FF
+d1 13:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3A 07 52 0C 85 36 FF
+d1 13:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3B 07 70 0C A2 35 E5
+d1 14:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3C 07 8E 0C B7 3C 64
+d1 14:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3D 07 AC 0C C0 37 FF
+d1 15:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3E 07 CA 0C B9 34 FF
+d1 15:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3F 07 E8 0C A5 33 FF
+d1 16:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 40 08 06 0C 82 33 DB
+d1 16:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 41 08 24 0C 53 34 0F
+d1 17:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 42 08 42 0C 1B 34 96
+d1 17:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 43 08 60 0B DB 35 88
+d1 18:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 44 08 7E 0B 88 37 5A
+d1 18:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 45 08 9C 0B 49 38 92
+d1 19:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 46 08 BA 0B 07 3A 40
+d1 19:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 47 08 D8 0A C2 3C 50
+d1 20:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 48 08 F6 0A 77 3F 36
+d1 20:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 49 09 14 0A 29 42 32
+d1 21:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4A 09 32 09 D8 45 29
+d1 21:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4B 09 50 09 89 48 2B
+d1 22:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4C 09 6E 09 56 4B 34
+d1 22:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4D 09 8C 09 39 4C 3F
+d1 23:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4E 09 AA 09 11 4E 44
+d1 23:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4F 09 C8 08 E6 4F 2C
+d2 00:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 50 09 E6 08 99 54 25
+d2 00:39 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 51 09 FF 08 34 59 1E [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 02 0B 67 00 00 01 51 01 0A 02 43
+d2 09:39 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 53 0C 1B 0A 14 66 4A [ACK]
+d2 10:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 54 0C 39 0A 01 5B 45
+d2 10:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 55 0C 57 0A 3A 52 4B
+d2 11:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 56 0C 75 0A 8F 4D 08
+d2 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 57 0C 93 0A DD 4A 3C
+d2 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 58 0C B1 0B 2A 46 62
+d2 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 59 0C CF 0B 65 44 4C
+d2 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5A 0C ED 0B 8F 42 74
+d2 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5B 0D 0B 0B B6 40 8E
+d2 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5C 0D 29 0B C8 44 51
+d2 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5D 0D 47 0B CF 43 88
+d2 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5E 0D 65 0B C2 40 5A
+d2 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5F 0D 83 0B AB 3E 5D
+d2 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 60 0D A1 0B 80 3E 07
+d2 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 61 0D BF 0B 4F 3E 31
+d2 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 62 0D DD 0B 07 3F 2D
+d2 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 63 0D FB 0A BB 40 2D
+d2 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 64 0E 19 0A 65 41 0F
+d2 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 65 0E 37 0A 17 43 18
+d2 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 66 0E 55 09 D1 45 0F
+d2 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 67 0E 73 09 89 48 0B
+d2 20:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 68 0E 91 09 59 4A 0C
+d2 20:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 69 0E AF 09 3D 4B 0E
+d2 21:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 6A 0E CD 09 0E 4E 10
+d2 21:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 6B 0E EB 08 E0 50 10
+d2 21:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 6C 0E FF 08 BE 52 14 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 03 10 67 00 00 01 51 01 0B 02 43
+d3 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 6E 11 0C 07 94 77 3A [ACK]
+d3 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 6F 11 11 07 9E 79 12 [ACK]
+d3 09:09 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 70 11 9D 09 B8 62 2F [ACK]
+d3 09:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 71 11 BB 0A 1E 5C 46
+  (vent stuck closed)
+d3 10:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 72 11 D9 0A 31 54 2C
+d3 10:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 73 11 F7 0A DA 51 3F
+d3 11:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 74 12 15 0B 7F 4F 5D
+d3 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 75 12 33 0C 0B 4D 6A
+d3 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 76 12 51 0C 8A 4B 69
+d3 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 77 12 6F 0C F4 49 C6
+d3 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 78 12 8D 0D 4D 48 89
+d3 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 79 12 AB 0D 92 47 AB
+d3 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7A 12 C9 0D BC 4A 3F
+d3 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7B 12 E7 0D D5 4D C0
+d3 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7C 13 05 0D D5 4C 55
+d3 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7D 13 23 0D C0 4B 6D
+d3 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7E 13 41 0D 92 4B 59
+d3 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7F 13 5F 0D 55 4B 49
+d3 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 80 13 7D 0D 00 4B 3D
+d3 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 81 13 9B 0C 9C 4D 30
+d3 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 82 13 B9 0B DB 4D 2C
+d3 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 83 13 D7 0A A3 4A 1B
+d3 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 84 13 F5 0A 1E 48 12
+d3 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 85 14 13 09 D0 47 11
+  (sensor stuck)
+d3 20:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 86 14 31 09 9C 49 87
+d3 20:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 87 14 4F 09 9C 49 7D
+d3 21:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 88 14 6D 09 9C 49 80
+d3 21:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 89 14 8B 09 9C 49 7D
+d3 22:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8A 14 A9 09 9C 49 A5
+d3 22:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8B 14 C7 09 9C 49 99
+d3 23:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8C 14 E5 08 FC 4F FF
+d3 23:19 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 8D 14 EF 08 A9 53 1E [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 04 16 57 00 00 01 51 01 0D 02 43
+
+=== unsupported model: version 5, float32 model (day 200)
+d0 06:00 BOOT 1: model v1, NORMAL, threshold 0.0579, range 16.0 to 26.0 C
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 00 00 00 00 00 01 00 01 00 02 43 [ACK]
+d0 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 00 00 2C 07 D2 72 45 [ACK]
+d0 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 01 00 31 07 DF 74 17 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 20 00 05 1E B8 3D D1 72 B7
+d0 08:00 UPDATE: model v5, 7864 B in 79 fragments
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 00 47 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 01 70 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 02 E3 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 03 08 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 04 73 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 05 69 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 06 08 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 07 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 08 DF ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 09 4D ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0A 0B ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0B 92 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0C C4 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0D F6 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0E 29 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0F DA ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 08:24 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 02 00 90 09 3B 64 22 [ACK]
+  RX LoRa downlink: 21 10 A1 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 11 EB ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 12 54 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 13 D9 ... (102 B)
+d0 08:29 ALARM CLEARED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 03 00 95 09 4F 64 12 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 14 CF ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 15 D1 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 16 DA ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 17 58 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 18 DE ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 19 66 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 08:39 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 04 00 9F 09 79 62 21 [ACK]
+  RX LoRa downlink: 21 1A E5 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1B 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1C 23 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1D 9F ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1E 0F ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1F C9 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 20 66 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 21 D0 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 22 B4 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 23 8C ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 24 94 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 25 0F ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 26 51 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 27 DA ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 28 29 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 29 0E ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2A 1A ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 09:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 05 00 B8 09 F3 5F 1F [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2B 3F ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2C C7 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2D 86 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2E C3 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2F 2D ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 30 A7 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 31 61 ... (102 B)
+d0 09:14 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 06 00 C2 0A 1D 5D 62 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 32 9B ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 33 93 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 34 F7 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 35 A9 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 36 E6 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 37 DF ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 38 95 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 39 60 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 3A D8 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 3B 2F ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 3C 9F ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 3D 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 3E 76 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 3F 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 40 B8 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 41 65 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 42 2F ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 43 14 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 44 75 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 45 65 ... (102 B)
+d0 09:44 STATUS
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 07 00 E0 0A 14 54 55
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 46 B6 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 47 1A ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 48 C0 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 09:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 08 00 E5 0A 14 53 17 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 49 2F ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 4A 20 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 4B 4C ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 4C 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 4D 64 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 4E 75 ... (66 B)
+d0 09:58 UPDATE REFUSED: model load check failed, model v1 kept
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 01 00 EE 00 00 01 61 01 04 02 43 [ACK]
+d0 10:04 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 17 09 00 F4 0A 2D 50 50 [ACK]
+d0 10:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0A 01 12 0A 68 4B 52
+d0 11:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0B 01 30 0A A9 48 48
+d0 11:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0C 01 4E 0A E2 46 74
+d0 12:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0D 01 6C 0B 15 44 88
+d0 12:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0E 01 8A 0B 3D 43 94
+d0 13:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0F 01 A8 0B 64 41 72
+d0 13:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 10 01 C6 0B 77 40 5D
+d0 14:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 11 01 E4 0B 87 41 3A
+d0 14:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 12 02 02 0B 88 44 62
+d0 15:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 13 02 20 0B 83 40 56
+d0 15:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 14 02 3E 0B 72 3F 39
+d0 16:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 15 02 5C 0B 55 3E 3F
+d0 16:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 16 02 7A 0B 2C 3E 46
+d0 17:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 17 02 98 0B 00 3E 49
+d0 17:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 18 02 B6 0A C6 3F 23
+d0 18:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 19 02 D4 0A 89 40 21
+d0 18:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1A 02 F2 0A 4F 41 23
+d0 19:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1B 03 10 0A 1F 42 24
+d0 19:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1C 03 2E 09 EF 44 0E
+d0 20:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1D 03 4C 09 B9 46 0D
+d0 20:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1E 03 6A 09 85 48 12
+d0 21:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1F 03 88 09 57 4A 30
+d0 21:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 20 03 A6 09 48 4B 29
+d0 22:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 21 03 C4 09 2A 4C 27
+d0 22:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 22 03 E2 09 09 4E 25
+d0 23:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 23 04 00 08 E5 50 21
+d0 23:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 24 04 1E 08 BC 52 2D
+d1 00:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 25 04 3C 08 91 54 21
+d1 00:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 26 04 5A 08 6B 56 28
+d1 00:44 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 27 04 64 08 5E 56 1F [ACK]
+d1 00:54 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 28 04 6E 08 51 57 27 [ACK]
+d1 00:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 29 04 73 08 4A 58 1B [ACK]
+d1 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2A 05 CC 07 DF 71 53 [ACK]
+d1 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2B 05 D1 07 EF 73 0F [ACK]
+d1 07:34 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2C 05 FE 08 80 6A 22 [ACK]
+d1 07:39 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2D 06 03 08 92 6A 20 [ACK]
+d1 07:59 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2E 06 17 08 E4 66 28 [ACK]
+d1 08:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2F 06 1C 08 FC 65 1A [ACK]
+d1 08:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 30 06 26 09 27 64 36 [ACK]
+d1 08:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 31 06 44 09 B8 5F 28
+d1 09:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 32 06 62 0A 38 56 CD
+d1 09:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 33 06 80 0A 83 4C A7
+d1 10:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 34 06 9E 0A DF 46 C8
+d1 10:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 35 06 BC 0B 38 42 E7
+d1 11:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 36 06 DA 0B 8B 3F F4
+d1 11:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 37 06 F8 0B D7 3C DB
+d1 12:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 38 07 16 0C 1B 3A FF
+d1 12:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 39 07 34 0C 57 38 FF
+d1 13:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3A 07 52 0C 85 36 FF
+d1 13:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3B 07 70 0C A2 35 E5
+d1 14:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3C 07 8E 0C B7 3C 64
+d1 14:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3D 07 AC 0C C0 37 FF
+d1 15:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3E 07 CA 0C B9 34 FF
+d1 15:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3F 07 E8 0C A5 33 FF
+d1 16:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 40 08 06 0C 82 33 DB
+d1 16:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 41 08 24 0C 53 34 0F
+d1 17:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 42 08 42 0C 1B 34 96
+d1 17:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 43 08 60 0B DB 35 88
+d1 18:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 44 08 7E 0B 88 37 5A
+d1 18:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 45 08 9C 0B 49 38 92
+d1 19:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 46 08 BA 0B 07 3A 40
+d1 19:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 47 08 D8 0A C2 3C 50
+d1 20:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 48 08 F6 0A 77 3F 36
+d1 20:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 49 09 14 0A 29 42 32
+d1 21:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4A 09 32 09 D8 45 29
+d1 21:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4B 09 50 09 89 48 2B
+d1 22:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4C 09 6E 09 56 4B 34
+d1 22:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4D 09 8C 09 39 4C 3F
+d1 23:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4E 09 AA 09 11 4E 44
+d1 23:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 4F 09 C8 08 E6 4F 2C
+d2 00:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 50 09 E6 08 99 54 25
+d2 00:39 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 51 09 FF 08 34 59 1E [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 02 0B 67 00 00 01 61 01 0A 02 43
+d2 09:39 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 53 0C 1B 0A 14 66 4A [ACK]
+d2 10:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 54 0C 39 0A 01 5B 45
+d2 10:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 55 0C 57 0A 3A 52 4B
+d2 11:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 56 0C 75 0A 8F 4D 08
+d2 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 57 0C 93 0A DD 4A 3C
+d2 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 58 0C B1 0B 2A 46 62
+d2 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 59 0C CF 0B 65 44 4C
+d2 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5A 0C ED 0B 8F 42 74
+d2 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5B 0D 0B 0B B6 40 8E
+d2 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5C 0D 29 0B C8 44 51
+d2 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5D 0D 47 0B CF 43 88
+d2 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5E 0D 65 0B C2 40 5A
+d2 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5F 0D 83 0B AB 3E 5D
+d2 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 60 0D A1 0B 80 3E 07
+d2 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 61 0D BF 0B 4F 3E 31
+d2 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 62 0D DD 0B 07 3F 2D
+d2 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 63 0D FB 0A BB 40 2D
+d2 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 64 0E 19 0A 65 41 0F
+d2 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 65 0E 37 0A 17 43 18
+d2 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 66 0E 55 09 D1 45 0F
+d2 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 67 0E 73 09 89 48 0B
+d2 20:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 68 0E 91 09 59 4A 0C
+d2 20:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 69 0E AF 09 3D 4B 0E
+d2 21:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 6A 0E CD 09 0E 4E 10
+d2 21:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 6B 0E EB 08 E0 50 10
+d2 21:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 6C 0E FF 08 BE 52 14 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 03 10 67 00 00 01 61 01 0B 02 43
+d3 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 6E 11 0C 07 94 77 3A [ACK]
+d3 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 6F 11 11 07 9E 79 12 [ACK]
+d3 09:09 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 70 11 9D 09 B8 62 2F [ACK]
+d3 09:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 71 11 BB 0A 1E 5C 46
+  (vent stuck closed)
+d3 10:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 72 11 D9 0A 31 54 2C
+d3 10:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 73 11 F7 0A DA 51 3F
+d3 11:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 74 12 15 0B 7F 4F 5D
+d3 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 75 12 33 0C 0B 4D 6A
+d3 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 76 12 51 0C 8A 4B 69
+d3 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 77 12 6F 0C F4 49 C6
+d3 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 78 12 8D 0D 4D 48 89
+d3 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 79 12 AB 0D 92 47 AB
+d3 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7A 12 C9 0D BC 4A 3F
+d3 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7B 12 E7 0D D5 4D C0
+d3 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7C 13 05 0D D5 4C 55
+d3 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7D 13 23 0D C0 4B 6D
+d3 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7E 13 41 0D 92 4B 59
+d3 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 7F 13 5F 0D 55 4B 49
+d3 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 80 13 7D 0D 00 4B 3D
+d3 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 81 13 9B 0C 9C 4D 30
+d3 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 82 13 B9 0B DB 4D 2C
+d3 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 83 13 D7 0A A3 4A 1B
+d3 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 84 13 F5 0A 1E 48 12
+d3 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 85 14 13 09 D0 47 11
+  (sensor stuck)
+d3 20:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 86 14 31 09 9C 49 87
+d3 20:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 87 14 4F 09 9C 49 7D
+d3 21:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 88 14 6D 09 9C 49 80
+d3 21:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 89 14 8B 09 9C 49 7D
+d3 22:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8A 14 A9 09 9C 49 A5
+d3 22:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8B 14 C7 09 9C 49 99
+d3 23:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 8C 14 E5 08 FC 4F FF
+d3 23:19 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 8D 14 EF 08 A9 53 1E [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 04 16 57 00 00 01 61 01 0D 02 43
+
+=== resets in shadow: two resets after the update (day 200)
+d0 06:00 BOOT 1: model v1, NORMAL, threshold 0.0579, range 16.0 to 26.0 C
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 00 00 00 00 00 01 00 01 00 02 43 [ACK]
+d0 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 00 00 2C 07 D2 72 45 [ACK]
+d0 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 01 00 31 07 DF 74 17 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 20 00 02 12 58 2B 3A CA 2C
+d0 08:00 UPDATE: model v2, 4696 B in 47 fragments
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 00 47 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 01 70 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 02 E3 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 03 08 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 04 73 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 05 69 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 06 10 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 07 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 08 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 09 E3 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0A 03 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0B E4 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0C 9A ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0D C0 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0E FE ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0F 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 08:24 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 02 00 90 09 3B 64 22 [ACK]
+  RX LoRa downlink: 21 10 13 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 11 FC ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 12 A7 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 13 0B ... (102 B)
+d0 08:29 ALARM CLEARED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 03 00 95 09 4F 64 12 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 14 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 15 F6 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 16 02 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 17 62 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 18 65 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 19 14 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 08:39 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 04 00 9F 09 79 62 21 [ACK]
+  RX LoRa downlink: 21 1A 0B ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1B 06 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1C 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1D 6E ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1E 61 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1F 64 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 20 61 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 21 01 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 22 64 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 23 9E ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 24 02 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 25 2F ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 26 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 27 01 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 28 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 29 20 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2A 30 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 09:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 05 00 B8 09 F3 5F 1F [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2B 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2C 30 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2D 20 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2E 01 ... (98 B)
+d0 09:10 UPDATE COMPLETE: model v2 passed its checks, in shadow for 24 h
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 01 00 BE 08 00 01 00 01 03 02 43 [ACK]
+d0 09:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 06 00 C2 0A 1D 5D 62 [ACK]
+d0 09:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 07 00 E0 0A 14 54 55
+d0 09:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 08 00 E5 0A 14 53 17 [ACK]
+d0 10:04 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 17 09 00 F4 0A 2D 50 50 [ACK]
+d0 10:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0A 01 12 0A 68 4B 52
+d0 11:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0B 01 30 0A A9 48 48
+d0 11:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0C 01 4E 0A E2 46 74
+d0 12:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0D 01 6C 0B 15 44 88
+d0 12:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0E 01 8A 0B 3D 43 94
+d0 13:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0F 01 A8 0B 64 41 72
+d0 13:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 10 01 C6 0B 77 40 5D
+  (reset)
+d0 06:00 BOOT: candidate model back in shadow
+d0 06:00 BOOT 2: model v1, NORMAL, threshold 0.0579, range 16.0 to 26.0 C
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 00 00 00 08 00 01 00 02 00 02 43 [ACK]
+d0 14:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 15 00 01 EE 0B 8A 48 08 [ACK]
+d0 14:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 01 02 0C 0B 84 42 65
+d0 15:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 02 02 2A 0B 7D 3F 6F
+d0 15:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 03 02 48 0B 6A 3E 30
+d0 16:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 04 02 66 0B 45 3E 23
+d0 16:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 05 02 84 0B 22 3E 34
+d0 17:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 06 02 A2 0A EA 3F 35
+d0 17:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 07 02 C0 0A B0 3F 44
+d0 18:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 08 02 DE 0A 73 40 1B
+d0 18:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 09 02 FC 0A 3D 41 0C
+d0 19:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 0A 03 1A 0A 0E 43 2B
+d0 19:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 0B 03 38 09 DD 45 1A
+  (reset)
+d0 06:00 BOOT: candidate dropped after repeated resets
+d0 06:00 BOOT 3: model v1, NORMAL, threshold 0.0579, range 16.0 to 26.0 C
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 00 00 00 00 00 01 01 03 00 02 43 [ACK]
+d0 20:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 15 00 03 56 09 A5 47 14 [ACK]
+d0 20:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 01 03 74 09 70 49 14
+d0 21:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 02 03 92 09 55 4B 1B
+d0 21:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 03 03 B0 09 3C 4C 20
+d0 22:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 04 03 CE 09 24 4D 2E
+d0 22:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 05 03 EC 08 FF 4F 27
+d0 23:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 06 04 0A 08 D6 50 32
+d0 23:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 07 04 28 08 AF 52 26
+d1 00:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 08 04 46 08 88 54 26
+d1 00:44 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 09 04 64 08 5E 56 1F [ACK]
+d1 00:54 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 0A 04 6E 08 51 57 27 [ACK]
+d1 00:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 0B 04 73 08 4A 58 1B [ACK]
+d1 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 0C 05 CC 07 DF 71 53 [ACK]
+d1 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 0D 05 D1 07 EF 73 0F [ACK]
+d1 07:34 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 0E 05 FE 08 80 6A 22 [ACK]
+d1 07:39 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 0F 06 03 08 92 6A 20 [ACK]
+d1 07:59 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 10 06 17 08 E4 66 28 [ACK]
+d1 08:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 11 06 1C 08 FC 65 1A [ACK]
+d1 08:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 12 06 26 09 27 64 36 [ACK]
+d1 08:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 13 06 44 09 B8 5F 28
+d1 09:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 14 06 62 0A 38 56 CD
+d1 09:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 15 06 80 0A 83 4C A7
+d1 10:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 16 06 9E 0A DF 46 C8
+d1 10:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 17 06 BC 0B 38 42 E7
+d1 11:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 18 06 DA 0B 8B 3F F4
+d1 11:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 19 06 F8 0B D7 3C DB
+d1 12:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 1A 07 16 0C 1B 3A FF
+d1 12:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 1B 07 34 0C 57 38 FF
+d1 13:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 1C 07 52 0C 85 36 FF
+d1 13:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 1D 07 70 0C A2 35 E5
+d1 14:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 1E 07 8E 0C B7 3C 64
+d1 14:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 1F 07 AC 0C C0 37 FF
+d1 15:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 20 07 CA 0C B9 34 FF
+d1 15:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 21 07 E8 0C A5 33 FF
+d1 16:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 22 08 06 0C 82 33 DB
+d1 16:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 23 08 24 0C 53 34 0F
+d1 17:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 24 08 42 0C 1B 34 96
+d1 17:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 25 08 60 0B DB 35 88
+d1 18:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 26 08 7E 0B 88 37 5A
+d1 18:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 27 08 9C 0B 49 38 92
+d1 19:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 28 08 BA 0B 07 3A 40
+d1 19:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 29 08 D8 0A C2 3C 50
+d1 20:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 2A 08 F6 0A 77 3F 36
+d1 20:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 2B 09 14 0A 29 42 32
+d1 21:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 2C 09 32 09 D8 45 29
+d1 21:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 2D 09 50 09 89 48 2B
+d1 22:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 2E 09 6E 09 56 4B 34
+d1 22:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 2F 09 8C 09 39 4C 3F
+d1 23:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 30 09 AA 09 11 4E 44
+d1 23:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 31 09 C8 08 E6 4F 2C
+d2 00:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 32 09 E6 08 99 54 25
+d2 00:39 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 33 09 FF 08 34 59 1E [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 01 0B 67 00 00 01 01 03 06 02 43
+d2 09:39 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 35 0C 1B 0A 14 66 4A [ACK]
+d2 10:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 36 0C 39 0A 01 5B 45
+d2 10:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 37 0C 57 0A 3A 52 4B
+d2 11:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 38 0C 75 0A 8F 4D 08
+d2 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 39 0C 93 0A DD 4A 3C
+d2 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3A 0C B1 0B 2A 46 62
+d2 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3B 0C CF 0B 65 44 4C
+d2 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3C 0C ED 0B 8F 42 74
+d2 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3D 0D 0B 0B B6 40 8E
+d2 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3E 0D 29 0B C8 44 51
+d2 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 3F 0D 47 0B CF 43 88
+d2 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 40 0D 65 0B C2 40 5A
+d2 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 41 0D 83 0B AB 3E 5D
+d2 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 42 0D A1 0B 80 3E 07
+d2 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 43 0D BF 0B 4F 3E 31
+d2 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 44 0D DD 0B 07 3F 2D
+d2 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 45 0D FB 0A BB 40 2D
+d2 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 46 0E 19 0A 65 41 0F
+d2 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 47 0E 37 0A 17 43 18
+d2 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 48 0E 55 09 D1 45 0F
+d2 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 49 0E 73 09 89 48 0B
+d2 20:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 4A 0E 91 09 59 4A 0C
+d2 20:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 4B 0E AF 09 3D 4B 0E
+d2 21:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 4C 0E CD 09 0E 4E 10
+d2 21:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 4D 0E EB 08 E0 50 10
+d2 21:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 4E 0E FF 08 BE 52 14 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 02 10 67 00 00 01 01 03 07 02 43
+d3 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 50 11 0C 07 94 77 3A [ACK]
+d3 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 51 11 11 07 9E 79 12 [ACK]
+d3 09:09 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 52 11 9D 09 B8 62 2F [ACK]
+d3 09:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 53 11 BB 0A 1E 5C 46
+  (vent stuck closed)
+d3 10:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 54 11 D9 0A 31 54 2C
+d3 10:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 55 11 F7 0A DA 51 3F
+d3 11:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 56 12 15 0B 7F 4F 5D
+d3 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 57 12 33 0C 0B 4D 6A
+d3 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 58 12 51 0C 8A 4B 69
+d3 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 59 12 6F 0C F4 49 C6
+d3 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5A 12 8D 0D 4D 48 89
+d3 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5B 12 AB 0D 92 47 AB
+d3 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5C 12 C9 0D BC 4A 3F
+d3 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5D 12 E7 0D D5 4D C0
+d3 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5E 13 05 0D D5 4C 55
+d3 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 5F 13 23 0D C0 4B 6D
+d3 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 60 13 41 0D 92 4B 59
+d3 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 61 13 5F 0D 55 4B 49
+d3 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 62 13 7D 0D 00 4B 3D
+d3 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 63 13 9B 0C 9C 4D 30
+d3 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 64 13 B9 0B DB 4D 2C
+d3 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 65 13 D7 0A A3 4A 1B
+d3 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 66 13 F5 0A 1E 48 12
+d3 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 67 14 13 09 D0 47 11
+  (sensor stuck)
+d3 20:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 68 14 31 09 9C 49 87
+d3 20:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 69 14 4F 09 9C 49 7D
+d3 21:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 6A 14 6D 09 9C 49 80
+d3 21:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 6B 14 8B 09 9C 49 7D
+d3 22:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 6C 14 A9 09 9C 49 A5
+d3 22:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 6D 14 C7 09 9C 49 99
+d3 23:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 6E 14 E5 08 FC 4F FF
+d3 23:19 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 6F 14 EF 08 A9 53 1E [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 03 16 57 00 00 01 01 03 09 02 43
+
+=== flash damage: model v2 bytes altered, then reset (day 200)
+d0 06:00 BOOT 1: model v1, NORMAL, threshold 0.0579, range 16.0 to 26.0 C
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 00 00 00 00 00 01 00 01 00 02 43 [ACK]
+d0 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 00 00 2C 07 D2 72 45 [ACK]
+d0 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 01 00 31 07 DF 74 17 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 20 00 02 12 58 2B 3A CA 2C
+d0 08:00 UPDATE: model v2, 4696 B in 47 fragments
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 00 47 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 01 70 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 02 E3 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 03 08 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 04 73 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 05 69 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 06 10 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 07 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 08 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 09 E3 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0A 03 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0B E4 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0C 9A ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0D C0 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0E FE ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 0F 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 08:24 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 02 00 90 09 3B 64 22 [ACK]
+  RX LoRa downlink: 21 10 13 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 11 FC ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 12 A7 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 13 0B ... (102 B)
+d0 08:29 ALARM CLEARED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 03 00 95 09 4F 64 12 [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 14 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 15 F6 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 16 02 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 17 62 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 18 65 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 19 14 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 08:39 ALARM RAISED
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 04 00 9F 09 79 62 21 [ACK]
+  RX LoRa downlink: 21 1A 0B ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1B 06 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1C 04 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1D 6E ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1E 61 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 1F 64 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 20 61 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 21 01 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 22 64 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 23 9E ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 24 02 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 25 2F ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 26 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 27 01 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 28 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 29 20 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2A 30 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+d0 09:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 05 00 B8 09 F3 5F 1F [ACK]
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2B 00 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2C 30 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2D 20 ... (102 B)
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  TX LoRa SF9 1 B unconfirmed, 164 ms on air: 70
+  RX LoRa downlink: 21 2E 01 ... (98 B)
+d0 09:10 UPDATE COMPLETE: model v2 passed its checks, in shadow for 24 h
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 01 00 BE 08 00 01 00 01 03 02 43 [ACK]
+d0 09:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 06 00 C2 0A 1D 5D 62 [ACK]
+d0 09:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 07 00 E0 0A 14 54 55
+d0 09:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 08 00 E5 0A 14 53 17 [ACK]
+d0 10:04 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 17 09 00 F4 0A 2D 50 50 [ACK]
+d0 10:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0A 01 12 0A 68 4B 52
+d0 11:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0B 01 30 0A A9 48 48
+d0 11:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0C 01 4E 0A E2 46 74
+d0 12:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0D 01 6C 0B 15 44 88
+d0 12:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0E 01 8A 0B 3D 43 94
+d0 13:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0F 01 A8 0B 64 41 72
+d0 13:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 10 01 C6 0B 77 40 5D
+d0 14:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 11 01 E4 0B 87 41 3A
+d0 14:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 12 02 02 0B 88 44 62
+d0 15:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 13 02 20 0B 83 40 56
+d0 15:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 14 02 3E 0B 72 3F 39
+d0 16:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 15 02 5C 0B 55 3E 3F
+d0 16:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 16 02 7A 0B 2C 3E 46
+d0 17:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 17 02 98 0B 00 3E 49
+d0 17:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 18 02 B6 0A C6 3F 23
+d0 18:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 19 02 D4 0A 89 40 21
+d0 18:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1A 02 F2 0A 4F 41 23
+d0 19:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1B 03 10 0A 1F 42 24
+d0 19:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1C 03 2E 09 EF 44 0E
+d0 20:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1D 03 4C 09 B9 46 0D
+d0 20:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1E 03 6A 09 85 48 12
+d0 21:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 1F 03 88 09 57 4A 30
+d0 21:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 20 03 A6 09 48 4B 29
+d0 22:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 21 03 C4 09 2A 4C 27
+d0 22:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 22 03 E2 09 09 4E 25
+d0 23:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 23 04 00 08 E5 50 21
+d0 23:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 24 04 1E 08 BC 52 2D
+d1 00:04 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 25 04 3C 08 91 54 21
+d1 00:34 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 26 04 5A 08 6B 56 28
+d1 00:44 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 27 04 64 08 5E 56 1F [ACK]
+d1 00:54 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 28 04 6E 08 51 57 27 [ACK]
+d1 00:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 29 04 73 08 4A 58 1B [ACK]
+d1 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2A 05 CC 07 DF 71 53 [ACK]
+d1 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2B 05 D1 07 EF 73 0F [ACK]
+d1 07:34 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2C 05 FE 08 80 6A 22 [ACK]
+d1 07:39 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2D 06 03 08 92 6A 20 [ACK]
+d1 07:59 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 2E 06 17 08 E4 66 28 [ACK]
+d1 08:04 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 2F 06 1C 08 FC 65 1A [ACK]
+d1 08:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 30 06 26 09 27 64 36 [ACK]
+d1 08:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 31 06 44 09 B8 5F 28
+d1 09:09 PROMOTED: model v2 in charge after 24 h in shadow (alarms 0, old model 7)
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 02 06 5D 00 00 02 00 01 0A 04 8B [ACK]
+d1 09:14 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 32 06 62 0A 38 56 03 [ACK]
+d1 11:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 15 33 06 F8 0B D7 3C 06 [ACK]
+d1 12:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 34 07 16 0C 1B 3A 04
+d1 12:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 35 07 34 0C 57 38 09
+d1 13:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 36 07 52 0C 85 36 03
+d1 13:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 37 07 70 0C A2 35 0B
+d1 14:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 38 07 8E 0C B7 3C 02
+d1 14:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 39 07 AC 0C C0 37 02
+d1 15:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 3A 07 CA 0C B9 34 01
+d1 15:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 3B 07 E8 0C A5 33 02
+d1 16:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 3C 08 06 0C 82 33 01
+d1 16:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 3D 08 24 0C 53 34 0F
+d1 17:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 3E 08 42 0C 1B 34 01
+d1 17:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 3F 08 60 0B DB 35 02
+d1 18:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 40 08 7E 0B 88 37 02
+d1 18:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 41 08 9C 0B 49 38 01
+d1 19:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 42 08 BA 0B 07 3A 01
+d1 19:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 43 08 D8 0A C2 3C 01
+d1 19:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 44 08 DD 0A B6 3C 01 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 03 0A 45 00 00 02 00 01 0B 04 8B
+  (flash damaged, reset)
+d0 06:00 BOOT: model v2 failed its model CRC check, factory model instead
+d0 06:00 BOOT 2: model v1, NORMAL, threshold 0.0579, range 16.0 to 26.0 C
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 00 00 00 04 00 01 40 02 00 02 43 [ACK]
+d2 09:39 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 00 0C 1B 0A 14 66 4A [ACK]
+d2 10:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 01 0C 39 0A 01 5B 45
+d2 10:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 02 0C 57 0A 3A 52 4B
+d2 11:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 03 0C 75 0A 8F 4D 08
+d2 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 04 0C 93 0A DD 4A 3C
+d2 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 05 0C B1 0B 2A 46 62
+d2 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 06 0C CF 0B 65 44 4C
+d2 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 07 0C ED 0B 8F 42 74
+d2 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 08 0D 0B 0B B6 40 8E
+d2 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 09 0D 29 0B C8 44 51
+d2 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0A 0D 47 0B CF 43 88
+d2 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0B 0D 65 0B C2 40 5A
+d2 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0C 0D 83 0B AB 3E 5D
+d2 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 0D 0D A1 0B 80 3E 07
+d2 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 0E 0D BF 0B 4F 3E 31
+d2 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 0F 0D DD 0B 07 3F 2D
+d2 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 10 0D FB 0A BB 40 2D
+d2 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 11 0E 19 0A 65 41 0F
+d2 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 12 0E 37 0A 17 43 18
+d2 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 13 0E 55 09 D1 45 0F
+d2 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 14 0E 73 09 89 48 0B
+d2 20:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 15 0E 91 09 59 4A 0C
+d2 20:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 16 0E AF 09 3D 4B 0E
+d2 21:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 17 0E CD 09 0E 4E 10
+d2 21:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 18 0E EB 08 E0 50 10
+d2 21:59 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 19 0E FF 08 BE 52 14 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 01 10 67 04 00 01 40 02 01 02 43
+d3 06:44 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 1B 11 0C 07 94 77 3A [ACK]
+d3 06:49 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 1C 11 11 07 9E 79 12 [ACK]
+d3 09:09 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 1D 11 9D 09 B8 62 2F [ACK]
+d3 09:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 1E 11 BB 0A 1E 5C 46
+  (vent stuck closed)
+d3 10:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 1F 11 D9 0A 31 54 2C
+d3 10:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 20 11 F7 0A DA 51 3F
+d3 11:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 21 12 15 0B 7F 4F 5D
+d3 11:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 22 12 33 0C 0B 4D 6A
+d3 12:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 23 12 51 0C 8A 4B 69
+d3 12:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 24 12 6F 0C F4 49 C6
+d3 13:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 25 12 8D 0D 4D 48 89
+d3 13:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 26 12 AB 0D 92 47 AB
+d3 14:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 27 12 C9 0D BC 4A 3F
+d3 14:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 28 12 E7 0D D5 4D C0
+d3 15:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 29 13 05 0D D5 4C 55
+d3 15:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 2A 13 23 0D C0 4B 6D
+d3 16:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 2B 13 41 0D 92 4B 59
+d3 16:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 2C 13 5F 0D 55 4B 49
+d3 17:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 2D 13 7D 0D 00 4B 3D
+d3 17:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 2E 13 9B 0C 9C 4D 30
+d3 18:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 2F 13 B9 0B DB 4D 2C
+d3 18:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 30 13 D7 0A A3 4A 1B
+d3 19:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 31 13 F5 0A 1E 48 12
+d3 19:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 35 32 14 13 09 D0 47 11
+  (sensor stuck)
+d3 20:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 33 14 31 09 9C 49 87
+d3 20:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 34 14 4F 09 9C 49 7D
+d3 21:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 35 14 6D 09 9C 49 80
+d3 21:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 36 14 8B 09 9C 49 7D
+d3 22:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 37 14 A9 09 9C 49 A5
+d3 22:39 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 38 14 C7 09 9C 49 99
+d3 23:09 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 37 39 14 E5 08 FC 4F FF
+d3 23:19 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 3A 14 EF 08 A9 53 1E [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 02 16 57 04 00 01 40 02 03 02 43
+
+=== arena too small: 512 B tensor arena (day 110)
+d0 06:00 BOOT: no model can run, range threshold only
+d0 06:00 BOOT 1: model v1, DEGRADED, threshold 0.0579, range 16.0 to 26.0 C
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 61 00 00 00 02 00 01 00 01 00 02 43 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 61 01 01 71 02 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 61 02 02 D9 02 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 61 03 04 41 02 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 61 04 05 A9 02 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 61 05 07 11 02 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 61 06 08 79 02 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 61 07 09 E1 02 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 61 08 0B 49 02 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 61 09 0C B1 02 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 61 0A 0E 19 02 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 61 0B 0F 81 02 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 61 0C 10 E9 02 00 01 00 01 00 02 43
+  (vent stuck closed)
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 61 0D 12 51 02 00 01 00 01 00 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 61 0E 13 B9 02 00 01 00 01 00 02 43
+  (sensor stuck)
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 61 0F 15 21 02 00 01 00 01 00 02 43
+
+=== sensor dead: no readings 08:00 to 10:00 (day 110)
+d0 06:00 BOOT 1: model v1, NORMAL, threshold 0.0579, range 16.0 to 26.0 C
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 00 00 00 00 00 01 00 01 00 02 43 [ACK]
+d0 08:09 SENSOR FAILED: state SAFE, detection paused
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 62 01 00 81 01 00 01 00 01 00 02 43 [ACK]
+d0 10:00 SENSOR BACK: detection resumed
+  TX LoRa SF9 12 B confirmed, 205 ms on air: 60 02 00 F0 00 00 01 00 01 00 02 43 [ACK]
+d0 10:04 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 00 00 F4 07 34 8E FF [ACK]
+d0 10:09 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 01 00 F9 07 CE 89 02 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 03 02 61 00 00 01 00 01 01 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 04 03 C9 00 00 01 00 01 01 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 05 05 31 00 00 01 00 01 01 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 06 06 99 00 00 01 00 01 01 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 07 08 01 00 00 01 00 01 01 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 08 09 69 00 00 01 00 01 01 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 09 0A D1 00 00 01 00 01 01 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 0A 0C 39 00 00 01 00 01 01 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 0B 0D A1 00 00 01 00 01 01 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 0C 0F 09 00 00 01 00 01 01 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 0D 10 71 00 00 01 00 01 01 02 43
+  (vent stuck closed)
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 0E 11 D9 00 00 01 00 01 01 02 43
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 0F 13 41 00 00 01 00 01 01 02 43
+  (sensor stuck)
+d3 20:14 ALARM RAISED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 16 0F 14 36 07 44 83 41 [ACK]
+d3 20:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 10 14 54 07 44 83 43
+d3 21:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 11 14 72 07 44 83 46
+d3 21:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 12 14 90 07 44 83 41
+d3 22:14 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 13 14 AE 07 44 83 4C
+d3 22:44 STATUS
+  TX LoRa SF9 8 B unconfirmed, 185 ms on air: 36 14 14 CC 07 44 83 4A
+d3 23:14 ALARM CLEARED
+  TX LoRa SF9 8 B confirmed, 185 ms on air: 20 15 14 EA 06 59 84 06 [ACK]
+  TX LoRa SF9 12 B unconfirmed, 205 ms on air: 60 10 16 52 00 00 01 00 01 02 02 43

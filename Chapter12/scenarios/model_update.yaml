@@ -1,0 +1,35 @@
+name: Chapter 12 checks a model update, refuses a damaged one, and promotes a good one after a day in shadow
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'BOOT 1: model v1, NORMAL'
+  - set-control:
+      part-id: corruptUpdate
+      name: value
+      value: 1
+  - set-control:
+      part-id: sendUpdate
+      name: pressed
+      value: 1
+  - wait-serial: 'fragment 20 damaged'
+  - set-control:
+      part-id: sendUpdate
+      name: pressed
+      value: 0
+  - wait-serial: 'UPDATE REFUSED: package CRC check failed'
+  - set-control:
+      part-id: corruptUpdate
+      name: value
+      value: 0
+  - set-control:
+      part-id: sendUpdate
+      name: pressed
+      value: 1
+  - wait-serial: 'SERVER: model v2 queued'
+  - set-control:
+      part-id: sendUpdate
+      name: pressed
+      value: 0
+  - wait-serial: 'UPDATE COMPLETE: model v2 passed its checks'
+  - wait-serial: 'PROMOTED: model v2 in charge'

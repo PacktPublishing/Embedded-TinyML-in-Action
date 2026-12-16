@@ -1,0 +1,16 @@
+name: Chapter 12 pauses detection while the sensor is dead and says so
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'BOOT 1: model v1, NORMAL'
+  - set-control:
+      part-id: sensorDead
+      name: value
+      value: 1
+  - wait-serial: 'SENSOR FAILED: state SAFE'
+  - set-control:
+      part-id: sensorDead
+      name: value
+      value: 0
+  - wait-serial: 'SENSOR BACK: detection resumed'

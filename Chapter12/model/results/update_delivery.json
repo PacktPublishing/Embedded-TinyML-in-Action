@@ -1,0 +1,69 @@
+{
+  "package_bytes": 4696,
+  "model_bytes": 4472,
+  "settings_bytes": 9,
+  "model": {
+    "7": {
+      "sf": 7,
+      "fragment_bytes": 100,
+      "fragments": 47,
+      "fits_firmware": true,
+      "gateway_airtime_s": 9.156352,
+      "device_airtime_s": 2.1777919999999997,
+      "polls_per_fragment": 2.0,
+      "seconds_per_fragment": 64.6336,
+      "minutes": 50.62965333333333,
+      "limited_by": "gateway",
+      "device_charge_mAs": 686.0345599999999,
+      "days_of_budget": 0.02620532942183107,
+      "battery_share_pct": 0.009528257777777776,
+      "days_without_polling": 12.0
+    },
+    "9": {
+      "sf": 9,
+      "fragment_bytes": 100,
+      "fragments": 47,
+      "fits_firmware": true,
+      "gateway_airtime_s": 28.924927999999998,
+      "device_airtime_s": 7.748608000000001,
+      "polls_per_fragment": 2.0,
+      "seconds_per_fragment": 76.4864,
+      "minutes": 59.914346666666674,
+      "limited_by": "gateway",
+      "device_charge_mAs": 2022.651392,
+      "days_of_budget": 0.07726177239946216,
+      "battery_share_pct": 0.028092380444444447,
+      "days_without_polling": 12.0
+    },
+    "12": {
+      "sf": 12,
+      "fragment_bytes": 49,
+      "fragments": 96,
+      "fits_firmware": false,
+      "gateway_airtime_s": 268.173312,
+      "device_airtime_s": 110.88691200000001,
+      "polls_per_fragment": 4.0,
+      "seconds_per_fragment": 295.5072,
+      "minutes": 472.81152000000003,
+      "limited_by": "gateway",
+      "device_charge_mAs": 48245.3618688,
+      "days_of_budget": 1.8428890825082507,
+      "battery_share_pct": 0.6700744704,
+      "days_without_polling": 24.25
+    }
+  },
+  "settings": {
+    "7": {
+      "gateway_airtime_s": 0.056575999999999994,
+      "device_charge_mAs": 0.6279936
+    },
+    "9": {
+      "gateway_airtime_s": 0.20582399999999998,
+      "device_charge_mAs": 2.2846464
+    },
+    "12": {
+      "gateway_airtime_s": 1.4827519999999998,
+      "device_charge_mAs": 16.4585472
+    }
+  }
+}

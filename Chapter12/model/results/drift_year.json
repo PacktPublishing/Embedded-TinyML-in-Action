@@ -1,0 +1,6074 @@
+{
+  "deploy_week": 15,
+  "envelope": {
+    "t_mean": [
+      10.0,
+      35.0
+    ],
+    "rh_mean": [
+      30.0,
+      95.0
+    ]
+  },
+  "weekly": {
+    "frozen": [
+      {
+        "order": 0,
+        "week": 15,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 1,
+        "week": 16,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 2,
+        "week": 17,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 3,
+        "week": 18,
+        "false_alarms_per_day": 0.2858560794044665,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 4,
+        "week": 19,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 5,
+        "week": 20,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 8,
+        "episodes": 8
+      },
+      {
+        "order": 6,
+        "week": 21,
+        "false_alarms_per_day": 1.5722084367245657,
+        "detected": 7,
+        "episodes": 7
+      },
+      {
+        "order": 7,
+        "week": 22,
+        "false_alarms_per_day": 1.5722084367245657,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 8,
+        "week": 23,
+        "false_alarms_per_day": 2.4297766749379655,
+        "detected": 7,
+        "episodes": 7
+      },
+      {
+        "order": 9,
+        "week": 24,
+        "false_alarms_per_day": 1.7151364764267991,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 10,
+        "week": 25,
+        "false_alarms_per_day": 2.143920595533499,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 11,
+        "week": 26,
+        "false_alarms_per_day": 2.286848635235732,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 12,
+        "week": 27,
+        "false_alarms_per_day": 2.5727047146401985,
+        "detected": 7,
+        "episodes": 7
+      },
+      {
+        "order": 13,
+        "week": 28,
+        "false_alarms_per_day": 2.858560794044665,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 14,
+        "week": 29,
+        "false_alarms_per_day": 5.145409429280397,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 15,
+        "week": 30,
+        "false_alarms_per_day": 3.1444168734491313,
+        "detected": 7,
+        "episodes": 7
+      },
+      {
+        "order": 16,
+        "week": 31,
+        "false_alarms_per_day": 2.4297766749379655,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 17,
+        "week": 32,
+        "false_alarms_per_day": 3.0014888337468983,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 18,
+        "week": 33,
+        "false_alarms_per_day": 2.143920595533499,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 19,
+        "week": 34,
+        "false_alarms_per_day": 2.715632754342432,
+        "detected": 7,
+        "episodes": 7
+      },
+      {
+        "order": 20,
+        "week": 35,
+        "false_alarms_per_day": 1.5722084367245657,
+        "detected": 7,
+        "episodes": 7
+      },
+      {
+        "order": 21,
+        "week": 36,
+        "false_alarms_per_day": 1.4292803970223324,
+        "detected": 8,
+        "episodes": 8
+      },
+      {
+        "order": 22,
+        "week": 37,
+        "false_alarms_per_day": 1.5722084367245657,
+        "detected": 7,
+        "episodes": 8
+      },
+      {
+        "order": 23,
+        "week": 38,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 8,
+        "episodes": 8
+      },
+      {
+        "order": 24,
+        "week": 39,
+        "false_alarms_per_day": 0.2858560794044665,
+        "detected": 7,
+        "episodes": 8
+      },
+      {
+        "order": 25,
+        "week": 40,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 26,
+        "week": 41,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 27,
+        "week": 42,
+        "false_alarms_per_day": 0.0,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 28,
+        "week": 43,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 29,
+        "week": 44,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 30,
+        "week": 45,
+        "false_alarms_per_day": 2.286848635235732,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 31,
+        "week": 46,
+        "false_alarms_per_day": 1.2863523573200992,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 32,
+        "week": 47,
+        "false_alarms_per_day": 2.286848635235732,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 33,
+        "week": 48,
+        "false_alarms_per_day": 3.287344913151365,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 34,
+        "week": 49,
+        "false_alarms_per_day": 3.0014888337468983,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 35,
+        "week": 50,
+        "false_alarms_per_day": 3.5732009925558312,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 36,
+        "week": 51,
+        "false_alarms_per_day": 4.716625310173697,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 37,
+        "week": 0,
+        "false_alarms_per_day": 6.431761786600497,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 38,
+        "week": 1,
+        "false_alarms_per_day": 3.1444168734491313,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 39,
+        "week": 2,
+        "false_alarms_per_day": 4.144913151364764,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 40,
+        "week": 3,
+        "false_alarms_per_day": 3.4302729528535982,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 41,
+        "week": 4,
+        "false_alarms_per_day": 4.430769230769231,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 42,
+        "week": 5,
+        "false_alarms_per_day": 4.287841191066998,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 43,
+        "week": 6,
+        "false_alarms_per_day": 4.001985111662531,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 44,
+        "week": 7,
+        "false_alarms_per_day": 2.5727047146401985,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 45,
+        "week": 8,
+        "false_alarms_per_day": 2.5727047146401985,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 46,
+        "week": 9,
+        "false_alarms_per_day": 3.0014888337468983,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 47,
+        "week": 10,
+        "false_alarms_per_day": 2.286848635235732,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 48,
+        "week": 11,
+        "false_alarms_per_day": 1.0004962779156328,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 49,
+        "week": 12,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 50,
+        "week": 13,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 51,
+        "week": 14,
+        "false_alarms_per_day": 0.2858560794044665,
+        "detected": 5,
+        "episodes": 7
+      }
+    ],
+    "recalibrate": [
+      {
+        "order": 0,
+        "week": 15,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 1,
+        "week": 16,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 2,
+        "week": 17,
+        "false_alarms_per_day": 1.0004962779156328,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 3,
+        "week": 18,
+        "false_alarms_per_day": 0.2858560794044665,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 4,
+        "week": 19,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 4,
+        "episodes": 8
+      },
+      {
+        "order": 5,
+        "week": 20,
+        "false_alarms_per_day": 2.858560794044665,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 6,
+        "week": 21,
+        "false_alarms_per_day": 1.143424317617866,
+        "detected": 3,
+        "episodes": 7
+      },
+      {
+        "order": 7,
+        "week": 22,
+        "false_alarms_per_day": 1.143424317617866,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 8,
+        "week": 23,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 9,
+        "week": 24,
+        "false_alarms_per_day": 0.0,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 10,
+        "week": 25,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 11,
+        "week": 26,
+        "false_alarms_per_day": 1.143424317617866,
+        "detected": 2,
+        "episodes": 6
+      },
+      {
+        "order": 12,
+        "week": 27,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 2,
+        "episodes": 7
+      },
+      {
+        "order": 13,
+        "week": 28,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 2,
+        "episodes": 6
+      },
+      {
+        "order": 14,
+        "week": 29,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 2,
+        "episodes": 6
+      },
+      {
+        "order": 15,
+        "week": 30,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 3,
+        "episodes": 7
+      },
+      {
+        "order": 16,
+        "week": 31,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 17,
+        "week": 32,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 18,
+        "week": 33,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 19,
+        "week": 34,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 3,
+        "episodes": 7
+      },
+      {
+        "order": 20,
+        "week": 35,
+        "false_alarms_per_day": 0.0,
+        "detected": 0,
+        "episodes": 7
+      },
+      {
+        "order": 21,
+        "week": 36,
+        "false_alarms_per_day": 0.0,
+        "detected": 2,
+        "episodes": 8
+      },
+      {
+        "order": 22,
+        "week": 37,
+        "false_alarms_per_day": 0.0,
+        "detected": 4,
+        "episodes": 8
+      },
+      {
+        "order": 23,
+        "week": 38,
+        "false_alarms_per_day": 0.0,
+        "detected": 2,
+        "episodes": 8
+      },
+      {
+        "order": 24,
+        "week": 39,
+        "false_alarms_per_day": 0.0,
+        "detected": 5,
+        "episodes": 8
+      },
+      {
+        "order": 25,
+        "week": 40,
+        "false_alarms_per_day": 0.0,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 26,
+        "week": 41,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 4,
+        "episodes": 7
+      },
+      {
+        "order": 27,
+        "week": 42,
+        "false_alarms_per_day": 0.0,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 28,
+        "week": 43,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 29,
+        "week": 44,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 30,
+        "week": 45,
+        "false_alarms_per_day": 1.0004962779156328,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 31,
+        "week": 46,
+        "false_alarms_per_day": 1.5722084367245657,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 32,
+        "week": 47,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 33,
+        "week": 48,
+        "false_alarms_per_day": 0.2858560794044665,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 34,
+        "week": 49,
+        "false_alarms_per_day": 2.286848635235732,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 35,
+        "week": 50,
+        "false_alarms_per_day": 1.4292803970223324,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 36,
+        "week": 51,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 37,
+        "week": 0,
+        "false_alarms_per_day": 1.7151364764267991,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 38,
+        "week": 1,
+        "false_alarms_per_day": 1.2863523573200992,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 39,
+        "week": 2,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 40,
+        "week": 3,
+        "false_alarms_per_day": 1.7151364764267991,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 41,
+        "week": 4,
+        "false_alarms_per_day": 1.143424317617866,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 42,
+        "week": 5,
+        "false_alarms_per_day": 1.4292803970223324,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 43,
+        "week": 6,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 44,
+        "week": 7,
+        "false_alarms_per_day": 1.0004962779156328,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 45,
+        "week": 8,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 46,
+        "week": 9,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 47,
+        "week": 10,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 48,
+        "week": 11,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 49,
+        "week": 12,
+        "false_alarms_per_day": 0.0,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 50,
+        "week": 13,
+        "false_alarms_per_day": 0.0,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 51,
+        "week": 14,
+        "false_alarms_per_day": 0.0,
+        "detected": 4,
+        "episodes": 7
+      }
+    ],
+    "server": [
+      {
+        "order": 0,
+        "week": 15,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 1,
+        "week": 16,
+        "false_alarms_per_day": 0.2858560794044665,
+        "detected": 5,
+        "episodes": 8
+      },
+      {
+        "order": 2,
+        "week": 17,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 5,
+        "episodes": 8
+      },
+      {
+        "order": 3,
+        "week": 18,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 4,
+        "week": 19,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 4,
+        "episodes": 8
+      },
+      {
+        "order": 5,
+        "week": 20,
+        "false_alarms_per_day": 1.4292803970223324,
+        "detected": 7,
+        "episodes": 8
+      },
+      {
+        "order": 6,
+        "week": 21,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 4,
+        "episodes": 7
+      },
+      {
+        "order": 7,
+        "week": 22,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 8,
+        "week": 23,
+        "false_alarms_per_day": 0.2858560794044665,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 9,
+        "week": 24,
+        "false_alarms_per_day": 0.0,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 10,
+        "week": 25,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 11,
+        "week": 26,
+        "false_alarms_per_day": 2.286848635235732,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 12,
+        "week": 27,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 3,
+        "episodes": 7
+      },
+      {
+        "order": 13,
+        "week": 28,
+        "false_alarms_per_day": 1.143424317617866,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 14,
+        "week": 29,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 2,
+        "episodes": 6
+      },
+      {
+        "order": 15,
+        "week": 30,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 3,
+        "episodes": 7
+      },
+      {
+        "order": 16,
+        "week": 31,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 17,
+        "week": 32,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 18,
+        "week": 33,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 19,
+        "week": 34,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 3,
+        "episodes": 7
+      },
+      {
+        "order": 20,
+        "week": 35,
+        "false_alarms_per_day": 0.0,
+        "detected": 0,
+        "episodes": 7
+      },
+      {
+        "order": 21,
+        "week": 36,
+        "false_alarms_per_day": 0.0,
+        "detected": 4,
+        "episodes": 8
+      },
+      {
+        "order": 22,
+        "week": 37,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 4,
+        "episodes": 8
+      },
+      {
+        "order": 23,
+        "week": 38,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 2,
+        "episodes": 8
+      },
+      {
+        "order": 24,
+        "week": 39,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 5,
+        "episodes": 8
+      },
+      {
+        "order": 25,
+        "week": 40,
+        "false_alarms_per_day": 0.0,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 26,
+        "week": 41,
+        "false_alarms_per_day": 0.2858560794044665,
+        "detected": 4,
+        "episodes": 7
+      },
+      {
+        "order": 27,
+        "week": 42,
+        "false_alarms_per_day": 0.0,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 28,
+        "week": 43,
+        "false_alarms_per_day": 0.0,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 29,
+        "week": 44,
+        "false_alarms_per_day": 1.143424317617866,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 30,
+        "week": 45,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 31,
+        "week": 46,
+        "false_alarms_per_day": 1.2863523573200992,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 32,
+        "week": 47,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 33,
+        "week": 48,
+        "false_alarms_per_day": 0.2858560794044665,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 34,
+        "week": 49,
+        "false_alarms_per_day": 1.4292803970223324,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 35,
+        "week": 50,
+        "false_alarms_per_day": 1.0004962779156328,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 36,
+        "week": 51,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 2,
+        "episodes": 6
+      },
+      {
+        "order": 37,
+        "week": 0,
+        "false_alarms_per_day": 1.5722084367245657,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 38,
+        "week": 1,
+        "false_alarms_per_day": 1.2863523573200992,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 39,
+        "week": 2,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 40,
+        "week": 3,
+        "false_alarms_per_day": 1.7151364764267991,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 41,
+        "week": 4,
+        "false_alarms_per_day": 1.143424317617866,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 42,
+        "week": 5,
+        "false_alarms_per_day": 1.4292803970223324,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 43,
+        "week": 6,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 44,
+        "week": 7,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 2,
+        "episodes": 6
+      },
+      {
+        "order": 45,
+        "week": 8,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 46,
+        "week": 9,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 47,
+        "week": 10,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 48,
+        "week": 11,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 49,
+        "week": 12,
+        "false_alarms_per_day": 0.0,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 50,
+        "week": 13,
+        "false_alarms_per_day": 0.0,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 51,
+        "week": 14,
+        "false_alarms_per_day": 0.0,
+        "detected": 4,
+        "episodes": 7
+      }
+    ],
+    "update": [
+      {
+        "order": 0,
+        "week": 15,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 1,
+        "week": 16,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 2,
+        "week": 17,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 3,
+        "week": 18,
+        "false_alarms_per_day": 0.2858560794044665,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 4,
+        "week": 19,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 5,
+        "episodes": 8
+      },
+      {
+        "order": 5,
+        "week": 20,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 7,
+        "episodes": 8
+      },
+      {
+        "order": 6,
+        "week": 21,
+        "false_alarms_per_day": 1.2863523573200992,
+        "detected": 6,
+        "episodes": 7
+      },
+      {
+        "order": 7,
+        "week": 22,
+        "false_alarms_per_day": 1.143424317617866,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 8,
+        "week": 23,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 9,
+        "week": 24,
+        "false_alarms_per_day": 0.2858560794044665,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 10,
+        "week": 25,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 11,
+        "week": 26,
+        "false_alarms_per_day": 1.2863523573200992,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 12,
+        "week": 27,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 4,
+        "episodes": 7
+      },
+      {
+        "order": 13,
+        "week": 28,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 14,
+        "week": 29,
+        "false_alarms_per_day": 1.143424317617866,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 15,
+        "week": 30,
+        "false_alarms_per_day": 1.0004962779156328,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 16,
+        "week": 31,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 17,
+        "week": 32,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 18,
+        "week": 33,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 19,
+        "week": 34,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 4,
+        "episodes": 7
+      },
+      {
+        "order": 20,
+        "week": 35,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 4,
+        "episodes": 7
+      },
+      {
+        "order": 21,
+        "week": 36,
+        "false_alarms_per_day": 1.7151364764267991,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 22,
+        "week": 37,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 23,
+        "week": 38,
+        "false_alarms_per_day": 5.002481389578164,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 24,
+        "week": 39,
+        "false_alarms_per_day": 1.2863523573200992,
+        "detected": 5,
+        "episodes": 8
+      },
+      {
+        "order": 25,
+        "week": 40,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 26,
+        "week": 41,
+        "false_alarms_per_day": 1.7151364764267991,
+        "detected": 4,
+        "episodes": 7
+      },
+      {
+        "order": 27,
+        "week": 42,
+        "false_alarms_per_day": 1.2863523573200992,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 28,
+        "week": 43,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 29,
+        "week": 44,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 30,
+        "week": 45,
+        "false_alarms_per_day": 1.2863523573200992,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 31,
+        "week": 46,
+        "false_alarms_per_day": 1.8580645161290323,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 32,
+        "week": 47,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 33,
+        "week": 48,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 34,
+        "week": 49,
+        "false_alarms_per_day": 1.8580645161290323,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 35,
+        "week": 50,
+        "false_alarms_per_day": 1.2863523573200992,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 36,
+        "week": 51,
+        "false_alarms_per_day": 1.0004962779156328,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 37,
+        "week": 0,
+        "false_alarms_per_day": 1.7151364764267991,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 38,
+        "week": 1,
+        "false_alarms_per_day": 1.7151364764267991,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 39,
+        "week": 2,
+        "false_alarms_per_day": 1.0004962779156328,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 40,
+        "week": 3,
+        "false_alarms_per_day": 1.7151364764267991,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 41,
+        "week": 4,
+        "false_alarms_per_day": 1.2863523573200992,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 42,
+        "week": 5,
+        "false_alarms_per_day": 1.5722084367245657,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 43,
+        "week": 6,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 44,
+        "week": 7,
+        "false_alarms_per_day": 1.143424317617866,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 45,
+        "week": 8,
+        "false_alarms_per_day": 1.143424317617866,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 46,
+        "week": 9,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 47,
+        "week": 10,
+        "false_alarms_per_day": 1.143424317617866,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 48,
+        "week": 11,
+        "false_alarms_per_day": 0.2858560794044665,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 49,
+        "week": 12,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 50,
+        "week": 13,
+        "false_alarms_per_day": 1.7151364764267991,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 51,
+        "week": 14,
+        "false_alarms_per_day": 1.7151364764267991,
+        "detected": 6,
+        "episodes": 7
+      }
+    ],
+    "update_recal": [
+      {
+        "order": 0,
+        "week": 15,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 1,
+        "week": 16,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 2,
+        "week": 17,
+        "false_alarms_per_day": 1.0004962779156328,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 3,
+        "week": 18,
+        "false_alarms_per_day": 0.2858560794044665,
+        "detected": 6,
+        "episodes": 8
+      },
+      {
+        "order": 4,
+        "week": 19,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 5,
+        "episodes": 8
+      },
+      {
+        "order": 5,
+        "week": 20,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 4,
+        "episodes": 8
+      },
+      {
+        "order": 6,
+        "week": 21,
+        "false_alarms_per_day": 0.2858560794044665,
+        "detected": 4,
+        "episodes": 7
+      },
+      {
+        "order": 7,
+        "week": 22,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 8,
+        "week": 23,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 9,
+        "week": 24,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 10,
+        "week": 25,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 11,
+        "week": 26,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 12,
+        "week": 27,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 4,
+        "episodes": 7
+      },
+      {
+        "order": 13,
+        "week": 28,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 2,
+        "episodes": 6
+      },
+      {
+        "order": 14,
+        "week": 29,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 3,
+        "episodes": 6
+      },
+      {
+        "order": 15,
+        "week": 30,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 3,
+        "episodes": 7
+      },
+      {
+        "order": 16,
+        "week": 31,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 17,
+        "week": 32,
+        "false_alarms_per_day": 1.0004962779156328,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 18,
+        "week": 33,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 19,
+        "week": 34,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 4,
+        "episodes": 7
+      },
+      {
+        "order": 20,
+        "week": 35,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 4,
+        "episodes": 7
+      },
+      {
+        "order": 21,
+        "week": 36,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 4,
+        "episodes": 8
+      },
+      {
+        "order": 22,
+        "week": 37,
+        "false_alarms_per_day": 0.0,
+        "detected": 4,
+        "episodes": 8
+      },
+      {
+        "order": 23,
+        "week": 38,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 3,
+        "episodes": 8
+      },
+      {
+        "order": 24,
+        "week": 39,
+        "false_alarms_per_day": 1.2863523573200992,
+        "detected": 5,
+        "episodes": 8
+      },
+      {
+        "order": 25,
+        "week": 40,
+        "false_alarms_per_day": 0.0,
+        "detected": 5,
+        "episodes": 8
+      },
+      {
+        "order": 26,
+        "week": 41,
+        "false_alarms_per_day": 0.2858560794044665,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 27,
+        "week": 42,
+        "false_alarms_per_day": 0.0,
+        "detected": 4,
+        "episodes": 7
+      },
+      {
+        "order": 28,
+        "week": 43,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 5,
+        "episodes": 7
+      },
+      {
+        "order": 29,
+        "week": 44,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 30,
+        "week": 45,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 31,
+        "week": 46,
+        "false_alarms_per_day": 0.4287841191066998,
+        "detected": 2,
+        "episodes": 6
+      },
+      {
+        "order": 32,
+        "week": 47,
+        "false_alarms_per_day": 0.14292803970223325,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 33,
+        "week": 48,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 6,
+        "episodes": 6
+      },
+      {
+        "order": 34,
+        "week": 49,
+        "false_alarms_per_day": 1.7151364764267991,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 35,
+        "week": 50,
+        "false_alarms_per_day": 1.143424317617866,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 36,
+        "week": 51,
+        "false_alarms_per_day": 1.0004962779156328,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 37,
+        "week": 0,
+        "false_alarms_per_day": 1.4292803970223324,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 38,
+        "week": 1,
+        "false_alarms_per_day": 1.2863523573200992,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 39,
+        "week": 2,
+        "false_alarms_per_day": 0.571712158808933,
+        "detected": 5,
+        "episodes": 6
+      },
+      {
+        "order": 40,
+        "week": 3,
+        "false_alarms_per_day": 1.7151364764267991,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 41,
+        "week": 4,
+        "false_alarms_per_day": 1.2863523573200992,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 42,
+        "week": 5,
+        "false_alarms_per_day": 1.5722084367245657,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 43,
+        "week": 6,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 44,
+        "week": 7,
+        "false_alarms_per_day": 1.143424317617866,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 45,
+        "week": 8,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 46,
+        "week": 9,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 47,
+        "week": 10,
+        "false_alarms_per_day": 0.7146401985111662,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 48,
+        "week": 11,
+        "false_alarms_per_day": 0.2858560794044665,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 49,
+        "week": 12,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 50,
+        "week": 13,
+        "false_alarms_per_day": 1.4292803970223324,
+        "detected": 4,
+        "episodes": 6
+      },
+      {
+        "order": 51,
+        "week": 14,
+        "false_alarms_per_day": 0.8575682382133996,
+        "detected": 5,
+        "episodes": 7
+      }
+    ]
+  },
+  "seasonal": {
+    "frozen": {
+      "spring": {
+        "false_alarms_per_day": 0.8905516319908379,
+        "vent_stuck": {
+          "detected": 14,
+          "episodes": 14,
+          "median_delay_min": 5.0
+        },
+        "heater_failed": {
+          "detected": 25,
+          "episodes": 25,
+          "median_delay_min": 0.0
+        },
+        "irrigation_missed": {
+          "detected": 10,
+          "episodes": 26,
+          "median_delay_min": 227.5
+        },
+        "sensor_stuck": {
+          "detected": 26,
+          "episodes": 26,
+          "median_delay_min": 15.0
+        }
+      },
+      "summer": {
+        "false_alarms_per_day": 2.627677037602596,
+        "vent_stuck": {
+          "detected": 26,
+          "episodes": 26,
+          "median_delay_min": 0.0
+        },
+        "heater_failed": {
+          "detected": 4,
+          "episodes": 4,
+          "median_delay_min": 0.0
+        },
+        "irrigation_missed": {
+          "detected": 25,
+          "episodes": 26,
+          "median_delay_min": 125.0
+        },
+        "sensor_stuck": {
+          "detected": 26,
+          "episodes": 26,
+          "median_delay_min": 10.0
+        }
+      },
+      "autumn": {
+        "false_alarms_per_day": 0.9675128841381943,
+        "vent_stuck": {
+          "detected": 15,
+          "episodes": 15,
+          "median_delay_min": 5.0
+        },
+        "heater_failed": {
+          "detected": 25,
+          "episodes": 25,
+          "median_delay_min": 0.0
+        },
+        "irrigation_missed": {
+          "detected": 12,
+          "episodes": 26,
+          "median_delay_min": 320.0
+        },
+        "sensor_stuck": {
+          "detected": 26,
+          "episodes": 26,
+          "median_delay_min": 15.0
+        }
+      },
+      "winter": {
+        "false_alarms_per_day": 3.8150792135903795,
+        "vent_stuck": {
+          "detected": 0,
+          "episodes": 0,
+          "median_delay_min": null
+        },
+        "heater_failed": {
+          "detected": 26,
+          "episodes": 26,
+          "median_delay_min": 0.0
+        },
+        "irrigation_missed": {
+          "detected": 24,
+          "episodes": 26,
+          "median_delay_min": 0.0
+        },
+        "sensor_stuck": {
+          "detected": 26,
+          "episodes": 26,
+          "median_delay_min": 0.0
+        }
+      }
+    },
+    "recalibrate": {
+      "spring": {
+        "false_alarms_per_day": 0.6156900171788509,
+        "vent_stuck": {
+          "detected": 9,
+          "episodes": 14,
+          "median_delay_min": 30.0
+        },
+        "heater_failed": {
+          "detected": 23,
+          "episodes": 25,
+          "median_delay_min": 60.0
+        },
+        "irrigation_missed": {
+          "detected": 5,
+          "episodes": 26,
+          "median_delay_min": 455.0
+        },
+        "sensor_stuck": {
+          "detected": 19,
+          "episodes": 26,
+          "median_delay_min": 15.0
+        }
+      },
+      "summer": {
+        "false_alarms_per_day": 0.6266844817713304,
+        "vent_stuck": {
+          "detected": 23,
+          "episodes": 26,
+          "median_delay_min": 110.0
+        },
+        "heater_failed": {
+          "detected": 2,
+          "episodes": 4,
+          "median_delay_min": 57.5
+        },
+        "irrigation_missed": {
+          "detected": 2,
+          "episodes": 26,
+          "median_delay_min": 462.5
+        },
+        "sensor_stuck": {
+          "detected": 15,
+          "episodes": 26,
+          "median_delay_min": 175.0
+        }
+      },
+      "autumn": {
+        "false_alarms_per_day": 0.2858560794044665,
+        "vent_stuck": {
+          "detected": 7,
+          "episodes": 15,
+          "median_delay_min": 135.0
+        },
+        "heater_failed": {
+          "detected": 23,
+          "episodes": 25,
+          "median_delay_min": 40.0
+        },
+        "irrigation_missed": {
+          "detected": 1,
+          "episodes": 26,
+          "median_delay_min": 175.0
+        },
+        "sensor_stuck": {
+          "detected": 19,
+          "episodes": 26,
+          "median_delay_min": 15.0
+        }
+      },
+      "winter": {
+        "false_alarms_per_day": 1.1764077113953044,
+        "vent_stuck": {
+          "detected": 0,
+          "episodes": 0,
+          "median_delay_min": null
+        },
+        "heater_failed": {
+          "detected": 26,
+          "episodes": 26,
+          "median_delay_min": 70.0
+        },
+        "irrigation_missed": {
+          "detected": 4,
+          "episodes": 26,
+          "median_delay_min": 0.0
+        },
+        "sensor_stuck": {
+          "detected": 15,
+          "episodes": 26,
+          "median_delay_min": 175.0
+        }
+      }
+    },
+    "server": {
+      "spring": {
+        "false_alarms_per_day": 0.4287841191066997,
+        "vent_stuck": {
+          "detected": 10,
+          "episodes": 14,
+          "median_delay_min": 27.5
+        },
+        "heater_failed": {
+          "detected": 23,
+          "episodes": 25,
+          "median_delay_min": 60.0
+        },
+        "irrigation_missed": {
+          "detected": 2,
+          "episodes": 26,
+          "median_delay_min": 455.0
+        },
+        "sensor_stuck": {
+          "detected": 21,
+          "episodes": 26,
+          "median_delay_min": 15.0
+        }
+      },
+      "summer": {
+        "false_alarms_per_day": 0.7146401985111662,
+        "vent_stuck": {
+          "detected": 24,
+          "episodes": 26,
+          "median_delay_min": 102.5
+        },
+        "heater_failed": {
+          "detected": 2,
+          "episodes": 4,
+          "median_delay_min": 55.0
+        },
+        "irrigation_missed": {
+          "detected": 1,
+          "episodes": 26,
+          "median_delay_min": 465.0
+        },
+        "sensor_stuck": {
+          "detected": 17,
+          "episodes": 26,
+          "median_delay_min": 175.0
+        }
+      },
+      "autumn": {
+        "false_alarms_per_day": 0.3188394731819049,
+        "vent_stuck": {
+          "detected": 8,
+          "episodes": 15,
+          "median_delay_min": 122.5
+        },
+        "heater_failed": {
+          "detected": 23,
+          "episodes": 25,
+          "median_delay_min": 40.0
+        },
+        "irrigation_missed": {
+          "detected": 0,
+          "episodes": 26,
+          "median_delay_min": null
+        },
+        "sensor_stuck": {
+          "detected": 20,
+          "episodes": 26,
+          "median_delay_min": 15.0
+        }
+      },
+      "winter": {
+        "false_alarms_per_day": 1.0444741362855507,
+        "vent_stuck": {
+          "detected": 0,
+          "episodes": 0,
+          "median_delay_min": null
+        },
+        "heater_failed": {
+          "detected": 26,
+          "episodes": 26,
+          "median_delay_min": 72.5
+        },
+        "irrigation_missed": {
+          "detected": 2,
+          "episodes": 26,
+          "median_delay_min": 0.0
+        },
+        "sensor_stuck": {
+          "detected": 14,
+          "episodes": 26,
+          "median_delay_min": 182.5
+        }
+      }
+    },
+    "update": {
+      "spring": {
+        "false_alarms_per_day": 0.7916014506585226,
+        "vent_stuck": {
+          "detected": 14,
+          "episodes": 14,
+          "median_delay_min": 12.5
+        },
+        "heater_failed": {
+          "detected": 23,
+          "episodes": 25,
+          "median_delay_min": 55.0
+        },
+        "irrigation_missed": {
+          "detected": 6,
+          "episodes": 26,
+          "median_delay_min": 455.0
+        },
+        "sensor_stuck": {
+          "detected": 26,
+          "episodes": 26,
+          "median_delay_min": 15.0
+        }
+      },
+      "summer": {
+        "false_alarms_per_day": 0.7476235922886046,
+        "vent_stuck": {
+          "detected": 25,
+          "episodes": 26,
+          "median_delay_min": 40.0
+        },
+        "heater_failed": {
+          "detected": 3,
+          "episodes": 4,
+          "median_delay_min": 65.0
+        },
+        "irrigation_missed": {
+          "detected": 4,
+          "episodes": 26,
+          "median_delay_min": 455.0
+        },
+        "sensor_stuck": {
+          "detected": 26,
+          "episodes": 26,
+          "median_delay_min": 15.0
+        }
+      },
+      "autumn": {
+        "false_alarms_per_day": 1.3303302156900172,
+        "vent_stuck": {
+          "detected": 13,
+          "episodes": 15,
+          "median_delay_min": 70.0
+        },
+        "heater_failed": {
+          "detected": 23,
+          "episodes": 25,
+          "median_delay_min": 35.0
+        },
+        "irrigation_missed": {
+          "detected": 3,
+          "episodes": 26,
+          "median_delay_min": 455.0
+        },
+        "sensor_stuck": {
+          "detected": 26,
+          "episodes": 26,
+          "median_delay_min": 15.0
+        }
+      },
+      "winter": {
+        "false_alarms_per_day": 1.2863523573200992,
+        "vent_stuck": {
+          "detected": 0,
+          "episodes": 0,
+          "median_delay_min": null
+        },
+        "heater_failed": {
+          "detected": 26,
+          "episodes": 26,
+          "median_delay_min": 62.5
+        },
+        "irrigation_missed": {
+          "detected": 5,
+          "episodes": 26,
+          "median_delay_min": 0.0
+        },
+        "sensor_stuck": {
+          "detected": 26,
+          "episodes": 26,
+          "median_delay_min": 15.0
+        }
+      }
+    },
+    "update_recal": {
+      "spring": {
+        "false_alarms_per_day": 0.6046955525863714,
+        "vent_stuck": {
+          "detected": 10,
+          "episodes": 14,
+          "median_delay_min": 25.0
+        },
+        "heater_failed": {
+          "detected": 23,
+          "episodes": 25,
+          "median_delay_min": 55.0
+        },
+        "irrigation_missed": {
+          "detected": 4,
+          "episodes": 26,
+          "median_delay_min": 455.0
+        },
+        "sensor_stuck": {
+          "detected": 24,
+          "episodes": 26,
+          "median_delay_min": 15.0
+        }
+      },
+      "summer": {
+        "false_alarms_per_day": 0.6266844817713304,
+        "vent_stuck": {
+          "detected": 24,
+          "episodes": 26,
+          "median_delay_min": 62.5
+        },
+        "heater_failed": {
+          "detected": 2,
+          "episodes": 4,
+          "median_delay_min": 55.0
+        },
+        "irrigation_missed": {
+          "detected": 1,
+          "episodes": 26,
+          "median_delay_min": 465.0
+        },
+        "sensor_stuck": {
+          "detected": 23,
+          "episodes": 26,
+          "median_delay_min": 15.0
+        }
+      },
+      "autumn": {
+        "false_alarms_per_day": 0.3518228669593434,
+        "vent_stuck": {
+          "detected": 13,
+          "episodes": 15,
+          "median_delay_min": 55.0
+        },
+        "heater_failed": {
+          "detected": 23,
+          "episodes": 25,
+          "median_delay_min": 45.0
+        },
+        "irrigation_missed": {
+          "detected": 1,
+          "episodes": 26,
+          "median_delay_min": 120.0
+        },
+        "sensor_stuck": {
+          "detected": 17,
+          "episodes": 26,
+          "median_delay_min": 130.0
+        }
+      },
+      "winter": {
+        "false_alarms_per_day": 1.1544187822103456,
+        "vent_stuck": {
+          "detected": 0,
+          "episodes": 0,
+          "median_delay_min": null
+        },
+        "heater_failed": {
+          "detected": 26,
+          "episodes": 26,
+          "median_delay_min": 65.0
+        },
+        "irrigation_missed": {
+          "detected": 4,
+          "episodes": 26,
+          "median_delay_min": 0.0
+        },
+        "sensor_stuck": {
+          "detected": 26,
+          "episodes": 26,
+          "median_delay_min": 15.0
+        }
+      }
+    }
+  },
+  "overall": {
+    "frozen": {
+      "false_alarms_per_day": 2.075205191830502,
+      "vent_stuck": {
+        "detected": 55,
+        "episodes": 55,
+        "median_delay_min": 5.0
+      },
+      "heater_failed": {
+        "detected": 80,
+        "episodes": 80,
+        "median_delay_min": 0.0
+      },
+      "irrigation_missed": {
+        "detected": 71,
+        "episodes": 104,
+        "median_delay_min": 75.0
+      },
+      "sensor_stuck": {
+        "detected": 104,
+        "episodes": 104,
+        "median_delay_min": 10.0
+      }
+    },
+    "recalibrate": {
+      "false_alarms_per_day": 0.676159572437488,
+      "vent_stuck": {
+        "detected": 39,
+        "episodes": 55,
+        "median_delay_min": 90.0
+      },
+      "heater_failed": {
+        "detected": 74,
+        "episodes": 80,
+        "median_delay_min": 60.0
+      },
+      "irrigation_missed": {
+        "detected": 12,
+        "episodes": 104,
+        "median_delay_min": 455.0
+      },
+      "sensor_stuck": {
+        "detected": 68,
+        "episodes": 104,
+        "median_delay_min": 130.0
+      }
+    },
+    "server": {
+      "false_alarms_per_day": 0.6266844817713304,
+      "vent_stuck": {
+        "detected": 42,
+        "episodes": 55,
+        "median_delay_min": 90.0
+      },
+      "heater_failed": {
+        "detected": 74,
+        "episodes": 80,
+        "median_delay_min": 60.0
+      },
+      "irrigation_missed": {
+        "detected": 5,
+        "episodes": 104,
+        "median_delay_min": 455.0
+      },
+      "sensor_stuck": {
+        "detected": 72,
+        "episodes": 104,
+        "median_delay_min": 137.5
+      }
+    },
+    "update": {
+      "false_alarms_per_day": 1.0389769039893109,
+      "vent_stuck": {
+        "detected": 52,
+        "episodes": 55,
+        "median_delay_min": 27.5
+      },
+      "heater_failed": {
+        "detected": 75,
+        "episodes": 80,
+        "median_delay_min": 45.0
+      },
+      "irrigation_missed": {
+        "detected": 18,
+        "episodes": 104,
+        "median_delay_min": 455.0
+      },
+      "sensor_stuck": {
+        "detected": 104,
+        "episodes": 104,
+        "median_delay_min": 15.0
+      }
+    },
+    "update_recal": {
+      "false_alarms_per_day": 0.6844054208818476,
+      "vent_stuck": {
+        "detected": 47,
+        "episodes": 55,
+        "median_delay_min": 50.0
+      },
+      "heater_failed": {
+        "detected": 74,
+        "episodes": 80,
+        "median_delay_min": 55.0
+      },
+      "irrigation_missed": {
+        "detected": 10,
+        "episodes": 104,
+        "median_delay_min": 455.0
+      },
+      "sensor_stuck": {
+        "detected": 90,
+        "episodes": 104,
+        "median_delay_min": 15.0
+      }
+    }
+  },
+  "settings": {
+    "frozen": [
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      }
+    ],
+    "recalibrate": [
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05108969774506927,
+        "range": {
+          "t_mean": [
+            15.0,
+            27.0
+          ],
+          "rh_mean": [
+            50.0,
+            85.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.05108969774506927,
+        "range": {
+          "t_mean": [
+            15.0,
+            27.0
+          ],
+          "rh_mean": [
+            48.0,
+            85.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.056234132519034905,
+        "range": {
+          "t_mean": [
+            15.0,
+            27.0
+          ],
+          "rh_mean": [
+            33.0,
+            85.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.056234132519034905,
+        "range": {
+          "t_mean": [
+            15.0,
+            28.0
+          ],
+          "rh_mean": [
+            34.0,
+            84.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.061896581889126036,
+        "range": {
+          "t_mean": [
+            15.0,
+            29.0
+          ],
+          "rh_mean": [
+            33.0,
+            81.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.1467799267622069,
+        "range": {
+          "t_mean": [
+            15.0,
+            30.5
+          ],
+          "rh_mean": [
+            30.0,
+            81.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.1778279410038923,
+        "range": {
+          "t_mean": [
+            15.0,
+            31.0
+          ],
+          "rh_mean": [
+            30.0,
+            80.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.2610157215682536,
+        "range": {
+          "t_mean": [
+            15.0,
+            32.0
+          ],
+          "rh_mean": [
+            30.0,
+            80.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.31622776601683794,
+        "range": {
+          "t_mean": [
+            15.0,
+            32.5
+          ],
+          "rh_mean": [
+            30.0,
+            79.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.31622776601683794,
+        "range": {
+          "t_mean": [
+            15.0,
+            32.5
+          ],
+          "rh_mean": [
+            30.0,
+            79.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.4216965034285822,
+        "range": {
+          "t_mean": [
+            15.0,
+            33.5
+          ],
+          "rh_mean": [
+            30.0,
+            78.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.6189658188912603,
+        "range": {
+          "t_mean": [
+            15.0,
+            34.5
+          ],
+          "rh_mean": [
+            30.0,
+            78.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.6812920690579608,
+        "range": {
+          "t_mean": [
+            15.0,
+            34.5
+          ],
+          "rh_mean": [
+            30.0,
+            77.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.6812920690579608,
+        "range": {
+          "t_mean": [
+            15.0,
+            34.5
+          ],
+          "rh_mean": [
+            30.0,
+            77.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.6812920690579608,
+        "range": {
+          "t_mean": [
+            15.0,
+            34.5
+          ],
+          "rh_mean": [
+            30.0,
+            77.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.5623413251903491,
+        "range": {
+          "t_mean": [
+            15.0,
+            34.0
+          ],
+          "rh_mean": [
+            30.0,
+            77.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.5623413251903491,
+        "range": {
+          "t_mean": [
+            15.0,
+            34.0
+          ],
+          "rh_mean": [
+            30.0,
+            77.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.5623413251903491,
+        "range": {
+          "t_mean": [
+            15.0,
+            34.0
+          ],
+          "rh_mean": [
+            30.0,
+            77.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.5623413251903491,
+        "range": {
+          "t_mean": [
+            15.0,
+            34.0
+          ],
+          "rh_mean": [
+            30.0,
+            77.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.5108969774506924,
+        "range": {
+          "t_mean": [
+            15.0,
+            34.0
+          ],
+          "rh_mean": [
+            30.0,
+            78.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.5108969774506924,
+        "range": {
+          "t_mean": [
+            15.0,
+            34.0
+          ],
+          "rh_mean": [
+            30.0,
+            78.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.3831186849557285,
+        "range": {
+          "t_mean": [
+            15.0,
+            32.5
+          ],
+          "rh_mean": [
+            30.0,
+            79.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.3480700588428409,
+        "range": {
+          "t_mean": [
+            15.0,
+            32.0
+          ],
+          "rh_mean": [
+            30.0,
+            80.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.1467799267622069,
+        "range": {
+          "t_mean": [
+            15.0,
+            31.0
+          ],
+          "rh_mean": [
+            30.0,
+            80.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.1467799267622069,
+        "range": {
+          "t_mean": [
+            15.0,
+            31.0
+          ],
+          "rh_mean": [
+            30.0,
+            81.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.09085175756516867,
+        "range": {
+          "t_mean": [
+            15.0,
+            29.5
+          ],
+          "rh_mean": [
+            31.0,
+            82.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.07498942093324558,
+        "range": {
+          "t_mean": [
+            15.0,
+            29.5
+          ],
+          "rh_mean": [
+            32.0,
+            85.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.061896581889126036,
+        "range": {
+          "t_mean": [
+            15.0,
+            27.5
+          ],
+          "rh_mean": [
+            34.0,
+            85.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.056234132519034905,
+        "range": {
+          "t_mean": [
+            15.0,
+            27.5
+          ],
+          "rh_mean": [
+            34.0,
+            90.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.061896581889126036,
+        "range": {
+          "t_mean": [
+            14.0,
+            27.0
+          ],
+          "rh_mean": [
+            42.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.12115276586285877,
+        "range": {
+          "t_mean": [
+            13.0,
+            27.0
+          ],
+          "rh_mean": [
+            42.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.2610157215682536,
+        "range": {
+          "t_mean": [
+            11.5,
+            27.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.2610157215682536,
+        "range": {
+          "t_mean": [
+            11.5,
+            27.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.2872984833353663,
+        "range": {
+          "t_mean": [
+            11.5,
+            27.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.46415888336127775,
+        "range": {
+          "t_mean": [
+            10.0,
+            25.5
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.5108969774506924,
+        "range": {
+          "t_mean": [
+            10.0,
+            24.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.5108969774506924,
+        "range": {
+          "t_mean": [
+            10.0,
+            24.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.7498942093324558,
+        "range": {
+          "t_mean": [
+            10.0,
+            24.0
+          ],
+          "rh_mean": [
+            54.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.9085175756516861,
+        "range": {
+          "t_mean": [
+            10.0,
+            24.0
+          ],
+          "rh_mean": [
+            54.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.9085175756516861,
+        "range": {
+          "t_mean": [
+            10.0,
+            23.5
+          ],
+          "rh_mean": [
+            57.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 1.0,
+        "range": {
+          "t_mean": [
+            10.0,
+            22.5
+          ],
+          "rh_mean": [
+            59.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 1.0,
+        "range": {
+          "t_mean": [
+            10.0,
+            22.5
+          ],
+          "rh_mean": [
+            59.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.8254041852680182,
+        "range": {
+          "t_mean": [
+            10.0,
+            22.5
+          ],
+          "rh_mean": [
+            59.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.8254041852680182,
+        "range": {
+          "t_mean": [
+            10.0,
+            23.0
+          ],
+          "rh_mean": [
+            54.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.6812920690579608,
+        "range": {
+          "t_mean": [
+            10.0,
+            25.0
+          ],
+          "rh_mean": [
+            54.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.5623413251903491,
+        "range": {
+          "t_mean": [
+            10.0,
+            25.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.5623413251903491,
+        "range": {
+          "t_mean": [
+            10.0,
+            25.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.5623413251903491,
+        "range": {
+          "t_mean": [
+            10.0,
+            25.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.3831186849557285,
+        "range": {
+          "t_mean": [
+            10.5,
+            26.5
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.3480700588428409,
+        "range": {
+          "t_mean": [
+            11.0,
+            27.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.3480700588428409,
+        "range": {
+          "t_mean": [
+            11.0,
+            27.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      }
+    ],
+    "server": [
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.04830443486571312,
+        "range": {
+          "t_mean": [
+            15.035,
+            26.89993
+          ],
+          "rh_mean": [
+            45.08063,
+            84.94979000000001
+          ]
+        }
+      },
+      {
+        "threshold": 0.04939670115709305,
+        "range": {
+          "t_mean": [
+            15.025289999999998,
+            26.99456500000001
+          ],
+          "rh_mean": [
+            39.880145000000006,
+            84.88942000000002
+          ]
+        }
+      },
+      {
+        "threshold": 0.055969078093767166,
+        "range": {
+          "t_mean": [
+            15.035219999999999,
+            26.969780000000004
+          ],
+          "rh_mean": [
+            38.195,
+            84.81934000000001
+          ]
+        }
+      },
+      {
+        "threshold": 0.058556102216243744,
+        "range": {
+          "t_mean": [
+            15.040589999999998,
+            27.709705000000003
+          ],
+          "rh_mean": [
+            34.882360000000006,
+            84.77262500000009
+          ]
+        }
+      },
+      {
+        "threshold": 0.05983937531709671,
+        "range": {
+          "t_mean": [
+            15.05,
+            27.709705000000003
+          ],
+          "rh_mean": [
+            34.882360000000006,
+            83.83939500000007
+          ]
+        }
+      },
+      {
+        "threshold": 0.11308681219816208,
+        "range": {
+          "t_mean": [
+            15.05,
+            29.585
+          ],
+          "rh_mean": [
+            30.930884999999996,
+            79.34175500000003
+          ]
+        }
+      },
+      {
+        "threshold": 0.21361620724201202,
+        "range": {
+          "t_mean": [
+            15.040295,
+            30.68
+          ],
+          "rh_mean": [
+            30.0,
+            78.68470500000001
+          ]
+        }
+      },
+      {
+        "threshold": 0.21736493706703186,
+        "range": {
+          "t_mean": [
+            15.035295000000001,
+            30.68
+          ],
+          "rh_mean": [
+            30.0,
+            77.76441000000001
+          ]
+        }
+      },
+      {
+        "threshold": 0.3199266195297241,
+        "range": {
+          "t_mean": [
+            15.04,
+            33.19970500000001
+          ],
+          "rh_mean": [
+            30.0,
+            77.03205000000003
+          ]
+        }
+      },
+      {
+        "threshold": 0.3331090211868286,
+        "range": {
+          "t_mean": [
+            15.045295000000003,
+            33.19970500000001
+          ],
+          "rh_mean": [
+            30.0,
+            76.66497000000012
+          ]
+        }
+      },
+      {
+        "threshold": 0.32687440514564514,
+        "range": {
+          "t_mean": [
+            15.05,
+            33.19970500000001
+          ],
+          "rh_mean": [
+            30.0,
+            76.504705
+          ]
+        }
+      },
+      {
+        "threshold": 0.38459551334381104,
+        "range": {
+          "t_mean": [
+            15.040295,
+            33.19970500000001
+          ],
+          "rh_mean": [
+            30.0,
+            76.35674941000009
+          ]
+        }
+      },
+      {
+        "threshold": 0.4210527539253235,
+        "range": {
+          "t_mean": [
+            15.020295,
+            32.754999999999995
+          ],
+          "rh_mean": [
+            30.0,
+            76.22234500000003
+          ]
+        }
+      },
+      {
+        "threshold": 0.4993872046470642,
+        "range": {
+          "t_mean": [
+            15.020295,
+            33.91970500000001
+          ],
+          "rh_mean": [
+            30.0,
+            76.17734441000003
+          ]
+        }
+      },
+      {
+        "threshold": 0.5177140235900879,
+        "range": {
+          "t_mean": [
+            15.020295,
+            33.91970500000001
+          ],
+          "rh_mean": [
+            30.0,
+            75.43793500000002
+          ]
+        }
+      },
+      {
+        "threshold": 0.5558947920799255,
+        "range": {
+          "t_mean": [
+            15.06559,
+            33.91970500000001
+          ],
+          "rh_mean": [
+            30.0,
+            75.21411500000002
+          ]
+        }
+      },
+      {
+        "threshold": 0.5945112109184265,
+        "range": {
+          "t_mean": [
+            15.152655,
+            34.865
+          ],
+          "rh_mean": [
+            30.0,
+            75.45025000000018
+          ]
+        }
+      },
+      {
+        "threshold": 0.588062584400177,
+        "range": {
+          "t_mean": [
+            15.100295000000003,
+            34.865
+          ],
+          "rh_mean": [
+            30.0,
+            75.45025000000018
+          ]
+        }
+      },
+      {
+        "threshold": 0.5751216411590576,
+        "range": {
+          "t_mean": [
+            15.035,
+            34.865
+          ],
+          "rh_mean": [
+            30.0,
+            76.20911500000001
+          ]
+        }
+      },
+      {
+        "threshold": 0.5286499261856079,
+        "range": {
+          "t_mean": [
+            15.024999999999999,
+            34.865
+          ],
+          "rh_mean": [
+            30.0,
+            76.27587000000005
+          ]
+        }
+      },
+      {
+        "threshold": 0.3372313678264618,
+        "range": {
+          "t_mean": [
+            15.024999999999999,
+            32.36911500000001
+          ],
+          "rh_mean": [
+            30.0,
+            76.96146000000005
+          ]
+        }
+      },
+      {
+        "threshold": 0.3089047074317932,
+        "range": {
+          "t_mean": [
+            15.024999999999999,
+            32.36911500000001
+          ],
+          "rh_mean": [
+            30.0,
+            77.01675500000003
+          ]
+        }
+      },
+      {
+        "threshold": 0.28991153836250305,
+        "range": {
+          "t_mean": [
+            15.055295000000001,
+            32.36911500000001
+          ],
+          "rh_mean": [
+            30.0,
+            77.50586059000005
+          ]
+        }
+      },
+      {
+        "threshold": 0.19466321170330048,
+        "range": {
+          "t_mean": [
+            15.045295000000003,
+            30.679410000000008
+          ],
+          "rh_mean": [
+            30.0,
+            77.53911500000002
+          ]
+        }
+      },
+      {
+        "threshold": 0.1767374873161316,
+        "range": {
+          "t_mean": [
+            15.045295000000003,
+            30.679410000000008
+          ],
+          "rh_mean": [
+            30.0,
+            78.87264000000003
+          ]
+        }
+      },
+      {
+        "threshold": 0.07454514503479004,
+        "range": {
+          "t_mean": [
+            15.04,
+            29.109705
+          ],
+          "rh_mean": [
+            31.34677,
+            79.60822441000008
+          ]
+        }
+      },
+      {
+        "threshold": 0.07230846583843231,
+        "range": {
+          "t_mean": [
+            15.04,
+            29.109705
+          ],
+          "rh_mean": [
+            31.34677,
+            84.49878059000014
+          ]
+        }
+      },
+      {
+        "threshold": 0.05296850576996803,
+        "range": {
+          "t_mean": [
+            15.055,
+            26.94441000000001
+          ],
+          "rh_mean": [
+            36.740295,
+            88.25733559000004
+          ]
+        }
+      },
+      {
+        "threshold": 0.05188369005918503,
+        "range": {
+          "t_mean": [
+            14.515,
+            26.925
+          ],
+          "rh_mean": [
+            36.74029,
+            88.27412942000002
+          ]
+        }
+      },
+      {
+        "threshold": 0.09389028698205948,
+        "range": {
+          "t_mean": [
+            13.425,
+            26.875
+          ],
+          "rh_mean": [
+            36.74029,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.10106026381254196,
+        "range": {
+          "t_mean": [
+            13.425,
+            26.874710000000004
+          ],
+          "rh_mean": [
+            49.71203,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.21730807423591614,
+        "range": {
+          "t_mean": [
+            12.070870000000001,
+            26.864420000000006
+          ],
+          "rh_mean": [
+            51.64732,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.3419269621372223,
+        "range": {
+          "t_mean": [
+            10.900295,
+            26.844705
+          ],
+          "rh_mean": [
+            53.345884999999996,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.3439803719520569,
+        "range": {
+          "t_mean": [
+            10.900295,
+            26.799705000000003
+          ],
+          "rh_mean": [
+            53.445885,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.5401310920715332,
+        "range": {
+          "t_mean": [
+            10.0,
+            26.743820000000014
+          ],
+          "rh_mean": [
+            53.53118,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.6569197773933411,
+        "range": {
+          "t_mean": [
+            10.0,
+            25.699705
+          ],
+          "rh_mean": [
+            53.53118,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.6789827346801758,
+        "range": {
+          "t_mean": [
+            10.0,
+            25.699705
+          ],
+          "rh_mean": [
+            53.65326,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.7496137022972107,
+        "range": {
+          "t_mean": [
+            10.0,
+            24.82823000000002
+          ],
+          "rh_mean": [
+            55.286195,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.7603703141212463,
+        "range": {
+          "t_mean": [
+            10.0,
+            24.82823000000002
+          ],
+          "rh_mean": [
+            56.917654999999996,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.7864499688148499,
+        "range": {
+          "t_mean": [
+            10.0,
+            24.82823000000002
+          ],
+          "rh_mean": [
+            56.917654999999996,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.9368577003479004,
+        "range": {
+          "t_mean": [
+            10.0,
+            23.72764000000003
+          ],
+          "rh_mean": [
+            58.47,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 1.0673309564590454,
+        "range": {
+          "t_mean": [
+            10.0,
+            23.72764000000003
+          ],
+          "rh_mean": [
+            57.200015,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 1.0590016841888428,
+        "range": {
+          "t_mean": [
+            10.0,
+            23.728820000000013
+          ],
+          "rh_mean": [
+            57.199425,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 1.065471887588501,
+        "range": {
+          "t_mean": [
+            10.0,
+            23.70941000000001
+          ],
+          "rh_mean": [
+            57.199425,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.9205754399299622,
+        "range": {
+          "t_mean": [
+            10.0,
+            24.598820000000014
+          ],
+          "rh_mean": [
+            57.095,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.7844381332397461,
+        "range": {
+          "t_mean": [
+            10.0,
+            26.22941000000001
+          ],
+          "rh_mean": [
+            54.333835,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.7844381332397461,
+        "range": {
+          "t_mean": [
+            10.0,
+            26.245
+          ],
+          "rh_mean": [
+            53.725899999999996,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.483627587556839,
+        "range": {
+          "t_mean": [
+            10.0,
+            26.78264000000003
+          ],
+          "rh_mean": [
+            53.355295,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.470865935087204,
+        "range": {
+          "t_mean": [
+            10.0,
+            26.859410000000008
+          ],
+          "rh_mean": [
+            53.355295,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.29436206817626953,
+        "range": {
+          "t_mean": [
+            11.46559,
+            26.859410000000008
+          ],
+          "rh_mean": [
+            53.28559,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.19175408780574799,
+        "range": {
+          "t_mean": [
+            12.810295,
+            26.964705000000002
+          ],
+          "rh_mean": [
+            48.91,
+            95.0
+          ]
+        }
+      }
+    ],
+    "update": [
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.09961038827896118,
+        "range": {
+          "t_mean": [
+            15.035219999999999,
+            26.969780000000004
+          ],
+          "rh_mean": [
+            38.195,
+            84.81934000000001
+          ]
+        }
+      },
+      {
+        "threshold": 0.09961038827896118,
+        "range": {
+          "t_mean": [
+            15.035219999999999,
+            26.969780000000004
+          ],
+          "rh_mean": [
+            38.195,
+            84.81934000000001
+          ]
+        }
+      },
+      {
+        "threshold": 0.09961038827896118,
+        "range": {
+          "t_mean": [
+            15.035219999999999,
+            26.969780000000004
+          ],
+          "rh_mean": [
+            38.195,
+            84.81934000000001
+          ]
+        }
+      },
+      {
+        "threshold": 0.09961038827896118,
+        "range": {
+          "t_mean": [
+            15.035219999999999,
+            26.969780000000004
+          ],
+          "rh_mean": [
+            38.195,
+            84.81934000000001
+          ]
+        }
+      },
+      {
+        "threshold": 0.06246475130319595,
+        "range": {
+          "t_mean": [
+            15.04,
+            30.69956000000001
+          ],
+          "rh_mean": [
+            30.0,
+            77.80846000000004
+          ]
+        }
+      },
+      {
+        "threshold": 0.06246475130319595,
+        "range": {
+          "t_mean": [
+            15.04,
+            30.69956000000001
+          ],
+          "rh_mean": [
+            30.0,
+            77.80846000000004
+          ]
+        }
+      },
+      {
+        "threshold": 0.06246475130319595,
+        "range": {
+          "t_mean": [
+            15.04,
+            30.69956000000001
+          ],
+          "rh_mean": [
+            30.0,
+            77.80846000000004
+          ]
+        }
+      },
+      {
+        "threshold": 0.06246475130319595,
+        "range": {
+          "t_mean": [
+            15.04,
+            30.69956000000001
+          ],
+          "rh_mean": [
+            30.0,
+            77.80846000000004
+          ]
+        }
+      },
+      {
+        "threshold": 0.11633111536502838,
+        "range": {
+          "t_mean": [
+            15.05022,
+            33.21456000000001
+          ],
+          "rh_mean": [
+            30.0,
+            76.49884044000014
+          ]
+        }
+      },
+      {
+        "threshold": 0.11633111536502838,
+        "range": {
+          "t_mean": [
+            15.05022,
+            33.21456000000001
+          ],
+          "rh_mean": [
+            30.0,
+            76.49884044000014
+          ]
+        }
+      },
+      {
+        "threshold": 0.11633111536502838,
+        "range": {
+          "t_mean": [
+            15.05022,
+            33.21456000000001
+          ],
+          "rh_mean": [
+            30.0,
+            76.49884044000014
+          ]
+        }
+      },
+      {
+        "threshold": 0.11633111536502838,
+        "range": {
+          "t_mean": [
+            15.05022,
+            33.21456000000001
+          ],
+          "rh_mean": [
+            30.0,
+            76.49884044000014
+          ]
+        }
+      },
+      {
+        "threshold": 0.23989298939704895,
+        "range": {
+          "t_mean": [
+            15.060219999999997,
+            33.924780000000005
+          ],
+          "rh_mean": [
+            30.0,
+            75.19868000000004
+          ]
+        }
+      },
+      {
+        "threshold": 0.23989298939704895,
+        "range": {
+          "t_mean": [
+            15.060219999999997,
+            33.924780000000005
+          ],
+          "rh_mean": [
+            30.0,
+            75.19868000000004
+          ]
+        }
+      },
+      {
+        "threshold": 0.23989298939704895,
+        "range": {
+          "t_mean": [
+            15.060219999999997,
+            33.924780000000005
+          ],
+          "rh_mean": [
+            30.0,
+            75.19868000000004
+          ]
+        }
+      },
+      {
+        "threshold": 0.23989298939704895,
+        "range": {
+          "t_mean": [
+            15.060219999999997,
+            33.924780000000005
+          ],
+          "rh_mean": [
+            30.0,
+            75.19868000000004
+          ]
+        }
+      },
+      {
+        "threshold": 0.150900736451149,
+        "range": {
+          "t_mean": [
+            15.024999999999999,
+            34.89368000000003
+          ],
+          "rh_mean": [
+            30.0,
+            76.27692000000008
+          ]
+        }
+      },
+      {
+        "threshold": 0.150900736451149,
+        "range": {
+          "t_mean": [
+            15.024999999999999,
+            34.89368000000003
+          ],
+          "rh_mean": [
+            30.0,
+            76.27692000000008
+          ]
+        }
+      },
+      {
+        "threshold": 0.150900736451149,
+        "range": {
+          "t_mean": [
+            15.024999999999999,
+            34.89368000000003
+          ],
+          "rh_mean": [
+            30.0,
+            76.27692000000008
+          ]
+        }
+      },
+      {
+        "threshold": 0.150900736451149,
+        "range": {
+          "t_mean": [
+            15.024999999999999,
+            34.89368000000003
+          ],
+          "rh_mean": [
+            30.0,
+            76.27692000000008
+          ]
+        }
+      },
+      {
+        "threshold": 0.20390161871910095,
+        "range": {
+          "t_mean": [
+            15.059999999999999,
+            30.689780000000006
+          ],
+          "rh_mean": [
+            30.0,
+            77.56802000000005
+          ]
+        }
+      },
+      {
+        "threshold": 0.20390161871910095,
+        "range": {
+          "t_mean": [
+            15.059999999999999,
+            30.689780000000006
+          ],
+          "rh_mean": [
+            30.0,
+            77.56802000000005
+          ]
+        }
+      },
+      {
+        "threshold": 0.20390161871910095,
+        "range": {
+          "t_mean": [
+            15.059999999999999,
+            30.689780000000006
+          ],
+          "rh_mean": [
+            30.0,
+            77.56802000000005
+          ]
+        }
+      },
+      {
+        "threshold": 0.20390161871910095,
+        "range": {
+          "t_mean": [
+            15.059999999999999,
+            30.689780000000006
+          ],
+          "rh_mean": [
+            30.0,
+            77.56802000000005
+          ]
+        }
+      },
+      {
+        "threshold": 0.1472826451063156,
+        "range": {
+          "t_mean": [
+            15.059999999999999,
+            26.949780000000004
+          ],
+          "rh_mean": [
+            36.730219999999996,
+            84.72670000000008
+          ]
+        }
+      },
+      {
+        "threshold": 0.1472826451063156,
+        "range": {
+          "t_mean": [
+            15.059999999999999,
+            26.949780000000004
+          ],
+          "rh_mean": [
+            36.730219999999996,
+            84.72670000000008
+          ]
+        }
+      },
+      {
+        "threshold": 0.1472826451063156,
+        "range": {
+          "t_mean": [
+            15.059999999999999,
+            26.949780000000004
+          ],
+          "rh_mean": [
+            36.730219999999996,
+            84.72670000000008
+          ]
+        }
+      },
+      {
+        "threshold": 0.1472826451063156,
+        "range": {
+          "t_mean": [
+            15.059999999999999,
+            26.949780000000004
+          ],
+          "rh_mean": [
+            36.730219999999996,
+            84.72670000000008
+          ]
+        }
+      },
+      {
+        "threshold": 0.09200198948383331,
+        "range": {
+          "t_mean": [
+            13.405859999999999,
+            26.869785000000004
+          ],
+          "rh_mean": [
+            51.591075000000004,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.09200198948383331,
+        "range": {
+          "t_mean": [
+            13.405859999999999,
+            26.869785000000004
+          ],
+          "rh_mean": [
+            51.591075000000004,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.09200198948383331,
+        "range": {
+          "t_mean": [
+            13.405859999999999,
+            26.869785000000004
+          ],
+          "rh_mean": [
+            51.591075000000004,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.09200198948383331,
+        "range": {
+          "t_mean": [
+            13.405859999999999,
+            26.869785000000004
+          ],
+          "rh_mean": [
+            51.591075000000004,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.08741394430398941,
+        "range": {
+          "t_mean": [
+            10.0,
+            25.724340000000016
+          ],
+          "rh_mean": [
+            53.490660000000005,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.08741394430398941,
+        "range": {
+          "t_mean": [
+            10.0,
+            25.724340000000016
+          ],
+          "rh_mean": [
+            53.490660000000005,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.08741394430398941,
+        "range": {
+          "t_mean": [
+            10.0,
+            25.724340000000016
+          ],
+          "rh_mean": [
+            53.490660000000005,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.08741394430398941,
+        "range": {
+          "t_mean": [
+            10.0,
+            25.724340000000016
+          ],
+          "rh_mean": [
+            53.490660000000005,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.09636107832193375,
+        "range": {
+          "t_mean": [
+            10.0,
+            24.863900000000026
+          ],
+          "rh_mean": [
+            56.8761,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.09636107832193375,
+        "range": {
+          "t_mean": [
+            10.0,
+            24.863900000000026
+          ],
+          "rh_mean": [
+            56.8761,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.09636107832193375,
+        "range": {
+          "t_mean": [
+            10.0,
+            24.863900000000026
+          ],
+          "rh_mean": [
+            56.8761,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.09636107832193375,
+        "range": {
+          "t_mean": [
+            10.0,
+            24.863900000000026
+          ],
+          "rh_mean": [
+            56.8761,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.12172858417034149,
+        "range": {
+          "t_mean": [
+            10.0,
+            23.63956000000001
+          ],
+          "rh_mean": [
+            57.19022,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.12172858417034149,
+        "range": {
+          "t_mean": [
+            10.0,
+            23.63956000000001
+          ],
+          "rh_mean": [
+            57.19022,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.12172858417034149,
+        "range": {
+          "t_mean": [
+            10.0,
+            23.63956000000001
+          ],
+          "rh_mean": [
+            57.19022,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.12172858417034149,
+        "range": {
+          "t_mean": [
+            10.0,
+            23.63956000000001
+          ],
+          "rh_mean": [
+            57.19022,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.10922159254550934,
+        "range": {
+          "t_mean": [
+            10.0,
+            26.255
+          ],
+          "rh_mean": [
+            53.609399999999994,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.10922159254550934,
+        "range": {
+          "t_mean": [
+            10.0,
+            26.255
+          ],
+          "rh_mean": [
+            53.609399999999994,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.10922159254550934,
+        "range": {
+          "t_mean": [
+            10.0,
+            26.255
+          ],
+          "rh_mean": [
+            53.609399999999994,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.10922159254550934,
+        "range": {
+          "t_mean": [
+            10.0,
+            26.255
+          ],
+          "rh_mean": [
+            53.609399999999994,
+            95.0
+          ]
+        }
+      }
+    ],
+    "update_recal": [
+      {
+        "threshold": 0.05789066478610039,
+        "range": {
+          "t_mean": [
+            16.005,
+            26.03
+          ],
+          "rh_mean": [
+            40.59,
+            86.36
+          ]
+        }
+      },
+      {
+        "threshold": 0.05108969774506927,
+        "range": {
+          "t_mean": [
+            15.0,
+            27.0
+          ],
+          "rh_mean": [
+            50.0,
+            85.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.05108969774506927,
+        "range": {
+          "t_mean": [
+            15.0,
+            27.0
+          ],
+          "rh_mean": [
+            48.0,
+            85.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.056234132519034905,
+        "range": {
+          "t_mean": [
+            15.0,
+            27.0
+          ],
+          "rh_mean": [
+            33.0,
+            85.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.09961038827896118,
+        "range": {
+          "t_mean": [
+            15.035219999999999,
+            26.969780000000004
+          ],
+          "rh_mean": [
+            38.195,
+            84.81934000000001
+          ]
+        }
+      },
+      {
+        "threshold": 0.1333521432163324,
+        "range": {
+          "t_mean": [
+            15.0,
+            29.0
+          ],
+          "rh_mean": [
+            33.0,
+            81.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.1467799267622069,
+        "range": {
+          "t_mean": [
+            15.0,
+            30.5
+          ],
+          "rh_mean": [
+            30.0,
+            80.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.1467799267622069,
+        "range": {
+          "t_mean": [
+            15.0,
+            31.0
+          ],
+          "rh_mean": [
+            30.0,
+            80.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.06246475130319595,
+        "range": {
+          "t_mean": [
+            15.04,
+            30.69956000000001
+          ],
+          "rh_mean": [
+            30.0,
+            77.80846000000004
+          ]
+        }
+      },
+      {
+        "threshold": 0.06812920690579612,
+        "range": {
+          "t_mean": [
+            15.0,
+            32.5
+          ],
+          "rh_mean": [
+            30.0,
+            78.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.09085175756516867,
+        "range": {
+          "t_mean": [
+            15.0,
+            32.5
+          ],
+          "rh_mean": [
+            30.0,
+            78.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.11006941712522092,
+        "range": {
+          "t_mean": [
+            15.0,
+            33.5
+          ],
+          "rh_mean": [
+            30.0,
+            78.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.11633111536502838,
+        "range": {
+          "t_mean": [
+            15.05022,
+            33.21456000000001
+          ],
+          "rh_mean": [
+            30.0,
+            76.49884044000014
+          ]
+        }
+      },
+      {
+        "threshold": 0.6812920690579608,
+        "range": {
+          "t_mean": [
+            15.0,
+            33.5
+          ],
+          "rh_mean": [
+            30.0,
+            77.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.5623413251903491,
+        "range": {
+          "t_mean": [
+            15.0,
+            33.5
+          ],
+          "rh_mean": [
+            30.0,
+            77.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.5108969774506924,
+        "range": {
+          "t_mean": [
+            15.0,
+            34.0
+          ],
+          "rh_mean": [
+            30.0,
+            77.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.23989298939704895,
+        "range": {
+          "t_mean": [
+            15.060219999999997,
+            33.924780000000005
+          ],
+          "rh_mean": [
+            30.0,
+            75.19868000000004
+          ]
+        }
+      },
+      {
+        "threshold": 0.1333521432163324,
+        "range": {
+          "t_mean": [
+            15.0,
+            33.0
+          ],
+          "rh_mean": [
+            30.0,
+            77.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.2610157215682536,
+        "range": {
+          "t_mean": [
+            15.0,
+            34.0
+          ],
+          "rh_mean": [
+            30.0,
+            77.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.2610157215682536,
+        "range": {
+          "t_mean": [
+            15.0,
+            34.0
+          ],
+          "rh_mean": [
+            30.0,
+            77.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.150900736451149,
+        "range": {
+          "t_mean": [
+            15.024999999999999,
+            34.89368000000003
+          ],
+          "rh_mean": [
+            30.0,
+            76.27692000000008
+          ]
+        }
+      },
+      {
+        "threshold": 0.8254041852680182,
+        "range": {
+          "t_mean": [
+            15.0,
+            29.5
+          ],
+          "rh_mean": [
+            30.0,
+            78.0
+          ]
+        }
+      },
+      {
+        "threshold": 1.2115276586285877,
+        "range": {
+          "t_mean": [
+            15.0,
+            31.0
+          ],
+          "rh_mean": [
+            30.0,
+            79.0
+          ]
+        }
+      },
+      {
+        "threshold": 1.2115276586285877,
+        "range": {
+          "t_mean": [
+            15.0,
+            31.0
+          ],
+          "rh_mean": [
+            30.0,
+            80.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.20390161871910095,
+        "range": {
+          "t_mean": [
+            15.059999999999999,
+            30.689780000000006
+          ],
+          "rh_mean": [
+            30.0,
+            77.56802000000005
+          ]
+        }
+      },
+      {
+        "threshold": 0.9085175756516861,
+        "range": {
+          "t_mean": [
+            15.0,
+            27.0
+          ],
+          "rh_mean": [
+            37.0,
+            81.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.9085175756516861,
+        "range": {
+          "t_mean": [
+            15.0,
+            27.5
+          ],
+          "rh_mean": [
+            34.0,
+            82.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.9085175756516861,
+        "range": {
+          "t_mean": [
+            15.0,
+            27.5
+          ],
+          "rh_mean": [
+            34.0,
+            85.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.1472826451063156,
+        "range": {
+          "t_mean": [
+            15.059999999999999,
+            26.949780000000004
+          ],
+          "rh_mean": [
+            36.730219999999996,
+            84.72670000000008
+          ]
+        }
+      },
+      {
+        "threshold": 0.3480700588428409,
+        "range": {
+          "t_mean": [
+            15.0,
+            27.0
+          ],
+          "rh_mean": [
+            53.0,
+            91.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.3480700588428409,
+        "range": {
+          "t_mean": [
+            14.0,
+            27.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.3831186849557285,
+        "range": {
+          "t_mean": [
+            13.0,
+            27.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.09200198948383331,
+        "range": {
+          "t_mean": [
+            13.405859999999999,
+            26.869785000000004
+          ],
+          "rh_mean": [
+            51.591075000000004,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.07498942093324558,
+        "range": {
+          "t_mean": [
+            12.5,
+            24.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.09085175756516867,
+        "range": {
+          "t_mean": [
+            12.5,
+            24.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.21544346900318823,
+        "range": {
+          "t_mean": [
+            10.0,
+            24.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.08741394430398941,
+        "range": {
+          "t_mean": [
+            10.0,
+            25.724340000000016
+          ],
+          "rh_mean": [
+            53.490660000000005,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.1778279410038923,
+        "range": {
+          "t_mean": [
+            10.0,
+            24.0
+          ],
+          "rh_mean": [
+            57.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.2610157215682536,
+        "range": {
+          "t_mean": [
+            10.0,
+            24.0
+          ],
+          "rh_mean": [
+            57.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.2610157215682536,
+        "range": {
+          "t_mean": [
+            10.0,
+            23.5
+          ],
+          "rh_mean": [
+            57.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.09636107832193375,
+        "range": {
+          "t_mean": [
+            10.0,
+            24.863900000000026
+          ],
+          "rh_mean": [
+            56.8761,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.1,
+        "range": {
+          "t_mean": [
+            10.0,
+            21.5
+          ],
+          "rh_mean": [
+            59.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.1,
+        "range": {
+          "t_mean": [
+            10.0,
+            22.5
+          ],
+          "rh_mean": [
+            59.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.1,
+        "range": {
+          "t_mean": [
+            10.0,
+            22.5
+          ],
+          "rh_mean": [
+            59.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.12172858417034149,
+        "range": {
+          "t_mean": [
+            10.0,
+            23.63956000000001
+          ],
+          "rh_mean": [
+            57.19022,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.1615598098439873,
+        "range": {
+          "t_mean": [
+            10.0,
+            25.0
+          ],
+          "rh_mean": [
+            55.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.1467799267622069,
+        "range": {
+          "t_mean": [
+            10.0,
+            25.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.1467799267622069,
+        "range": {
+          "t_mean": [
+            10.0,
+            25.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.10922159254550934,
+        "range": {
+          "t_mean": [
+            10.0,
+            26.255
+          ],
+          "rh_mean": [
+            53.609399999999994,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.1,
+        "range": {
+          "t_mean": [
+            13.5,
+            27.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.19573417814876595,
+        "range": {
+          "t_mean": [
+            13.0,
+            27.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      },
+      {
+        "threshold": 0.7498942093324558,
+        "range": {
+          "t_mean": [
+            13.0,
+            27.0
+          ],
+          "rh_mean": [
+            53.0,
+            95.0
+          ]
+        }
+      }
+    ]
+  },
+  "updates": [
+    {
+      "order": 4,
+      "week": 19,
+      "threshold": 0.09961038827896118,
+      "range": {
+        "t_mean": [
+          15.035219999999999,
+          26.969780000000004
+        ],
+        "rh_mean": [
+          38.195,
+          84.81934000000001
+        ]
+      },
+      "bytes": 4456
+    },
+    {
+      "order": 8,
+      "week": 23,
+      "threshold": 0.06246475130319595,
+      "range": {
+        "t_mean": [
+          15.04,
+          30.69956000000001
+        ],
+        "rh_mean": [
+          30.0,
+          77.80846000000004
+        ]
+      },
+      "bytes": 4464
+    },
+    {
+      "order": 12,
+      "week": 27,
+      "threshold": 0.11633111536502838,
+      "range": {
+        "t_mean": [
+          15.05022,
+          33.21456000000001
+        ],
+        "rh_mean": [
+          30.0,
+          76.49884044000014
+        ]
+      },
+      "bytes": 4472
+    },
+    {
+      "order": 16,
+      "week": 31,
+      "threshold": 0.23989298939704895,
+      "range": {
+        "t_mean": [
+          15.060219999999997,
+          33.924780000000005
+        ],
+        "rh_mean": [
+          30.0,
+          75.19868000000004
+        ]
+      },
+      "bytes": 4488
+    },
+    {
+      "order": 20,
+      "week": 35,
+      "threshold": 0.150900736451149,
+      "range": {
+        "t_mean": [
+          15.024999999999999,
+          34.89368000000003
+        ],
+        "rh_mean": [
+          30.0,
+          76.27692000000008
+        ]
+      },
+      "bytes": 4488
+    },
+    {
+      "order": 24,
+      "week": 39,
+      "threshold": 0.20390161871910095,
+      "range": {
+        "t_mean": [
+          15.059999999999999,
+          30.689780000000006
+        ],
+        "rh_mean": [
+          30.0,
+          77.56802000000005
+        ]
+      },
+      "bytes": 4488
+    },
+    {
+      "order": 28,
+      "week": 43,
+      "threshold": 0.1472826451063156,
+      "range": {
+        "t_mean": [
+          15.059999999999999,
+          26.949780000000004
+        ],
+        "rh_mean": [
+          36.730219999999996,
+          84.72670000000008
+        ]
+      },
+      "bytes": 4488
+    },
+    {
+      "order": 32,
+      "week": 47,
+      "threshold": 0.09200198948383331,
+      "range": {
+        "t_mean": [
+          13.405859999999999,
+          26.869785000000004
+        ],
+        "rh_mean": [
+          51.591075000000004,
+          95.0
+        ]
+      },
+      "bytes": 4488
+    },
+    {
+      "order": 36,
+      "week": 51,
+      "threshold": 0.08741394430398941,
+      "range": {
+        "t_mean": [
+          10.0,
+          25.724340000000016
+        ],
+        "rh_mean": [
+          53.490660000000005,
+          95.0
+        ]
+      },
+      "bytes": 4488
+    },
+    {
+      "order": 40,
+      "week": 3,
+      "threshold": 0.09636107832193375,
+      "range": {
+        "t_mean": [
+          10.0,
+          24.863900000000026
+        ],
+        "rh_mean": [
+          56.8761,
+          95.0
+        ]
+      },
+      "bytes": 4488
+    },
+    {
+      "order": 44,
+      "week": 7,
+      "threshold": 0.12172858417034149,
+      "range": {
+        "t_mean": [
+          10.0,
+          23.63956000000001
+        ],
+        "rh_mean": [
+          57.19022,
+          95.0
+        ]
+      },
+      "bytes": 4488
+    },
+    {
+      "order": 48,
+      "week": 11,
+      "threshold": 0.10922159254550934,
+      "range": {
+        "t_mean": [
+          10.0,
+          26.255
+        ],
+        "rh_mean": [
+          53.609399999999994,
+          95.0
+        ]
+      },
+      "bytes": 4488
+    }
+  ],
+  "device_t_mean_by_week": {
+    "0": 15.43877171215881,
+    "1": 15.58694540942928,
+    "2": 15.941196029776673,
+    "3": 15.595821339950374,
+    "4": 15.847441687344912,
+    "5": 15.856138957816377,
+    "6": 16.568818858560793,
+    "7": 16.42309925558313,
+    "8": 17.18992555831266,
+    "9": 16.40836724565757,
+    "10": 16.78734739454094,
+    "11": 18.160280397022333,
+    "12": 18.587153846153846,
+    "13": 18.70032506203474,
+    "14": 18.988724565756822,
+    "15": 19.332625310173697,
+    "16": 19.340774193548388,
+    "17": 20.46983622828784,
+    "18": 20.36153598014888,
+    "19": 20.81768238213399,
+    "20": 21.403803970223326,
+    "21": 21.373320099255583,
+    "22": 21.880709677419357,
+    "23": 21.80876674937965,
+    "24": 22.072436724565755,
+    "25": 22.814084367245655,
+    "26": 23.821960297766754,
+    "27": 23.841054590570717,
+    "28": 24.217526054590568,
+    "29": 24.642374689826305,
+    "30": 24.26974193548387,
+    "31": 23.453588089330026,
+    "32": 23.762893300248138,
+    "33": 22.895684863523574,
+    "34": 22.376357320099256,
+    "35": 21.8180794044665,
+    "36": 21.383828784119103,
+    "37": 21.215667493796527,
+    "38": 20.60302977667494,
+    "39": 20.246930521091812,
+    "40": 20.285774193548384,
+    "41": 19.52879900744417,
+    "42": 19.63002729528536,
+    "43": 18.994883374689824,
+    "44": 18.37195781637717,
+    "45": 18.064786600496276,
+    "46": 17.048498759305215,
+    "47": 17.444439205955334,
+    "48": 17.05532009925558,
+    "49": 16.196714640198515,
+    "50": 16.407414392059554,
+    "51": 16.45629776674938
+  }
+}

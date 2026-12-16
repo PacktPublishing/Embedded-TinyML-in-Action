@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "author": "Embedded TinyML in Action",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "ventStuck",
+      "top": -190,
+      "left": -260,
+      "attrs": {
+        "label": "Vent stuck closed",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "heaterFailed",
+      "top": -105,
+      "left": -260,
+      "attrs": {
+        "label": "Heater failed",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "irrigationMissed",
+      "top": -20,
+      "left": -260,
+      "attrs": {
+        "label": "Irrigation missed",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "sensorStuck",
+      "top": 65,
+      "left": -260,
+      "attrs": {
+        "label": "Sensor stuck",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sensorDead",
+      "top": 160,
+      "left": -260,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "corruptUpdate",
+      "top": 160,
+      "left": 230,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "sendSettings",
+      "top": -105,
+      "left": 230,
+      "attrs": {
+        "label": "Server: send settings",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "sendUpdate",
+      "top": -20,
+      "left": 230,
+      "attrs": {
+        "label": "Server: send model v2",
+        "bounce": "0"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "ventStuck:1.l",
+      "esp:27",
+      "green",
+      []
+    ],
+    [
+      "ventStuck:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "heaterFailed:1.l",
+      "esp:26",
+      "green",
+      []
+    ],
+    [
+      "heaterFailed:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "irrigationMissed:1.l",
+      "esp:25",
+      "green",
+      []
+    ],
+    [
+      "irrigationMissed:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "sensorStuck:1.l",
+      "esp:33",
+      "green",
+      []
+    ],
+    [
+      "sensorStuck:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "sensorDead:2",
+      "esp:32",
+      "orange",
+      []
+    ],
+    [
+      "sensorDead:3",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "corruptUpdate:2",
+      "esp:19",
+      "orange",
+      []
+    ],
+    [
+      "corruptUpdate:3",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "sendSettings:1.l",
+      "esp:21",
+      "blue",
+      []
+    ],
+    [
+      "sendSettings:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "sendUpdate:1.l",
+      "esp:18",
+      "blue",
+      []
+    ],
+    [
+      "sendUpdate:2.l",
+      "esp:3V3",
+      "red",
+      []
+    ]
+  ],
+  "serialMonitor": {
+    "display": "terminal"
+  },
+  "dependencies": {}
+}
