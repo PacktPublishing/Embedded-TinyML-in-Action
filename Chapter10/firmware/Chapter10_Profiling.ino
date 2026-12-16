@@ -55,6 +55,18 @@ const ModelSpec GREENHOUSE_INT8 = {
     ModelData::OUTPUT_ZERO_POINT,
 };
 
+// The bitwise CRC-32 from Chapter 9's model_runner.cpp.
+uint32_t crc32(const unsigned char *data, size_t length) {
+  uint32_t crc = 0xFFFFFFFFu;
+  for (size_t i = 0; i < length; ++i) {
+    crc ^= data[i];
+    for (int bit = 0; bit < 8; ++bit) {
+      crc = (crc >> 1) ^ (0xEDB88320u & (0u - (crc & 1u)));
+    }
+  }
+  return ~crc;
+}
+
 // The timing windows, converted back to raw features.
 FeatureVector timingWindow(size_t i) {
   FeatureVector f;
@@ -65,6 +77,14 @@ FeatureVector timingWindow(size_t i) {
                   DetectorParams::FEATURE_MEAN[k];
   }
   return f;
+}
+
+// Stages shorter than the timer's resolution are timed as a
+// batch of calls, and the total is divided by the count.
+void printBatch(const char *stage, uint32_t cycles, int calls) {
+  const float mhz = static_cast<float>(getCpuFrequencyMhz());
+  Serial.printf("%-28s batch of %d: %8.2f us per call\n", stage,
+                calls, cycles / mhz / calls);
 }
 
 void profileSensor() {
@@ -110,9 +130,47 @@ void profilePipeline() {
   clean.finish();
   push.finish();
   features.finish();
+  {
+    GreenhouseSim batchSim(Config::SIMULATION_SEED, 0.0f);
+    static ClimateSample raw[200];
+    for (ClimateSample &r : raw) r = batchSim.step();
+    SampleCleaner bc;
+    uint32_t t = cycleCount();
+    for (const ClimateSample &r : raw) {
+      bc.clean(r.temperatureC, r.humidityPct);
+    }
+    printBatch("Clean one reading", cycleCount() - t, 200);
+  }
   clean.print("Clean one reading");
   push.print("Add reading to window");
   features.print("Compute 13 features");
+}
+
+void printBatches() {
+  constexpr int N = Config::DETECTOR_RUNS;
+  static FeatureVector f[ProfileModels::ROWS];
+  for (size_t i = 0; i < ProfileModels::ROWS; ++i) {
+    f[i] = timingWindow(i);
+  }
+  float x[FeatureVector::SIZE];
+  ZScoreDetector z;
+  volatile bool sink = false;
+  uint32_t t = cycleCount();
+  for (int r = 0; r < N; ++r) standardise(f[r % 8], x);
+  printBatch("Standardise features", cycleCount() - t, N);
+  t = cycleCount();
+  for (int r = 0; r < N; ++r) {
+    sink = rangeDetector.flag(f[r % 8]);
+  }
+  printBatch("Range threshold", cycleCount() - t, N);
+  t = cycleCount();
+  for (int r = 0; r < N; ++r) sink = z.score(f[r % 8]) > 3.0f;
+  printBatch("Rolling z-score", cycleCount() - t, N);
+  standardise(f[0], x);
+  t = cycleCount();
+  for (int r = 0; r < N; ++r) sink = treeFlag(x);
+  printBatch("Decision tree (depth 4)", cycleCount() - t, N);
+  (void)sink;
 }
 
 void profileDetectors() {
@@ -147,6 +205,7 @@ void profileDetectors() {
   for (StageStats *p : {&st, &rng, &zs, &tree, &ae}) {
     p->finish();
   }
+  printBatches();
   st.print("Standardise features");
   rng.print("Range threshold");
   zs.print("Rolling z-score");
@@ -194,6 +253,19 @@ void profileModels() {
   }
   stats.finish();
   stats.print("Create interpreter (INT8)");
+
+  // Chapter 9's begin() also checks a CRC-32 of the model.
+  stats.clear();
+  for (int i = 0; i < Config::BEGIN_RUNS; ++i) {
+    const uint32_t t = cycleCount();
+    volatile uint32_t crc =
+        crc32(ModelData::AUTOENCODER_INT8,
+              ModelData::AUTOENCODER_INT8_LEN);
+    stats.add(cycleCount() - t);
+    (void)crc;
+  }
+  stats.finish();
+  stats.print("CRC-32 of the model bytes");
 }
 
 void profileFrequency() {
@@ -273,13 +345,14 @@ void setup() {
   controls.begin();
   dht.begin();
   Serial.println("Chapter 10 profiling ready.");
-  monitorReady = autoencoder.begin(GREENHOUSE_INT8, monitorArena,
-                                   sizeof(monitorArena));
-  Serial.printf("CPU %lu MHz, cycle counts below\n",
-                static_cast<unsigned long>(getCpuFrequencyMhz()));
+  monitorReady = autoencoder.begin(
+      GREENHOUSE_INT8, monitorArena, sizeof(monitorArena));
+  Serial.printf(
+      "CPU %lu MHz, cycle counts below\n",
+      static_cast<unsigned long>(getCpuFrequencyMhz()));
   Serial.println("--- Sensor ---");
   profileSensor();
-  Serial.println("--- Pipeline, per reading and per window ---");
+  Serial.println("--- Pipeline ---");
   profilePipeline();
   Serial.println("--- Detectors, per window ---");
   profileDetectors();
@@ -290,8 +363,9 @@ void setup() {
   Serial.println("--- Serial output ---");
   profileSerial();
   Serial.println("--- Profile complete ---");
-  Serial.println(monitorReady ? "Greenhouse monitor running."
-                              : "Greenhouse model not deployed.");
+  Serial.println(monitorReady
+                     ? "Greenhouse monitor running."
+                     : "Greenhouse model not deployed.");
 }
 
 void loop() {
