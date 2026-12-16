@@ -1,0 +1,22 @@
+name: Chapter 11 retries an alarm while the gateway is unreachable
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Greenhouse monitor running.'
+  - wait-serial: '13:05 hour: 12 windows, frames 0'
+  - set-control:
+      part-id: linkDown
+      name: value
+      value: 1
+  - set-control:
+      part-id: sensorStuck
+      name: pressed
+      value: 1
+  - wait-serial: 'ALARM RAISED'
+  - wait-serial: '[no ACK]'
+  - set-control:
+      part-id: linkDown
+      name: value
+      value: 0
+  - wait-serial: '[ACK]'

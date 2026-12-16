@@ -1,0 +1,188 @@
+{
+  "json_alarm": "{\"device\":\"greenhouse-01\",\"time\":\"2026-12-15T13:35:00Z\",\"event\":\"alarm\",\"source\":\"autoencoder\",\"score\":0.1179,\"t_mean\":25.20,\"rh_mean\":63.4}",
+  "payload": {
+    "json|sf7": {
+      "bytes": 140,
+      "fits": true,
+      "time_on_air_s": 0.251136,
+      "off_time_s": 24.862464000000003,
+      "charge_mAs": 25.877811200000004
+    },
+    "json|sf9": {
+      "bytes": 140,
+      "fits": false,
+      "time_on_air_s": 0.799744,
+      "off_time_s": 79.174656,
+      "charge_mAs": 79.05044480000001
+    },
+    "json|sf12": {
+      "bytes": 140,
+      "fits": false,
+      "time_on_air_s": 5.742592,
+      "off_time_s": 568.516608,
+      "charge_mAs": 558.2889984
+    },
+    "binary|sf7": {
+      "bytes": 8,
+      "fits": true,
+      "time_on_air_s": 0.056575999999999994,
+      "off_time_s": 5.601024,
+      "charge_mAs": 7.2000512
+    },
+    "binary|sf9": {
+      "bytes": 8,
+      "fits": true,
+      "time_on_air_s": 0.18534399999999998,
+      "off_time_s": 18.349055999999997,
+      "charge_mAs": 20.0680448
+    },
+    "binary|sf12": {
+      "bytes": 8,
+      "fits": true,
+      "time_on_air_s": 1.4827519999999998,
+      "off_time_s": 146.79244799999998,
+      "charge_mAs": 149.3443584
+    }
+  },
+  "energy": {
+    "baseline_mA": 0.30308567528999997,
+    "baseline_days": 274.94975885481193,
+    "stream|sf7": {
+      "radio_mAs_per_day": 2927.2471726169865,
+      "radio_share": 0.10054483419789813,
+      "average_mA": 0.3369658508989929,
+      "battery_days": 247.3049809380028
+    },
+    "stream|sf9": {
+      "radio_mAs_per_day": 8623.377838620494,
+      "radio_share": 0.24772716884981938,
+      "average_mA": 0.4028932891629224,
+      "battery_days": 206.83723351776882
+    },
+    "stream|sf12": {
+      "radio_mAs_per_day": 61220.20276386134,
+      "radio_share": 0.7004054511267749,
+      "average_mA": 1.0116528369087654,
+      "battery_days": 82.37344896690944
+    },
+    "summary|sf7": {
+      "radio_mAs_per_day": 367.03004858181816,
+      "radio_share": 0.013822216227929616,
+      "average_mA": 0.30733370825969697,
+      "battery_days": 271.14934383610364
+    },
+    "summary|sf9": {
+      "radio_mAs_per_day": 1051.4348350310825,
+      "radio_share": 0.03860171083839166,
+      "average_mA": 0.3152550599547116,
+      "battery_days": 264.336227768413
+    },
+    "summary|sf12": {
+      "radio_mAs_per_day": 7126.485043650425,
+      "radio_share": 0.21392448440748238,
+      "average_mA": 0.385568141072991,
+      "battery_days": 216.13127345383472
+    },
+    "event|sf7": {
+      "radio_mAs_per_day": 28.166017576539595,
+      "radio_share": 0.0010744332044790614,
+      "average_mA": 0.3034116708638025,
+      "battery_days": 274.65434370433485
+    },
+    "event|sf9": {
+      "radio_mAs_per_day": 78.53260079296177,
+      "radio_share": 0.0029899941863947422,
+      "average_mA": 0.3039946174288074,
+      "battery_days": 274.12766067428544
+    },
+    "event|sf12": {
+      "radio_mAs_per_day": 584.3336747542522,
+      "radio_share": 0.021827166383792132,
+      "average_mA": 0.3098487965255816,
+      "battery_days": 268.94838472110445
+    },
+    "event_status|sf7": {
+      "radio_mAs_per_day": 28.166017576539595,
+      "radio_share": 0.0010744332044790614,
+      "average_mA": 0.3034116708638025,
+      "battery_days": 274.65434370433485
+    },
+    "event_status|sf9": {
+      "radio_mAs_per_day": 78.53260079296177,
+      "radio_share": 0.0029899941863947422,
+      "average_mA": 0.3039946174288074,
+      "battery_days": 274.12766067428544
+    },
+    "event_status|sf12": {
+      "radio_mAs_per_day": 584.3336747542522,
+      "radio_share": 0.021827166383792132,
+      "average_mA": 0.3098487965255816,
+      "battery_days": 268.94838472110445
+    },
+    "stream|ble_short": {
+      "radio_mAs_per_day": 3086.1184750733123,
+      "average_mA": 0.33880463912186704,
+      "battery_days": 245.96278713692163
+    },
+    "stream|ble_long": {
+      "radio_mAs_per_day": 10931.204692082105,
+      "average_mA": 0.42960424811502435,
+      "battery_days": 193.97697694791245
+    },
+    "summary|ble_short": {
+      "radio_mAs_per_day": 510.5876832844572,
+      "average_mA": 0.3089952549576442,
+      "battery_days": 269.69130430419176
+    },
+    "summary|ble_long": {
+      "radio_mAs_per_day": 1808.5302052785912,
+      "average_mA": 0.3240177378510948,
+      "battery_days": 257.1875659832855
+    },
+    "event|ble_short": {
+      "radio_mAs_per_day": 41.79589442815247,
+      "average_mA": 0.3035694240681036,
+      "battery_days": 274.51161654092704
+    },
+    "event|ble_long": {
+      "radio_mAs_per_day": 148.0434017595307,
+      "average_mA": 0.30479914058814267,
+      "battery_days": 273.4040954726208
+    },
+    "event_status|ble_short": {
+      "radio_mAs_per_day": 41.79589442815247,
+      "average_mA": 0.3035694240681036,
+      "battery_days": 274.51161654092704
+    },
+    "event_status|ble_long": {
+      "radio_mAs_per_day": 148.0434017595307,
+      "average_mA": 0.30479914058814267,
+      "battery_days": 273.4040954726208
+    }
+  },
+  "ble": {
+    "events_per_message": 10,
+    "start_s": {
+      "short": 0.1,
+      "long": 0.5
+    },
+    "message_mAs": {
+      "short": 10.700000000000001,
+      "long": 37.9
+    }
+  },
+  "assumptions": {
+    "supply_v": 3.3,
+    "lora_tx_ma": 28.0,
+    "lora_rx_ma": 10.3,
+    "lora_sleep_ma": 0.0002,
+    "ble_tx_ma": 130.0,
+    "ble_rx_ma": 100.0,
+    "esp32_active_ma": 68.0,
+    "esp32_light_sleep_ma": 0.8,
+    "rx_window_symbols": 8,
+    "rx2_delay_s": 2.0,
+    "lorawan_overhead_bytes": 13,
+    "ble_event_ms": 3.0
+  }
+}

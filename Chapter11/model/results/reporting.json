@@ -1,0 +1,400 @@
+{
+  "policies": {
+    "stream": "Every window's 13 features",
+    "summary": "A summary every 30 minutes",
+    "event": "Alarm changes, and a heartbeat every 6 hours",
+    "event_status": "Alarm changes, a status every 30 minutes during an alarm, and a heartbeat every 6 hours"
+  },
+  "frame_bytes": {
+    "event": 8,
+    "status": 8,
+    "summary": 12,
+    "features": 28
+  },
+  "max_attempts": 4,
+  "seeds": 10,
+  "max_payload": {
+    "7": 222,
+    "8": 222,
+    "9": 115,
+    "10": 51,
+    "11": 51,
+    "12": 51
+  },
+  "frame_airtime_s": {
+    "event|sf7": 0.056575999999999994,
+    "event|sf9": 0.18534399999999998,
+    "event|sf12": 1.4827519999999998,
+    "status|sf7": 0.056575999999999994,
+    "status|sf9": 0.18534399999999998,
+    "status|sf12": 1.4827519999999998,
+    "summary|sf7": 0.061696,
+    "summary|sf9": 0.20582399999999998,
+    "summary|sf12": 1.4827519999999998,
+    "features|sf7": 0.087296,
+    "features|sf9": 0.287744,
+    "features|sf12": 2.138112
+  },
+  "results": {
+    "stream|sf7|loss0.0": {
+      "uplinks_per_day": 288.42228739002917,
+      "bytes_per_day": 8075.824046920817,
+      "airtime_s_per_day": 25.178112000000148,
+      "charge_mAs_per_day": 2927.2471726169865,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.001454933333298,
+      "latency_p95_min": 15.001454933333541
+    },
+    "stream|sf7|loss0.1": {
+      "uplinks_per_day": 288.4222873900291,
+      "bytes_per_day": 8075.824046920816,
+      "airtime_s_per_day": 25.178112000000148,
+      "charge_mAs_per_day": 2927.2471726169865,
+      "detected": 110,
+      "unheard_mean": 0.5,
+      "latency_median_min": 10.001454933333298,
+      "latency_p95_min": 20.0014549333333
+    },
+    "stream|sf7|loss0.3": {
+      "uplinks_per_day": 288.4222873900291,
+      "bytes_per_day": 8075.824046920816,
+      "airtime_s_per_day": 25.178112000000148,
+      "charge_mAs_per_day": 2927.2471726169865,
+      "detected": 110,
+      "unheard_mean": 1.0,
+      "latency_median_min": 10.001454933333541,
+      "latency_p95_min": 25.0014549333333
+    },
+    "stream|sf9|loss0.0": {
+      "uplinks_per_day": 288.42228739002917,
+      "bytes_per_day": 8075.824046920817,
+      "airtime_s_per_day": 82.99178266275737,
+      "charge_mAs_per_day": 8623.377838620494,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.004795733333351,
+      "latency_p95_min": 15.004795733333351
+    },
+    "stream|sf9|loss0.1": {
+      "uplinks_per_day": 288.4222873900291,
+      "bytes_per_day": 8075.824046920816,
+      "airtime_s_per_day": 82.99178266275737,
+      "charge_mAs_per_day": 8623.377838620494,
+      "detected": 110,
+      "unheard_mean": 0.5,
+      "latency_median_min": 10.004795733333351,
+      "latency_p95_min": 20.004795733333353
+    },
+    "stream|sf9|loss0.3": {
+      "uplinks_per_day": 288.4222873900291,
+      "bytes_per_day": 8075.824046920816,
+      "airtime_s_per_day": 82.99178266275737,
+      "charge_mAs_per_day": 8623.377838620494,
+      "detected": 110,
+      "unheard_mean": 1.0,
+      "latency_median_min": 10.004795733333351,
+      "latency_p95_min": 25.004795733333353
+    },
+    "stream|sf12|loss0.0": {
+      "uplinks_per_day": 288.42228739002917,
+      "bytes_per_day": 8075.824046920817,
+      "airtime_s_per_day": 616.6791537360748,
+      "charge_mAs_per_day": 61220.20276386134,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.035635199999767,
+      "latency_p95_min": 15.035635200000009
+    },
+    "stream|sf12|loss0.1": {
+      "uplinks_per_day": 288.4222873900291,
+      "bytes_per_day": 8075.824046920816,
+      "airtime_s_per_day": 616.6791537360748,
+      "charge_mAs_per_day": 61220.20276386135,
+      "detected": 110,
+      "unheard_mean": 0.5,
+      "latency_median_min": 10.035635199999767,
+      "latency_p95_min": 20.035635199999767
+    },
+    "stream|sf12|loss0.3": {
+      "uplinks_per_day": 288.4222873900291,
+      "bytes_per_day": 8075.824046920816,
+      "airtime_s_per_day": 616.6791537360748,
+      "charge_mAs_per_day": 61220.20276386135,
+      "detected": 110,
+      "unheard_mean": 1.0,
+      "latency_median_min": 10.035635199999767,
+      "latency_p95_min": 25.035635199999767
+    },
+    "summary|sf7|loss0.0": {
+      "uplinks_per_day": 47.718475073313755,
+      "bytes_per_day": 572.6217008797651,
+      "airtime_s_per_day": 2.944039038123173,
+      "charge_mAs_per_day": 367.03004858181816,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 15.001028266666738,
+      "latency_p95_min": 40.00102826666674
+    },
+    "summary|sf7|loss0.1": {
+      "uplinks_per_day": 47.718475073313755,
+      "bytes_per_day": 572.6217008797651,
+      "airtime_s_per_day": 2.944039038123173,
+      "charge_mAs_per_day": 367.0300485818181,
+      "detected": 110,
+      "unheard_mean": 0.2,
+      "latency_median_min": 20.001028266666495,
+      "latency_p95_min": 55.00102826666674
+    },
+    "summary|sf7|loss0.3": {
+      "uplinks_per_day": 47.718475073313755,
+      "bytes_per_day": 572.6217008797651,
+      "airtime_s_per_day": 2.944039038123173,
+      "charge_mAs_per_day": 367.0300485818181,
+      "detected": 110,
+      "unheard_mean": 1.1,
+      "latency_median_min": 25.001028266666495,
+      "latency_p95_min": 95.0010282666665
+    },
+    "summary|sf9|loss0.0": {
+      "uplinks_per_day": 47.718475073313755,
+      "bytes_per_day": 572.6217008797651,
+      "airtime_s_per_day": 9.821607413489723,
+      "charge_mAs_per_day": 1051.4348350310825,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 15.00343040000007,
+      "latency_p95_min": 40.00343040000007
+    },
+    "summary|sf9|loss0.1": {
+      "uplinks_per_day": 47.718475073313755,
+      "bytes_per_day": 572.6217008797651,
+      "airtime_s_per_day": 9.82160741348972,
+      "charge_mAs_per_day": 1051.4348350310825,
+      "detected": 110,
+      "unheard_mean": 0.2,
+      "latency_median_min": 20.00343040000007,
+      "latency_p95_min": 55.00343040000007
+    },
+    "summary|sf9|loss0.3": {
+      "uplinks_per_day": 47.718475073313755,
+      "bytes_per_day": 572.6217008797651,
+      "airtime_s_per_day": 9.82160741348972,
+      "charge_mAs_per_day": 1051.4348350310825,
+      "detected": 110,
+      "unheard_mean": 1.1,
+      "latency_median_min": 25.00343040000007,
+      "latency_p95_min": 95.00343040000007
+    },
+    "summary|sf12|loss0.0": {
+      "uplinks_per_day": 47.718475073313755,
+      "bytes_per_day": 572.6217008797651,
+      "airtime_s_per_day": 70.75466435190629,
+      "charge_mAs_per_day": 7126.485043650425,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 15.024712533333513,
+      "latency_p95_min": 40.02471253333327
+    },
+    "summary|sf12|loss0.1": {
+      "uplinks_per_day": 47.718475073313755,
+      "bytes_per_day": 572.6217008797651,
+      "airtime_s_per_day": 70.75466435190629,
+      "charge_mAs_per_day": 7126.485043650425,
+      "detected": 110,
+      "unheard_mean": 0.2,
+      "latency_median_min": 20.024712533333272,
+      "latency_p95_min": 55.02471253333351
+    },
+    "summary|sf12|loss0.3": {
+      "uplinks_per_day": 47.718475073313755,
+      "bytes_per_day": 572.6217008797651,
+      "airtime_s_per_day": 70.75466435190629,
+      "charge_mAs_per_day": 7126.485043650425,
+      "detected": 110,
+      "unheard_mean": 1.1,
+      "latency_median_min": 25.024712533333513,
+      "latency_p95_min": 95.02471253333351
+    },
+    "event|sf7|loss0.0": {
+      "uplinks_per_day": 3.906158357771259,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 0.2209948152492668,
+      "charge_mAs_per_day": 28.166017576539595,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.000942933333379,
+      "latency_p95_min": 15.000942933333379
+    },
+    "event|sf7|loss0.1": {
+      "uplinks_per_day": 3.9177712609970654,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 0.22165182686217003,
+      "charge_mAs_per_day": 28.25419358892669,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.000942933333379,
+      "latency_p95_min": 16.000942933333377
+    },
+    "event|sf7|loss0.3": {
+      "uplinks_per_day": 3.9462756598240447,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 0.2232644917302052,
+      "charge_mAs_per_day": 28.47062561933138,
+      "detected": 110,
+      "unheard_mean": 0.5,
+      "latency_median_min": 10.000942933333379,
+      "latency_p95_min": 18.600942933333286
+    },
+    "event|sf9|loss0.0": {
+      "uplinks_per_day": 3.906158357771259,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 0.7239830146627558,
+      "charge_mAs_per_day": 78.53260079296177,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.003089066666629,
+      "latency_p95_min": 15.003089066666629
+    },
+    "event|sf9|loss0.1": {
+      "uplinks_per_day": 3.9177712609970654,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 0.7261353965982397,
+      "charge_mAs_per_day": 78.78144944121985,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.003089066666629,
+      "latency_p95_min": 16.00308906666663
+    },
+    "event|sf9|loss0.3": {
+      "uplinks_per_day": 3.9462756598240447,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 0.7314185158944274,
+      "charge_mAs_per_day": 79.39225975967146,
+      "detected": 110,
+      "unheard_mean": 0.5,
+      "latency_median_min": 10.003089066666629,
+      "latency_p95_min": 18.603089066666538
+    },
+    "event|sf12|loss0.0": {
+      "uplinks_per_day": 3.906158357771259,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 5.791864117302047,
+      "charge_mAs_per_day": 584.3336747542522,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.02471253333327,
+      "latency_p95_min": 15.024712533333513
+    },
+    "event|sf12|loss0.1": {
+      "uplinks_per_day": 3.9177712609970654,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 5.809083172785917,
+      "charge_mAs_per_day": 586.1748020461231,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.02471253333327,
+      "latency_p95_min": 17.495965866666907
+    },
+    "event|sf12|loss0.3": {
+      "uplinks_per_day": 3.9462756598240447,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 5.851348127155419,
+      "charge_mAs_per_day": 590.6939326716246,
+      "detected": 110,
+      "unheard_mean": 0.5,
+      "latency_median_min": 10.02471253333327,
+      "latency_p95_min": 19.984467200000193
+    },
+    "event_status|sf7|loss0.0": {
+      "uplinks_per_day": 3.906158357771259,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 0.2209948152492668,
+      "charge_mAs_per_day": 28.166017576539595,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.000942933333379,
+      "latency_p95_min": 15.000942933333379
+    },
+    "event_status|sf7|loss0.1": {
+      "uplinks_per_day": 3.9177712609970654,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 0.22165182686217003,
+      "charge_mAs_per_day": 28.25419358892669,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.000942933333379,
+      "latency_p95_min": 18.000942933333377
+    },
+    "event_status|sf7|loss0.3": {
+      "uplinks_per_day": 3.9462756598240447,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 0.2232644917302052,
+      "charge_mAs_per_day": 28.47062561933138,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.000942933333379,
+      "latency_p95_min": 20.000942933333377
+    },
+    "event_status|sf9|loss0.0": {
+      "uplinks_per_day": 3.906158357771259,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 0.7239830146627558,
+      "charge_mAs_per_day": 78.53260079296177,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.003089066666629,
+      "latency_p95_min": 15.003089066666629
+    },
+    "event_status|sf9|loss0.1": {
+      "uplinks_per_day": 3.9177712609970654,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 0.7261353965982397,
+      "charge_mAs_per_day": 78.78144944121985,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.003089066666629,
+      "latency_p95_min": 18.00308906666663
+    },
+    "event_status|sf9|loss0.3": {
+      "uplinks_per_day": 3.9462756598240447,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 0.7314185158944274,
+      "charge_mAs_per_day": 79.39225975967146,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.003089066666629,
+      "latency_p95_min": 20.00308906666663
+    },
+    "event_status|sf12|loss0.0": {
+      "uplinks_per_day": 3.906158357771259,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 5.791864117302047,
+      "charge_mAs_per_day": 584.3336747542522,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.02471253333327,
+      "latency_p95_min": 15.024712533333513
+    },
+    "event_status|sf12|loss0.1": {
+      "uplinks_per_day": 3.9177712609970654,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 5.809083172785917,
+      "charge_mAs_per_day": 586.1748020461231,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.02471253333327,
+      "latency_p95_min": 19.967219199999576
+    },
+    "event_status|sf12|loss0.3": {
+      "uplinks_per_day": 3.9462756598240447,
+      "bytes_per_day": 31.24926686217007,
+      "airtime_s_per_day": 5.851348127155419,
+      "charge_mAs_per_day": 590.6939326716246,
+      "detected": 110,
+      "unheard_mean": 0.0,
+      "latency_median_min": 10.02471253333327,
+      "latency_p95_min": 20.024712533333272
+    }
+  }
+}

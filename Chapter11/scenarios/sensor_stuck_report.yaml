@@ -1,0 +1,19 @@
+name: Chapter 11 reports a stuck sensor once, then clears it
+version: 1
+author: Embedded TinyML in Action
+
+steps:
+  - wait-serial: 'Chapter 11 event reporting ready.'
+  - wait-serial: 'Greenhouse monitor running.'
+  - wait-serial: '13:05 hour: 12 windows, frames 0'
+  - set-control:
+      part-id: sensorStuck
+      name: pressed
+      value: 1
+  - wait-serial: 'ALARM RAISED'
+  - wait-serial: '[ACK]'
+  - set-control:
+      part-id: sensorStuck
+      name: pressed
+      value: 0
+  - wait-serial: 'ALARM CLEARED'
